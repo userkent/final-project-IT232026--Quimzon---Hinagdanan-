@@ -1,0 +1,682 @@
+<!-- Java Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="java-advanced-001" data-level="Advanced" data-topic="Generics">
+  <h3 class="question-text">What is the main purpose of generics in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents a value that may be absent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allows a parent type to refer to objects of different child types</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines a custom ordering for objects</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">allows classes and methods to work with specified types</li>
+  </ul>
+  <p class="question-explanation">generics allows classes and methods to work with specified types. Example: List&lt;String&gt; names = new ArrayList&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-002" data-level="Advanced" data-topic="Generics">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: create a list that accepts only String values?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">generics</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">CompletableFuture</li>
+  </ul>
+  <p class="question-explanation">generics is suitable because it allows classes and methods to work with specified types. Example: List&lt;String&gt; names = new ArrayList&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-003" data-level="Advanced" data-topic="Generics">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>List&lt;String&gt; names = new ArrayList&lt;&gt;();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">generics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">record</li>
+  </ul>
+  <p class="question-explanation">The example uses generics: it allows classes and methods to work with specified types.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-004" data-level="Advanced" data-topic="Generics">
+  <h3 class="question-text">Which task is a common use of generics in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sort students by their names</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">create a list that accepts only String values</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">call an overridden method without checking each concrete class</li>
+  </ul>
+  <p class="question-explanation">generics can be used to create a list that accepts only String values. Example: List&lt;String&gt; names = new ArrayList&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-005" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">What is the main purpose of lambda expression in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">provides a short implementation of a functional interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allows classes and methods to work with specified types</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represents a result that may become available asynchronously</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides a base class that can contain shared code and abstract methods</li>
+  </ul>
+  <p class="question-explanation">lambda expression provides a short implementation of a functional interface. Example: names.forEach(name -&gt; System.out.println(name));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-006" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: pass a compact operation to a collection method?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">abstract class</li>
+  </ul>
+  <p class="question-explanation">lambda expression is suitable because it provides a short implementation of a functional interface. Example: names.forEach(name -&gt; System.out.println(name));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-007" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>names.forEach(name -&gt; System.out.println(name));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">record</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">synchronized</li>
+  </ul>
+  <p class="question-explanation">The example uses lambda expression: it provides a short implementation of a functional interface.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-008" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which task is a common use of lambda expression in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represent immutable data such as a coordinate pair</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pass a compact operation to a collection method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">filter and transform a collection in a pipeline</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+  </ul>
+  <p class="question-explanation">lambda expression can be used to pass a compact operation to a collection method. Example: names.forEach(name -&gt; System.out.println(name));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-009" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">What is the main purpose of Stream API in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">automatically closes resources that implement AutoCloseable</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">defines a custom ordering for objects</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lets a program inspect classes and members at runtime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">processes sequences of data using operations such as filter and map</li>
+  </ul>
+  <p class="question-explanation">Stream API processes sequences of data using operations such as filter and map. Example: scores.stream().filter(n -&gt; n &gt;= 75).toList();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-010" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: filter and transform a collection in a pipeline?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Stream API</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Comparator</li>
+  </ul>
+  <p class="question-explanation">Stream API is suitable because it processes sequences of data using operations such as filter and map. Example: scores.stream().filter(n -&gt; n &gt;= 75).toList();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-011" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>scores.stream().filter(n -&gt; n &gt;= 75).toList();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Stream API</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">annotation</li>
+  </ul>
+  <p class="question-explanation">The example uses Stream API: it processes sequences of data using operations such as filter and map.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-012" data-level="Advanced" data-topic="Functional Programming">
+  <h3 class="question-text">Which task is a common use of Stream API in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represent a limited set of order states</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a compact operation to a collection method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">filter and transform a collection in a pipeline</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">sort students by their names</li>
+  </ul>
+  <p class="question-explanation">Stream API can be used to filter and transform a collection in a pipeline. Example: scores.stream().filter(n -&gt; n &gt;= 75).toList();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-013" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">What is the main purpose of Optional in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">represents a value that may be absent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">represents a separate path of execution</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lets a program inspect classes and members at runtime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides a short implementation of a functional interface</li>
+  </ul>
+  <p class="question-explanation">Optional represents a value that may be absent. Example: Optional&lt;String&gt; findName();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-014" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: return a possibly missing search result without returning null?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Comparator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda expression</li>
+  </ul>
+  <p class="question-explanation">Optional is suitable because it represents a value that may be absent. Example: Optional&lt;String&gt; findName();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-015" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Optional&lt;String&gt; findName();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">Optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generics</li>
+  </ul>
+  <p class="question-explanation">The example uses Optional: it represents a value that may be absent.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-016" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which task is a common use of Optional in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combine tasks that finish later without blocking every step</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represent a limited set of order states</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">return a possibly missing search result without returning null</li>
+  </ul>
+  <p class="question-explanation">Optional can be used to return a possibly missing search result without returning null. Example: Optional&lt;String&gt; findName();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-017" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">What is the main purpose of abstract class in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents a value that may be absent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">processes sequences of data using operations such as filter and map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provides a base class that can contain shared code and abstract methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">represents a result that may become available asynchronously</li>
+  </ul>
+  <p class="question-explanation">abstract class provides a base class that can contain shared code and abstract methods. Example: abstract class Shape { abstract double area(); }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-018" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: share common fields while requiring subclasses to implement a method?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">abstract class</li>
+  </ul>
+  <p class="question-explanation">abstract class is suitable because it provides a base class that can contain shared code and abstract methods. Example: abstract class Shape { abstract double area(); }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-019" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>abstract class Shape { abstract double area(); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">abstract class</li>
+  </ul>
+  <p class="question-explanation">The example uses abstract class: it provides a base class that can contain shared code and abstract methods.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-020" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which task is a common use of abstract class in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represent a limited set of order states</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a compact operation to a collection method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sort students by their names</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">share common fields while requiring subclasses to implement a method</li>
+  </ul>
+  <p class="question-explanation">abstract class can be used to share common fields while requiring subclasses to implement a method. Example: abstract class Shape { abstract double area(); }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-021" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">What is the main purpose of polymorphism in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">allows a parent type to refer to objects of different child types</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allows classes and methods to work with specified types</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represents a result that may become available asynchronously</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">automatically closes resources that implement AutoCloseable</li>
+  </ul>
+  <p class="question-explanation">polymorphism allows a parent type to refer to objects of different child types. Example: Shape shape = new Circle();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-022" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: call an overridden method without checking each concrete class?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">annotation</li>
+  </ul>
+  <p class="question-explanation">polymorphism is suitable because it allows a parent type to refer to objects of different child types. Example: Shape shape = new Circle();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-023" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Shape shape = new Circle();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reflection</li>
+  </ul>
+  <p class="question-explanation">The example uses polymorphism: it allows a parent type to refer to objects of different child types.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-024" data-level="Advanced" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which task is a common use of polymorphism in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">call an overridden method without checking each concrete class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sort students by their names</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">read a file and ensure it closes afterward</li>
+  </ul>
+  <p class="question-explanation">polymorphism can be used to call an overridden method without checking each concrete class. Example: Shape shape = new Circle();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-025" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">What is the main purpose of synchronized in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a short implementation of a functional interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">coordinates access to a block or method so only one thread at a time holds its monitor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines a custom ordering for objects</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">declares a compact data carrier with generated accessors and common methods</li>
+  </ul>
+  <p class="question-explanation">synchronized coordinates access to a block or method so only one thread at a time holds its monitor. Example: synchronized (lock) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-026" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: protect shared data from simultaneous updates?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">record</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">synchronized</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">abstract class</li>
+  </ul>
+  <p class="question-explanation">synchronized is suitable because it coordinates access to a block or method so only one thread at a time holds its monitor. Example: synchronized (lock) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-027" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>synchronized (lock) { count++; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">synchronized</li>
+  </ul>
+  <p class="question-explanation">The example uses synchronized: it coordinates access to a block or method so only one thread at a time holds its monitor.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-028" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which task is a common use of synchronized in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">protect shared data from simultaneous updates</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">represent a limited set of order states</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read a file and ensure it closes afterward</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">inspect a class when its type is not known at compile time</li>
+  </ul>
+  <p class="question-explanation">synchronized can be used to protect shared data from simultaneous updates. Example: synchronized (lock) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-029" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">What is the main purpose of Thread in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">coordinates access to a block or method so only one thread at a time holds its monitor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets a program inspect classes and members at runtime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">represents a separate path of execution</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides a short implementation of a functional interface</li>
+  </ul>
+  <p class="question-explanation">Thread represents a separate path of execution. Example: Thread worker = new Thread(task);</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-030" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: run a task concurrently with the main thread?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Comparator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">record</li>
+  </ul>
+  <p class="question-explanation">Thread is suitable because it represents a separate path of execution. Example: Thread worker = new Thread(task);</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-031" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Thread worker = new Thread(task);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">Thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Optional</li>
+  </ul>
+  <p class="question-explanation">The example uses Thread: it represents a separate path of execution.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-032" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which task is a common use of Thread in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a compact operation to a collection method</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read a file and ensure it closes afterward</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">call an overridden method without checking each concrete class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">run a task concurrently with the main thread</li>
+  </ul>
+  <p class="question-explanation">Thread can be used to run a task concurrently with the main thread. Example: Thread worker = new Thread(task);</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-033" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What is the main purpose of try-with-resources in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a short implementation of a functional interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">coordinates access to a block or method so only one thread at a time holds its monitor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">declares a compact data carrier with generated accessors and common methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">automatically closes resources that implement AutoCloseable</li>
+  </ul>
+  <p class="question-explanation">try-with-resources automatically closes resources that implement AutoCloseable. Example: try (var reader = Files.newBufferedReader(path)) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-034" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: read a file and ensure it closes afterward?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reflection</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Thread</li>
+  </ul>
+  <p class="question-explanation">try-with-resources is suitable because it automatically closes resources that implement AutoCloseable. Example: try (var reader = Files.newBufferedReader(path)) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-035" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>try (var reader = Files.newBufferedReader(path)) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">try-with-resources</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda expression</li>
+  </ul>
+  <p class="question-explanation">The example uses try-with-resources: it automatically closes resources that implement AutoCloseable.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-036" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which task is a common use of try-with-resources in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inspect a class when its type is not known at compile time</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">read a file and ensure it closes afterward</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">protect shared data from simultaneous updates</li>
+  </ul>
+  <p class="question-explanation">try-with-resources can be used to read a file and ensure it closes afterward. Example: try (var reader = Files.newBufferedReader(path)) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-037" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">What is the main purpose of enum in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allows classes and methods to work with specified types</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">processes sequences of data using operations such as filter and map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">defines a fixed set of named constants</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">adds metadata that tools or the compiler can inspect</li>
+  </ul>
+  <p class="question-explanation">enum defines a fixed set of named constants. Example: enum Status { NEW, PAID, SHIPPED }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-038" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: represent a limited set of order states?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Optional</li>
+  </ul>
+  <p class="question-explanation">enum is suitable because it defines a fixed set of named constants. Example: enum Status { NEW, PAID, SHIPPED }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-039" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>enum Status { NEW, PAID, SHIPPED }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">enum</li>
+  </ul>
+  <p class="question-explanation">The example uses enum: it defines a fixed set of named constants.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-040" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which task is a common use of enum in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sort students by their names</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combine tasks that finish later without blocking every step</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">run a task concurrently with the main thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">represent a limited set of order states</li>
+  </ul>
+  <p class="question-explanation">enum can be used to represent a limited set of order states. Example: enum Status { NEW, PAID, SHIPPED }</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-041" data-level="Advanced" data-topic="Metadata">
+  <h3 class="question-text">What is the main purpose of annotation in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allows a parent type to refer to objects of different child types</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">adds metadata that tools or the compiler can inspect</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">automatically closes resources that implement AutoCloseable</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allows classes and methods to work with specified types</li>
+  </ul>
+  <p class="question-explanation">annotation adds metadata that tools or the compiler can inspect. Example: @Override</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-042" data-level="Advanced" data-topic="Metadata">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: mark a method as an override?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">annotation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Optional</li>
+  </ul>
+  <p class="question-explanation">annotation is suitable because it adds metadata that tools or the compiler can inspect. Example: @Override</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-043" data-level="Advanced" data-topic="Metadata">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@Override</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">record</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">annotation</li>
+  </ul>
+  <p class="question-explanation">The example uses annotation: it adds metadata that tools or the compiler can inspect.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-044" data-level="Advanced" data-topic="Metadata">
+  <h3 class="question-text">Which task is a common use of annotation in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">mark a method as an override</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">run a task concurrently with the main thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sort students by their names</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+  </ul>
+  <p class="question-explanation">annotation can be used to mark a method as an override. Example: @Override</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-045" data-level="Advanced" data-topic="Advanced Java">
+  <h3 class="question-text">What is the main purpose of reflection in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">lets a program inspect classes and members at runtime</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">coordinates access to a block or method so only one thread at a time holds its monitor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">declares a compact data carrier with generated accessors and common methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides a short implementation of a functional interface</li>
+  </ul>
+  <p class="question-explanation">reflection lets a program inspect classes and members at runtime. Example: Class&lt;?&gt; type = object.getClass();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-046" data-level="Advanced" data-topic="Advanced Java">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: inspect a class when its type is not known at compile time?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reflection</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Comparator</li>
+  </ul>
+  <p class="question-explanation">reflection is suitable because it lets a program inspect classes and members at runtime. Example: Class&lt;?&gt; type = object.getClass();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-047" data-level="Advanced" data-topic="Advanced Java">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Class&lt;?&gt; type = object.getClass();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">synchronized</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reflection</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Stream API</li>
+  </ul>
+  <p class="question-explanation">The example uses reflection: it lets a program inspect classes and members at runtime.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-048" data-level="Advanced" data-topic="Advanced Java">
+  <h3 class="question-text">Which task is a common use of reflection in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">mark a method as an override</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">inspect a class when its type is not known at compile time</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">filter and transform a collection in a pipeline</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">run a task concurrently with the main thread</li>
+  </ul>
+  <p class="question-explanation">reflection can be used to inspect a class when its type is not known at compile time. Example: Class&lt;?&gt; type = object.getClass();</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-049" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of Comparator in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents a separate path of execution</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">defines a custom ordering for objects</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">allows classes and methods to work with specified types</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allows a parent type to refer to objects of different child types</li>
+  </ul>
+  <p class="question-explanation">Comparator defines a custom ordering for objects. Example: students.sort(Comparator.comparing(Student::getName));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-050" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: sort students by their names?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">Comparator</li>
+  </ul>
+  <p class="question-explanation">Comparator is suitable because it defines a custom ordering for objects. Example: students.sort(Comparator.comparing(Student::getName));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-051" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>students.sort(Comparator.comparing(Student::getName));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Comparator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">try-with-resources</li>
+  </ul>
+  <p class="question-explanation">The example uses Comparator: it defines a custom ordering for objects.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-052" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of Comparator in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share common fields while requiring subclasses to implement a method</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combine tasks that finish later without blocking every step</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">call an overridden method without checking each concrete class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">sort students by their names</li>
+  </ul>
+  <p class="question-explanation">Comparator can be used to sort students by their names. Example: students.sort(Comparator.comparing(Student::getName));</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-053" data-level="Advanced" data-topic="Data Types">
+  <h3 class="question-text">What is the main purpose of record in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">declares a compact data carrier with generated accessors and common methods</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provides a base class that can contain shared code and abstract methods</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represents a result that may become available asynchronously</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines a fixed set of named constants</li>
+  </ul>
+  <p class="question-explanation">record declares a compact data carrier with generated accessors and common methods. Example: record Point(int x, int y) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-054" data-level="Advanced" data-topic="Data Types">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: represent immutable data such as a coordinate pair?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">record</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">try-with-resources</li>
+  </ul>
+  <p class="question-explanation">record is suitable because it declares a compact data carrier with generated accessors and common methods. Example: record Point(int x, int y) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-055" data-level="Advanced" data-topic="Data Types">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>record Point(int x, int y) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reflection</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">record</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">annotation</li>
+  </ul>
+  <p class="question-explanation">The example uses record: it declares a compact data carrier with generated accessors and common methods.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-056" data-level="Advanced" data-topic="Data Types">
+  <h3 class="question-text">Which task is a common use of record in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">return a possibly missing search result without returning null</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">represent immutable data such as a coordinate pair</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">call an overridden method without checking each concrete class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">filter and transform a collection in a pipeline</li>
+  </ul>
+  <p class="question-explanation">record can be used to represent immutable data such as a coordinate pair. Example: record Point(int x, int y) {}</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-057" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">What is the main purpose of CompletableFuture in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">represents a result that may become available asynchronously</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">declares a compact data carrier with generated accessors and common methods</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">adds metadata that tools or the compiler can inspect</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides a short implementation of a functional interface</li>
+  </ul>
+  <p class="question-explanation">CompletableFuture represents a result that may become available asynchronously. Example: CompletableFuture.supplyAsync(() -&gt; loadData());</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-058" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is best for this task: combine tasks that finish later without blocking every step?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reflection</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">annotation</li>
+  </ul>
+  <p class="question-explanation">CompletableFuture is suitable because it represents a result that may become available asynchronously. Example: CompletableFuture.supplyAsync(() -&gt; loadData());</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-059" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Java syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>CompletableFuture.supplyAsync(() -&gt; loadData());</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Thread</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">synchronized</li>
+  </ul>
+  <p class="question-explanation">The example uses CompletableFuture: it represents a result that may become available asynchronously.</p>
+</article>
+
+<article class="question-item" data-id="java-advanced-060" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which task is a common use of CompletableFuture in Java?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represent immutable data such as a coordinate pair</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">call an overridden method without checking each concrete class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">combine tasks that finish later without blocking every step</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">mark a method as an override</li>
+  </ul>
+  <p class="question-explanation">CompletableFuture can be used to combine tasks that finish later without blocking every step. Example: CompletableFuture.supplyAsync(() -&gt; loadData());</p>
+</article>

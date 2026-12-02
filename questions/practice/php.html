@@ -1,0 +1,343 @@
+<!-- PHP practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="php-practice-01" data-level="Practice" data-topic="Variables">
+  <h3 class="question-text">You need to store a person’s name in a variable. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">$variable</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">if statement</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">require</li>
+  </ul>
+  <p class="question-explanation">Use $variable: it stores a value under a variable name, which begins with a dollar sign. Example: $name = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-02" data-level="Practice" data-topic="Output">
+  <h3 class="question-text">You need to display a greeting in the response. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">echo</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">namespace</li>
+  </ul>
+  <p class="question-explanation">Use echo: it outputs one or more strings. Example: echo &quot;Hello, PHP!&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-03" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a short message. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">$_POST</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">trait</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">string</li>
+  </ul>
+  <p class="question-explanation">Use string: it stores a sequence of text characters. Example: $message = &quot;Welcome&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-04" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to keep a list of student names. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">interface</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">array</li>
+  </ul>
+  <p class="question-explanation">Use array: it stores multiple values in one variable. Example: $names = [&quot;Ana&quot;, &quot;Ben&quot;];</p>
+</article>
+
+<article class="question-item" data-id="php-practice-05" data-level="Practice" data-topic="Conditions">
+  <h3 class="question-text">You need to check whether a score meets a passing mark. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>if ($score &gt;= 75) { echo &quot;Pass&quot;; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">if statement</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">abstract class</li>
+  </ul>
+  <p class="question-explanation">Use if statement: it runs a block when a condition is true. Example: if ($score &gt;= 75) { echo &quot;Pass&quot;; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-06" data-level="Practice" data-topic="Loops">
+  <h3 class="question-text">You need to display every name in a list. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">foreach</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closure</li>
+  </ul>
+  <p class="question-explanation">Use foreach: it loops through each item in an array or iterable. Example: foreach ($names as $name) { echo $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-07" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create one reusable greeting operation. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">function</li>
+  </ul>
+  <p class="question-explanation">Use function: it defines reusable behavior that can accept parameters and return a value. Example: function greet($name) { return &quot;Hi &quot; . $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-08" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to store a student record using name and age keys. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">trait</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">$_POST</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">type declaration</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">associative array</li>
+  </ul>
+  <p class="question-explanation">Use associative array: it stores values using named keys instead of only numeric indexes. Example: $student = [&quot;name&quot; =&gt; &quot;Mia&quot;, &quot;age&quot; =&gt; 18];</p>
+</article>
+
+<article class="question-item" data-id="php-practice-09" data-level="Practice" data-topic="File Organization">
+  <h3 class="question-text">You need to reuse a shared navigation file while allowing the page to continue after a missing include. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">null coalescing operator (??)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">include</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">interface</li>
+  </ul>
+  <p class="question-explanation">Use include: it loads and evaluates another PHP file, with a warning if it cannot be loaded. Example: include &quot;nav.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-10" data-level="Practice" data-topic="File Organization">
+  <h3 class="question-text">You need to load a file that the page must have to run correctly. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>require &quot;config.php&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">require</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">match expression</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">class</li>
+  </ul>
+  <p class="question-explanation">Use require: it loads another PHP file and stops with an error if it cannot be loaded. Example: require &quot;config.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-11" data-level="Practice" data-topic="Superglobals">
+  <h3 class="question-text">You need to read a search term from a query string. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">$_GET</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">PDO prepared statement</li>
+  </ul>
+  <p class="question-explanation">Use $_GET: it contains values sent through URL query parameters. Example: $term = $_GET[&quot;q&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-12" data-level="Practice" data-topic="Superglobals">
+  <h3 class="question-text">You need to read a form field submitted in the request body. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">declare(strict_types=1)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">$_POST</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generator</li>
+  </ul>
+  <p class="question-explanation">Use $_POST: it contains form values sent using the POST request method. Example: $email = $_POST[&quot;email&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-13" data-level="Practice" data-topic="Sessions">
+  <h3 class="question-text">You need to keep a user’s signed-in state between pages. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">session</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">type declaration</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">trait</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">late static binding</li>
+  </ul>
+  <p class="question-explanation">Use session: it stores user-specific data across multiple requests on the server. Example: session_start(); $_SESSION[&quot;user_id&quot;] = 5;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-14" data-level="Practice" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">You need to model a Student with a name property. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">null coalescing operator (??)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">attribute</li>
+  </ul>
+  <p class="question-explanation">Use class: it defines a custom object type with properties and methods. Example: class Student { public string $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-15" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to handle a database operation that may fail. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>try { runTask(); } catch (Throwable $error) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Iterator interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">try / catch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">match expression</li>
+  </ul>
+  <p class="question-explanation">Use try / catch: it handles exceptions thrown by code. Example: try { runTask(); } catch (Throwable $error) {}</p>
+</article>
+
+<article class="question-item" data-id="php-practice-16" data-level="Practice" data-topic="Organization">
+  <h3 class="question-text">You need to group related application classes under one name. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">PDO prepared statement</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">namespace</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">finally block</li>
+  </ul>
+  <p class="question-explanation">Use namespace: it organizes classes and functions and helps avoid naming collisions. Example: namespace App\Models;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-17" data-level="Practice" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">You need to reuse logging methods in unrelated classes. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">$variable</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">declare(strict_types=1)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">trait</li>
+  </ul>
+  <p class="question-explanation">Use trait: it shares reusable methods across multiple classes. Example: trait LogsActivity { public function log() {} }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-18" data-level="Practice" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">You need to require different payment classes to provide a pay method. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">echo</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">late static binding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">type declaration</li>
+  </ul>
+  <p class="question-explanation">Use interface: it defines methods that implementing classes must provide. Example: interface Payment { public function pay(): void; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-19" data-level="Practice" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">You need to share common behavior while requiring subclasses to implement a method. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">string</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">attribute</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">abstract class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">null coalescing operator (??)</li>
+  </ul>
+  <p class="question-explanation">Use abstract class: it provides a base class that cannot be instantiated directly. Example: abstract class Shape { abstract public function area(): float; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-20" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to pass a custom callback to an array operation. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>$double = function ($n) { return $n * 2; };</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Iterator interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">match expression</li>
+  </ul>
+  <p class="question-explanation">Use closure: it represents an anonymous function that can be stored or passed as a value. Example: $double = function ($n) { return $n * 2; };</p>
+</article>
+
+<article class="question-item" data-id="php-practice-21" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to process a large sequence one item at a time. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">if statement</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">finally block</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">generator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">PDO prepared statement</li>
+  </ul>
+  <p class="question-explanation">Use generator: it produces values gradually using yield instead of building the whole result first. Example: function numbers() { yield 1; yield 2; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-22" data-level="Practice" data-topic="Type System">
+  <h3 class="question-text">You need to make a function require an integer and return a string. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">declare(strict_types=1)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">$variable</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">type declaration</li>
+  </ul>
+  <p class="question-explanation">Use type declaration: it states the expected type of a parameter, property or return value. Example: function label(int $id): string { return (string) $id; }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-23" data-level="Practice" data-topic="Operators">
+  <h3 class="question-text">You need to provide a default value for an optional form field. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">null coalescing operator (??)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">echo</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">late static binding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">function</li>
+  </ul>
+  <p class="question-explanation">Use null coalescing operator (??): it uses a fallback value when the left side is missing or null. Example: $name = $_POST[&quot;name&quot;] ?? &quot;Guest&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-practice-24" data-level="Practice" data-topic="Control Flow">
+  <h3 class="question-text">You need to map a status code to a readable label. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">match expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">string</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">attribute</li>
+  </ul>
+  <p class="question-explanation">Use match expression: it returns a value based on strict matching against one expression. Example: $label = match ($status) { 200 =&gt; &quot;OK&quot;, default =&gt; &quot;Other&quot; };</p>
+</article>
+
+<article class="question-item" data-id="php-practice-25" data-level="Practice" data-topic="Database">
+  <h3 class="question-text">You need to safely query a database using a user-provided ID. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>$stmt = $pdo-&gt;prepare(&quot;SELECT * FROM users WHERE id = ?&quot;);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Iterator interface</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">PDO prepared statement</li>
+  </ul>
+  <p class="question-explanation">Use PDO prepared statement: it runs SQL with bound values instead of inserting user input directly into query text. Example: $stmt = $pdo-&gt;prepare(&quot;SELECT * FROM users WHERE id = ?&quot;);</p>
+</article>
+
+<article class="question-item" data-id="php-practice-26" data-level="Practice" data-topic="Type System">
+  <h3 class="question-text">You need to make scalar type declarations enforce stricter argument checking. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">if statement</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">declare(strict_types=1)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">finally block</li>
+  </ul>
+  <p class="question-explanation">Use declare(strict_types=1): it enables stricter scalar type checking for calls made from that file. Example: declare(strict_types=1);</p>
+</article>
+
+<article class="question-item" data-id="php-practice-27" data-level="Practice" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">You need to let an inherited static method refer to the called child class. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">late static binding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">$variable</li>
+  </ul>
+  <p class="question-explanation">Use late static binding: it resolves a static call using the class that was originally called at runtime. Example: return new static();</p>
+</article>
+
+<article class="question-item" data-id="php-practice-28" data-level="Practice" data-topic="Metadata">
+  <h3 class="question-text">You need to attach route or validation metadata to a class or method. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">attribute</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">echo</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">$_POST</li>
+  </ul>
+  <p class="question-explanation">Use attribute: it adds structured metadata to classes, methods or other declarations. Example: #[Route(&quot;/home&quot;)]</p>
+</article>
+
+<article class="question-item" data-id="php-practice-29" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to make a custom collection usable in foreach. Which PHP syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Iterator interface</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">string</li>
+  </ul>
+  <p class="question-explanation">Use Iterator interface: it defines methods for traversing an object’s values. Example: class Items implements Iterator { /* methods */ }</p>
+</article>
+
+<article class="question-item" data-id="php-practice-30" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to release a resource regardless of success or failure. Which PHP syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>try { work(); } finally { closeResource(); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">finally block</li>
+  </ul>
+  <p class="question-explanation">Use finally block: it runs cleanup code after try and catch processing whether an exception occurred or not. Example: try { work(); } finally { closeResource(); }</p>
+</article>

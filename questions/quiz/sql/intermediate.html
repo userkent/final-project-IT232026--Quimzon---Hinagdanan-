@@ -1,0 +1,457 @@
+<!-- SQL Intermediate quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="sql-intermediate-001" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">What is the main purpose of UPDATE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">changes values in existing rows</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">gives a column or table a temporary query name</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">removes rows that match a condition</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">combines related rows from two tables</li>
+  </ul>
+  <p class="question-explanation">UPDATE changes values in existing rows. Example: UPDATE Students SET score = 90 WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-002" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: change one student’s score?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">JOIN</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">UPDATE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">LIMIT</li>
+  </ul>
+  <p class="question-explanation">UPDATE is suitable because it changes values in existing rows. Example: UPDATE Students SET score = 90 WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-003" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>UPDATE Students SET score = 90 WHERE id = 1;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">UPDATE</li>
+  </ul>
+  <p class="question-explanation">The example uses UPDATE: it changes values in existing rows.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-004" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which task is a common use of UPDATE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">find names that begin with the letter A</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">count how many students are in a table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">change one student’s score</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show each student together with their course name</li>
+  </ul>
+  <p class="question-explanation">UPDATE can be used to change one student’s score. Example: UPDATE Students SET score = 90 WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-005" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">What is the main purpose of DELETE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">matches text against a pattern</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">gives a column or table a temporary query name</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">removes rows that match a condition</li>
+  </ul>
+  <p class="question-explanation">DELETE removes rows that match a condition. Example: DELETE FROM Students WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-006" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: remove one old record by its ID?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">DELETE</li>
+  </ul>
+  <p class="question-explanation">DELETE is suitable because it removes rows that match a condition. Example: DELETE FROM Students WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-007" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>DELETE FROM Students WHERE id = 1;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AS alias</li>
+  </ul>
+  <p class="question-explanation">The example uses DELETE: it removes rows that match a condition.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-008" data-level="Intermediate" data-topic="Data Changes">
+  <h3 class="question-text">Which task is a common use of DELETE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">remove one old record by its ID</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">list each course ID only once</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">change one student’s score</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">count students in each course</li>
+  </ul>
+  <p class="question-explanation">DELETE can be used to remove one old record by its ID. Example: DELETE FROM Students WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-009" data-level="Intermediate" data-topic="Joins">
+  <h3 class="question-text">What is the main purpose of JOIN in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">removes rows that match a condition</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">groups rows that share values so aggregate functions can be calculated</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">filters grouped results after aggregation</li>
+  </ul>
+  <p class="question-explanation">JOIN combines related rows from two tables. Example: SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-010" data-level="Intermediate" data-topic="Joins">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show each student together with their course name?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">AS alias</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">JOIN</li>
+  </ul>
+  <p class="question-explanation">JOIN is suitable because it combines related rows from two tables. Example: SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-011" data-level="Intermediate" data-topic="Joins">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UPDATE</li>
+  </ul>
+  <p class="question-explanation">The example uses JOIN: it combines related rows from two tables.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-012" data-level="Intermediate" data-topic="Joins">
+  <h3 class="question-text">Which task is a common use of JOIN in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">count students in each course</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">show each student together with their course name</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">show only the first five results</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show only courses with more than ten students</li>
+  </ul>
+  <p class="question-explanation">JOIN can be used to show each student together with their course name. Example: SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-013" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">What is the main purpose of GROUP BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">counts rows or non-null values</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">groups rows that share values so aggregate functions can be calculated</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">filters grouped results after aggregation</li>
+  </ul>
+  <p class="question-explanation">GROUP BY groups rows that share values so aggregate functions can be calculated. Example: SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-014" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: count students in each course?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">GROUP BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">AS alias</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">HAVING</li>
+  </ul>
+  <p class="question-explanation">GROUP BY is suitable because it groups rows that share values so aggregate functions can be calculated. Example: SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-015" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">GROUP BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">LIMIT</li>
+  </ul>
+  <p class="question-explanation">The example uses GROUP BY: it groups rows that share values so aggregate functions can be calculated.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-016" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which task is a common use of GROUP BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">count how many students are in a table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show each student together with their course name</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">count students in each course</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">return a calculated column under a readable label</li>
+  </ul>
+  <p class="question-explanation">GROUP BY can be used to count students in each course. Example: SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-017" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">What is the main purpose of HAVING in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">filters grouped results after aggregation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">matches text against a pattern</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">removes rows that match a condition</li>
+  </ul>
+  <p class="question-explanation">HAVING filters grouped results after aggregation. Example: GROUP BY course_id HAVING COUNT(*) &gt; 10</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-018" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show only courses with more than ten students?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">HAVING</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">GROUP BY</li>
+  </ul>
+  <p class="question-explanation">HAVING is suitable because it filters grouped results after aggregation. Example: GROUP BY course_id HAVING COUNT(*) &gt; 10</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-019" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>GROUP BY course_id HAVING COUNT(*) &gt; 10</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">HAVING</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">DELETE</li>
+  </ul>
+  <p class="question-explanation">The example uses HAVING: it filters grouped results after aggregation.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-020" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which task is a common use of HAVING in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">change one student’s score</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">show only courses with more than ten students</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">return a calculated column under a readable label</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show each student together with their course name</li>
+  </ul>
+  <p class="question-explanation">HAVING can be used to show only courses with more than ten students. Example: GROUP BY course_id HAVING COUNT(*) &gt; 10</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-021" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">What is the main purpose of DISTINCT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">removes duplicate result rows</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">filters grouped results after aggregation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">changes values in existing rows</li>
+  </ul>
+  <p class="question-explanation">DISTINCT removes duplicate result rows. Example: SELECT DISTINCT course_id FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-022" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: list each course ID only once?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">DISTINCT</li>
+  </ul>
+  <p class="question-explanation">DISTINCT is suitable because it removes duplicate result rows. Example: SELECT DISTINCT course_id FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-023" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT DISTINCT course_id FROM Students;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AS alias</li>
+  </ul>
+  <p class="question-explanation">The example uses DISTINCT: it removes duplicate result rows.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-024" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which task is a common use of DISTINCT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">return a calculated column under a readable label</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">find names that begin with the letter A</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">list each course ID only once</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove one old record by its ID</li>
+  </ul>
+  <p class="question-explanation">DISTINCT can be used to list each course ID only once. Example: SELECT DISTINCT course_id FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-025" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">What is the main purpose of COUNT() in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">counts rows or non-null values</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">removes rows that match a condition</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">removes duplicate result rows</li>
+  </ul>
+  <p class="question-explanation">COUNT() counts rows or non-null values. Example: SELECT COUNT(*) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-026" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: count how many students are in a table?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">UPDATE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">COUNT()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">DELETE</li>
+  </ul>
+  <p class="question-explanation">COUNT() is suitable because it counts rows or non-null values. Example: SELECT COUNT(*) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-027" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT COUNT(*) FROM Students;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">COUNT()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AS alias</li>
+  </ul>
+  <p class="question-explanation">The example uses COUNT(): it counts rows or non-null values.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-028" data-level="Intermediate" data-topic="Aggregation">
+  <h3 class="question-text">Which task is a common use of COUNT() in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">return a calculated column under a readable label</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">count students in each course</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">show only courses with more than ten students</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">count how many students are in a table</li>
+  </ul>
+  <p class="question-explanation">COUNT() can be used to count how many students are in a table. Example: SELECT COUNT(*) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-029" data-level="Intermediate" data-topic="Filtering">
+  <h3 class="question-text">What is the main purpose of LIKE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines related rows from two tables</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">filters grouped results after aggregation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">matches text against a pattern</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">restricts the number of rows returned in databases that support it</li>
+  </ul>
+  <p class="question-explanation">LIKE matches text against a pattern. Example: WHERE name LIKE &#x27;A%&#x27;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-030" data-level="Intermediate" data-topic="Filtering">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: find names that begin with the letter A?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LIMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">LIKE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">COUNT()</li>
+  </ul>
+  <p class="question-explanation">LIKE is suitable because it matches text against a pattern. Example: WHERE name LIKE &#x27;A%&#x27;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-031" data-level="Intermediate" data-topic="Filtering">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>WHERE name LIKE &#x27;A%&#x27;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">UPDATE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">AS alias</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">LIKE</li>
+  </ul>
+  <p class="question-explanation">The example uses LIKE: it matches text against a pattern.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-032" data-level="Intermediate" data-topic="Filtering">
+  <h3 class="question-text">Which task is a common use of LIKE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">list each course ID only once</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">remove one old record by its ID</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">change one student’s score</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">find names that begin with the letter A</li>
+  </ul>
+  <p class="question-explanation">LIKE can be used to find names that begin with the letter A. Example: WHERE name LIKE &#x27;A%&#x27;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-033" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">What is the main purpose of LIMIT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">matches text against a pattern</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">restricts the number of rows returned in databases that support it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">changes values in existing rows</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">removes duplicate result rows</li>
+  </ul>
+  <p class="question-explanation">LIMIT restricts the number of rows returned in databases that support it. Example: SELECT * FROM Students LIMIT 5;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-034" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show only the first five results?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">GROUP BY</li>
+  </ul>
+  <p class="question-explanation">LIMIT is suitable because it restricts the number of rows returned in databases that support it. Example: SELECT * FROM Students LIMIT 5;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-035" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT * FROM Students LIMIT 5;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">LIMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">COUNT()</li>
+  </ul>
+  <p class="question-explanation">The example uses LIMIT: it restricts the number of rows returned in databases that support it.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-036" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which task is a common use of LIMIT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">remove one old record by its ID</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">find names that begin with the letter A</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">count how many students are in a table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">show only the first five results</li>
+  </ul>
+  <p class="question-explanation">LIMIT can be used to show only the first five results. Example: SELECT * FROM Students LIMIT 5;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-037" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">What is the main purpose of AS alias in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">changes values in existing rows</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">gives a column or table a temporary query name</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">groups rows that share values so aggregate functions can be calculated</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">removes rows that match a condition</li>
+  </ul>
+  <p class="question-explanation">AS alias gives a column or table a temporary query name. Example: SELECT score * 2 AS doubled_score FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-038" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: return a calculated column under a readable label?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">AS alias</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">JOIN</li>
+  </ul>
+  <p class="question-explanation">AS alias is suitable because it gives a column or table a temporary query name. Example: SELECT score * 2 AS doubled_score FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-039" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT score * 2 AS doubled_score FROM Students;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">AS alias</li>
+  </ul>
+  <p class="question-explanation">The example uses AS alias: it gives a column or table a temporary query name.</p>
+</article>
+
+<article class="question-item" data-id="sql-intermediate-040" data-level="Intermediate" data-topic="Queries">
+  <h3 class="question-text">Which task is a common use of AS alias in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">return a calculated column under a readable label</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show only courses with more than ten students</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">remove one old record by its ID</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">find names that begin with the letter A</li>
+  </ul>
+  <p class="question-explanation">AS alias can be used to return a calculated column under a readable label. Example: SELECT score * 2 AS doubled_score FROM Students;</p>
+</article>

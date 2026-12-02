@@ -1,0 +1,682 @@
+<!-- SQL Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="sql-advanced-001" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">What is the main purpose of primary key in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">uniquely identifies each row in a table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uses one query inside another query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">names a temporary query result that can be referenced by the statement</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">groups database operations into one unit of work</li>
+  </ul>
+  <p class="question-explanation">primary key uniquely identifies each row in a table. Example: id INTEGER PRIMARY KEY</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-002" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: ensure each student record has a unique ID?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">primary key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">transaction</li>
+  </ul>
+  <p class="question-explanation">primary key is suitable because it uniquely identifies each row in a table. Example: id INTEGER PRIMARY KEY</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-003" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>id INTEGER PRIMARY KEY</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">primary key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">The example uses primary key: it uniquely identifies each row in a table.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-004" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which task is a common use of primary key in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">rank students while keeping each student row visible</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">find students who have at least one submitted quiz</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">ensure each student record has a unique ID</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">apply a ranking function across a selected set of rows</li>
+  </ul>
+  <p class="question-explanation">primary key can be used to ensure each student record has a unique ID. Example: id INTEGER PRIMARY KEY</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-005" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of common table expression (CTE) in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">makes the changes in the current transaction permanent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uniquely identifies each row in a table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">names a temporary query result that can be referenced by the statement</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calculates a result across related rows without collapsing them into one group row</li>
+  </ul>
+  <p class="question-explanation">common table expression (CTE) names a temporary query result that can be referenced by the statement. Example: WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-006" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: break a long query into a readable named step?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">index</li>
+  </ul>
+  <p class="question-explanation">common table expression (CTE) is suitable because it names a temporary query result that can be referenced by the statement. Example: WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-007" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">transaction</li>
+  </ul>
+  <p class="question-explanation">The example uses common table expression (CTE): it names a temporary query result that can be referenced by the statement.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-008" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of common table expression (CTE) in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">break a long query into a readable named step</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">speed up frequent lookups by student ID</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ensure each student record has a unique ID</li>
+  </ul>
+  <p class="question-explanation">common table expression (CTE) can be used to break a long query into a readable named step. Example: WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-009" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of window function in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">calculates a result across related rows without collapsing them into one group row</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combines result sets and keeps duplicate rows</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">undoes uncommitted changes in the current transaction</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">groups database operations into one unit of work</li>
+  </ul>
+  <p class="question-explanation">window function calculates a result across related rows without collapsing them into one group row. Example: SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-010" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: rank students while keeping each student row visible?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">window function</li>
+  </ul>
+  <p class="question-explanation">window function is suitable because it calculates a result across related rows without collapsing them into one group row. Example: SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-011" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">window function</li>
+  </ul>
+  <p class="question-explanation">The example uses window function: it calculates a result across related rows without collapsing them into one group row.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-012" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of window function in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">break a long query into a readable named step</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">rank students while keeping each student row visible</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ensure each student record has a unique ID</li>
+  </ul>
+  <p class="question-explanation">window function can be used to rank students while keeping each student row visible. Example: SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-013" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of OVER() in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">makes the changes in the current transaction permanent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combines result sets and keeps duplicate rows</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">defines the window used by a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">names a temporary query result that can be referenced by the statement</li>
+  </ul>
+  <p class="question-explanation">OVER() defines the window used by a window function. Example: RANK() OVER (ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-014" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: apply a ranking function across a selected set of rows?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">OVER()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">EXISTS</li>
+  </ul>
+  <p class="question-explanation">OVER() is suitable because it defines the window used by a window function. Example: RANK() OVER (ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-015" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>RANK() OVER (ORDER BY score DESC)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">OVER()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">LEFT JOIN</li>
+  </ul>
+  <p class="question-explanation">The example uses OVER(): it defines the window used by a window function.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-016" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of OVER() in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">rank students separately inside each course</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show all students even when no course is assigned</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">speed up frequent lookups by student ID</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">apply a ranking function across a selected set of rows</li>
+  </ul>
+  <p class="question-explanation">OVER() can be used to apply a ranking function across a selected set of rows. Example: RANK() OVER (ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-017" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of PARTITION BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">divides rows into groups for a window function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">groups database operations into one unit of work</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">calculates a result across related rows without collapsing them into one group row</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">makes the changes in the current transaction permanent</li>
+  </ul>
+  <p class="question-explanation">PARTITION BY divides rows into groups for a window function. Example: RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-018" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: rank students separately inside each course?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">PARTITION BY is suitable because it divides rows into groups for a window function. Example: RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-019" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">The example uses PARTITION BY: it divides rows into groups for a window function.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-020" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of PARTITION BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">rank students separately inside each course</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">compare each score with the average score</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ensure each student record has a unique ID</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show all students even when no course is assigned</li>
+  </ul>
+  <p class="question-explanation">PARTITION BY can be used to rank students separately inside each course. Example: RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-021" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">What is the main purpose of index in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">calculates a result across related rows without collapsing them into one group row</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">undoes uncommitted changes in the current transaction</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keeps every row from the left table and matching rows from the right table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">helps a database find rows more efficiently for suitable queries</li>
+  </ul>
+  <p class="question-explanation">index helps a database find rows more efficiently for suitable queries. Example: CREATE INDEX idx_student_id ON Students(id);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-022" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: speed up frequent lookups by student ID?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">OVER()</li>
+  </ul>
+  <p class="question-explanation">index is suitable because it helps a database find rows more efficiently for suitable queries. Example: CREATE INDEX idx_student_id ON Students(id);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-023" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>CREATE INDEX idx_student_id ON Students(id);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ROLLBACK</li>
+  </ul>
+  <p class="question-explanation">The example uses index: it helps a database find rows more efficiently for suitable queries.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-024" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which task is a common use of index in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">update related records as one logical operation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">append current and archived records without removing duplicates</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">speed up frequent lookups by student ID</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">compare each score with the average score</li>
+  </ul>
+  <p class="question-explanation">index can be used to speed up frequent lookups by student ID. Example: CREATE INDEX idx_student_id ON Students(id);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-025" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">What is the main purpose of transaction in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">uniquely identifies each row in a table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">groups database operations into one unit of work</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">helps a database find rows more efficiently for suitable queries</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">combines result sets and keeps duplicate rows</li>
+  </ul>
+  <p class="question-explanation">transaction groups database operations into one unit of work. Example: BEGIN; UPDATE Accounts SET balance = balance - 10;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-026" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: update related records as one logical operation?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">transaction</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">EXISTS</li>
+  </ul>
+  <p class="question-explanation">transaction is suitable because it groups database operations into one unit of work. Example: BEGIN; UPDATE Accounts SET balance = balance - 10;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-027" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>BEGIN; UPDATE Accounts SET balance = balance - 10;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">transaction</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">COMMIT</li>
+  </ul>
+  <p class="question-explanation">The example uses transaction: it groups database operations into one unit of work.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-028" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which task is a common use of transaction in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">break a long query into a readable named step</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">speed up frequent lookups by student ID</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">update related records as one logical operation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">rank students while keeping each student row visible</li>
+  </ul>
+  <p class="question-explanation">transaction can be used to update related records as one logical operation. Example: BEGIN; UPDATE Accounts SET balance = balance - 10;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-029" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">What is the main purpose of COMMIT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keeps every row from the left table and matching rows from the right table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">runs a defined database action automatically when a specified event occurs</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">makes the changes in the current transaction permanent</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines the window used by a window function</li>
+  </ul>
+  <p class="question-explanation">COMMIT makes the changes in the current transaction permanent. Example: COMMIT;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-030" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: save a successful set of database changes?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subquery</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">COMMIT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">PARTITION BY</li>
+  </ul>
+  <p class="question-explanation">COMMIT is suitable because it makes the changes in the current transaction permanent. Example: COMMIT;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-031" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>COMMIT;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreign key</li>
+  </ul>
+  <p class="question-explanation">The example uses COMMIT: it makes the changes in the current transaction permanent.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-032" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which task is a common use of COMMIT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ensure a course ID in Students refers to an existing course</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">rank students while keeping each student row visible</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">save a successful set of database changes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">break a long query into a readable named step</li>
+  </ul>
+  <p class="question-explanation">COMMIT can be used to save a successful set of database changes. Example: COMMIT;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-033" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">What is the main purpose of ROLLBACK in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">tests whether a subquery returns at least one row</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combines result sets and keeps duplicate rows</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keeps every row from the left table and matching rows from the right table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">undoes uncommitted changes in the current transaction</li>
+  </ul>
+  <p class="question-explanation">ROLLBACK undoes uncommitted changes in the current transaction. Example: ROLLBACK;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-034" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: cancel a transaction after an error?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">UNION ALL</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">ROLLBACK</li>
+  </ul>
+  <p class="question-explanation">ROLLBACK is suitable because it undoes uncommitted changes in the current transaction. Example: ROLLBACK;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-035" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>ROLLBACK;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">ROLLBACK</li>
+  </ul>
+  <p class="question-explanation">The example uses ROLLBACK: it undoes uncommitted changes in the current transaction.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-036" data-level="Advanced" data-topic="Transactions">
+  <h3 class="question-text">Which task is a common use of ROLLBACK in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ensure a course ID in Students refers to an existing course</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">show all students even when no course is assigned</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">append current and archived records without removing duplicates</li>
+  </ul>
+  <p class="question-explanation">ROLLBACK can be used to cancel a transaction after an error. Example: ROLLBACK;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-037" data-level="Advanced" data-topic="Joins">
+  <h3 class="question-text">What is the main purpose of LEFT JOIN in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">tests whether a subquery returns at least one row</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">keeps every row from the left table and matching rows from the right table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">divides rows into groups for a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">makes the changes in the current transaction permanent</li>
+  </ul>
+  <p class="question-explanation">LEFT JOIN keeps every row from the left table and matching rows from the right table. Example: SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-038" data-level="Advanced" data-topic="Joins">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show all students even when no course is assigned?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">LEFT JOIN is suitable because it keeps every row from the left table and matching rows from the right table. Example: SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-039" data-level="Advanced" data-topic="Joins">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">subquery</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">LEFT JOIN</li>
+  </ul>
+  <p class="question-explanation">The example uses LEFT JOIN: it keeps every row from the left table and matching rows from the right table.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-040" data-level="Advanced" data-topic="Joins">
+  <h3 class="question-text">Which task is a common use of LEFT JOIN in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">speed up frequent lookups by student ID</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">rank students while keeping each student row visible</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">record an audit entry after an update</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">show all students even when no course is assigned</li>
+  </ul>
+  <p class="question-explanation">LEFT JOIN can be used to show all students even when no course is assigned. Example: SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-041" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of subquery in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">groups database operations into one unit of work</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">uses one query inside another query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines the window used by a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">helps a database find rows more efficiently for suitable queries</li>
+  </ul>
+  <p class="question-explanation">subquery uses one query inside another query. Example: SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-042" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: compare each score with the average score?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">subquery</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreign key</li>
+  </ul>
+  <p class="question-explanation">subquery is suitable because it uses one query inside another query. Example: SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-043" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">subquery</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">transaction</li>
+  </ul>
+  <p class="question-explanation">The example uses subquery: it uses one query inside another query.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-044" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of subquery in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">find students who have at least one submitted quiz</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">compare each score with the average score</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">apply a ranking function across a selected set of rows</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">break a long query into a readable named step</li>
+  </ul>
+  <p class="question-explanation">subquery can be used to compare each score with the average score. Example: SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-045" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">What is the main purpose of EXISTS in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines result sets and keeps duplicate rows</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uniquely identifies each row in a table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines the window used by a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">tests whether a subquery returns at least one row</li>
+  </ul>
+  <p class="question-explanation">EXISTS tests whether a subquery returns at least one row. Example: WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-046" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: find students who have at least one submitted quiz?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">EXISTS</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">trigger</li>
+  </ul>
+  <p class="question-explanation">EXISTS is suitable because it tests whether a subquery returns at least one row. Example: WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-047" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">UNION ALL</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">EXISTS</li>
+  </ul>
+  <p class="question-explanation">The example uses EXISTS: it tests whether a subquery returns at least one row.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-048" data-level="Advanced" data-topic="Advanced Queries">
+  <h3 class="question-text">Which task is a common use of EXISTS in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">update related records as one logical operation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">save a successful set of database changes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">find students who have at least one submitted quiz</li>
+  </ul>
+  <p class="question-explanation">EXISTS can be used to find students who have at least one submitted quiz. Example: WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-049" data-level="Advanced" data-topic="Set Operations">
+  <h3 class="question-text">What is the main purpose of UNION ALL in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">links a column to a key in another table and enforces a relationship</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">combines result sets and keeps duplicate rows</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">undoes uncommitted changes in the current transaction</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">helps a database find rows more efficiently for suitable queries</li>
+  </ul>
+  <p class="question-explanation">UNION ALL combines result sets and keeps duplicate rows. Example: SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-050" data-level="Advanced" data-topic="Set Operations">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: append current and archived records without removing duplicates?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">UNION ALL is suitable because it combines result sets and keeps duplicate rows. Example: SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-051" data-level="Advanced" data-topic="Set Operations">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subquery</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">The example uses UNION ALL: it combines result sets and keeps duplicate rows.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-052" data-level="Advanced" data-topic="Set Operations">
+  <h3 class="question-text">Which task is a common use of UNION ALL in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">record an audit entry after an update</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">append current and archived records without removing duplicates</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show all students even when no course is assigned</li>
+  </ul>
+  <p class="question-explanation">UNION ALL can be used to append current and archived records without removing duplicates. Example: SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-053" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">What is the main purpose of foreign key in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">helps a database find rows more efficiently for suitable queries</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">undoes uncommitted changes in the current transaction</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines the window used by a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">links a column to a key in another table and enforces a relationship</li>
+  </ul>
+  <p class="question-explanation">foreign key links a column to a key in another table and enforces a relationship. Example: course_id INTEGER REFERENCES Courses(id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-054" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: ensure a course ID in Students refers to an existing course?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">foreign key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">primary key</li>
+  </ul>
+  <p class="question-explanation">foreign key is suitable because it links a column to a key in another table and enforces a relationship. Example: course_id INTEGER REFERENCES Courses(id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-055" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>course_id INTEGER REFERENCES Courses(id)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">foreign key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subquery</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">common table expression (CTE)</li>
+  </ul>
+  <p class="question-explanation">The example uses foreign key: it links a column to a key in another table and enforces a relationship.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-056" data-level="Advanced" data-topic="Constraints">
+  <h3 class="question-text">Which task is a common use of foreign key in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">update related records as one logical operation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">cancel a transaction after an error</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">ensure a course ID in Students refers to an existing course</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show all students even when no course is assigned</li>
+  </ul>
+  <p class="question-explanation">foreign key can be used to ensure a course ID in Students refers to an existing course. Example: course_id INTEGER REFERENCES Courses(id)</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-057" data-level="Advanced" data-topic="Database Objects">
+  <h3 class="question-text">What is the main purpose of trigger in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">runs a defined database action automatically when a specified event occurs</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">tests whether a subquery returns at least one row</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">divides rows into groups for a window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">names a temporary query result that can be referenced by the statement</li>
+  </ul>
+  <p class="question-explanation">trigger runs a defined database action automatically when a specified event occurs. Example: CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-058" data-level="Advanced" data-topic="Database Objects">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: record an audit entry after an update?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">trigger</li>
+  </ul>
+  <p class="question-explanation">trigger is suitable because it runs a defined database action automatically when a specified event occurs. Example: CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-059" data-level="Advanced" data-topic="Database Objects">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">trigger</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">primary key</li>
+  </ul>
+  <p class="question-explanation">The example uses trigger: it runs a defined database action automatically when a specified event occurs.</p>
+</article>
+
+<article class="question-item" data-id="sql-advanced-060" data-level="Advanced" data-topic="Database Objects">
+  <h3 class="question-text">Which task is a common use of trigger in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ensure each student record has a unique ID</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">record an audit entry after an update</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">rank students separately inside each course</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">cancel a transaction after an error</li>
+  </ul>
+  <p class="question-explanation">trigger can be used to record an audit entry after an update. Example: CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</p>
+</article>

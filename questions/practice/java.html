@@ -1,0 +1,343 @@
+<!-- Java practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="java-practice-01" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a student’s age. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">int</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">method overriding</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Scanner</li>
+  </ul>
+  <p class="question-explanation">Use int: it stores a whole number. Example: int age = 18;</p>
+</article>
+
+<article class="question-item" data-id="java-practice-02" data-level="Practice" data-topic="Strings">
+  <h3 class="question-text">You need to store a person’s name. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">interface</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">String</li>
+  </ul>
+  <p class="question-explanation">Use String: it stores text. Example: String name = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="java-practice-03" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store whether a task is complete. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ArrayList</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">boolean</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HashMap</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda expression</li>
+  </ul>
+  <p class="question-explanation">Use boolean: it stores true or false. Example: boolean done = false;</p>
+</article>
+
+<article class="question-item" data-id="java-practice-04" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to display a message in the console. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">System.out.println()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">static</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Stream API</li>
+  </ul>
+  <p class="question-explanation">Use System.out.println(): it prints a value and then moves to a new output line. Example: System.out.println(&quot;Hello&quot;);</p>
+</article>
+
+<article class="question-item" data-id="java-practice-05" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to read a whole number from the user. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>Scanner input = new Scanner(System.in);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Scanner</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Optional</li>
+  </ul>
+  <p class="question-explanation">Use Scanner: it reads input from a source such as the keyboard. Example: Scanner input = new Scanner(System.in);</p>
+</article>
+
+<article class="question-item" data-id="java-practice-06" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to keep several test scores in one variable. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">method overriding</li>
+  </ul>
+  <p class="question-explanation">Use array: it stores a fixed-size sequence of values of one type. Example: int[] scores = {80, 90, 95};</p>
+</article>
+
+<article class="question-item" data-id="java-practice-07" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to add and remove names from a list. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ArrayList</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generics</li>
+  </ul>
+  <p class="question-explanation">Use ArrayList: it stores a resizable list of objects. Example: ArrayList&lt;String&gt; names = new ArrayList&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-08" data-level="Practice" data-topic="Methods">
+  <h3 class="question-text">You need to reuse a calculation from different places. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">HashMap</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">synchronized</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda expression</li>
+  </ul>
+  <p class="question-explanation">Use method: it defines a named block of behavior that can be called. Example: int add(int a, int b) { return a + b; }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-09" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to assign starting values to a Student object. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">static</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Stream API</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">constructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Thread</li>
+  </ul>
+  <p class="question-explanation">Use constructor: it initializes a new object when it is created. Example: Student(String name) { this.name = name; }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-10" data-level="Practice" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">You need to create a specialized type from a general type. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>class Dog extends Animal {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">try-with-resources</li>
+  </ul>
+  <p class="question-explanation">Use inheritance: it lets a class extend another class. Example: class Dog extends Animal {}</p>
+</article>
+
+<article class="question-item" data-id="java-practice-11" data-level="Practice" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">You need to require several classes to provide the same behavior. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">method overriding</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">interface</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enum</li>
+  </ul>
+  <p class="question-explanation">Use interface: it defines a contract of methods that implementing classes provide. Example: interface Printable { void print(); }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-12" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to find a student score using a student ID. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">HashMap</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generics</li>
+  </ul>
+  <p class="question-explanation">Use HashMap: it stores key-value pairs for lookup by key. Example: Map&lt;Integer, String&gt; names = new HashMap&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-13" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to call a utility method without creating an object. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">synchronized</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reflection</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">static</li>
+  </ul>
+  <p class="question-explanation">Use static: it makes a field or method belong to the class rather than each instance. Example: static int square(int n) { return n * n; }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-14" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to handle invalid numeric input without stopping the whole program. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Comparator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">exception handling</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Stream API</li>
+  </ul>
+  <p class="question-explanation">Use exception handling: it uses try and catch to respond to thrown errors. Example: try { int n = Integer.parseInt(text); } catch (NumberFormatException e) {}</p>
+</article>
+
+<article class="question-item" data-id="java-practice-15" data-level="Practice" data-topic="Polymorphism">
+  <h3 class="question-text">You need to give a subclass its own version of a parent method. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>@Override public String toString() { return name; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">record</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">method overriding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">try-with-resources</li>
+  </ul>
+  <p class="question-explanation">Use method overriding: it replaces an inherited method implementation in a subclass. Example: @Override public String toString() { return name; }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-16" data-level="Practice" data-topic="Generics">
+  <h3 class="question-text">You need to create a list that accepts only String values. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">generics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">abstract class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">CompletableFuture</li>
+  </ul>
+  <p class="question-explanation">Use generics: it allows classes and methods to work with specified types. Example: List&lt;String&gt; names = new ArrayList&lt;&gt;();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-17" data-level="Practice" data-topic="Functional Programming">
+  <h3 class="question-text">You need to pass a compact operation to a collection method. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lambda expression</li>
+  </ul>
+  <p class="question-explanation">Use lambda expression: it provides a short implementation of a functional interface. Example: names.forEach(name -&gt; System.out.println(name));</p>
+</article>
+
+<article class="question-item" data-id="java-practice-18" data-level="Practice" data-topic="Functional Programming">
+  <h3 class="question-text">You need to filter and transform a collection in a pipeline. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reflection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">synchronized</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Stream API</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">String</li>
+  </ul>
+  <p class="question-explanation">Use Stream API: it processes sequences of data using operations such as filter and map. Example: scores.stream().filter(n -&gt; n &gt;= 75).toList();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-19" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to return a possibly missing search result without returning null. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Comparator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">boolean</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Thread</li>
+  </ul>
+  <p class="question-explanation">Use Optional: it represents a value that may be absent. Example: Optional&lt;String&gt; findName();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-20" data-level="Practice" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">You need to share common fields while requiring subclasses to implement a method. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>abstract class Shape { abstract double area(); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">abstract class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">System.out.println()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">record</li>
+  </ul>
+  <p class="question-explanation">Use abstract class: it provides a base class that can contain shared code and abstract methods. Example: abstract class Shape { abstract double area(); }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-21" data-level="Practice" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">You need to call an overridden method without checking each concrete class. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Scanner</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">CompletableFuture</li>
+  </ul>
+  <p class="question-explanation">Use polymorphism: it allows a parent type to refer to objects of different child types. Example: Shape shape = new Circle();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-22" data-level="Practice" data-topic="Concurrency">
+  <h3 class="question-text">You need to protect shared data from simultaneous updates. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">annotation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">synchronized</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">array</li>
+  </ul>
+  <p class="question-explanation">Use synchronized: it coordinates access to a block or method so only one thread at a time holds its monitor. Example: synchronized (lock) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-23" data-level="Practice" data-topic="Concurrency">
+  <h3 class="question-text">You need to run a task concurrently with the main thread. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Thread</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">String</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ArrayList</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reflection</li>
+  </ul>
+  <p class="question-explanation">Use Thread: it represents a separate path of execution. Example: Thread worker = new Thread(task);</p>
+</article>
+
+<article class="question-item" data-id="java-practice-24" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to read a file and ensure it closes afterward. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">try-with-resources</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">boolean</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Comparator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">method</li>
+  </ul>
+  <p class="question-explanation">Use try-with-resources: it automatically closes resources that implement AutoCloseable. Example: try (var reader = Files.newBufferedReader(path)) {}</p>
+</article>
+
+<article class="question-item" data-id="java-practice-25" data-level="Practice" data-topic="Custom Types">
+  <h3 class="question-text">You need to represent a limited set of order states. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>enum Status { NEW, PAID, SHIPPED }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">record</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">System.out.println()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">enum</li>
+  </ul>
+  <p class="question-explanation">Use enum: it defines a fixed set of named constants. Example: enum Status { NEW, PAID, SHIPPED }</p>
+</article>
+
+<article class="question-item" data-id="java-practice-26" data-level="Practice" data-topic="Metadata">
+  <h3 class="question-text">You need to mark a method as an override. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">annotation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Scanner</li>
+  </ul>
+  <p class="question-explanation">Use annotation: it adds metadata that tools or the compiler can inspect. Example: @Override</p>
+</article>
+
+<article class="question-item" data-id="java-practice-27" data-level="Practice" data-topic="Advanced Java">
+  <h3 class="question-text">You need to inspect a class when its type is not known at compile time. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">reflection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">interface</li>
+  </ul>
+  <p class="question-explanation">Use reflection: it lets a program inspect classes and members at runtime. Example: Class&lt;?&gt; type = object.getClass();</p>
+</article>
+
+<article class="question-item" data-id="java-practice-28" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to sort students by their names. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">HashMap</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ArrayList</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Comparator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">String</li>
+  </ul>
+  <p class="question-explanation">Use Comparator: it defines a custom ordering for objects. Example: students.sort(Comparator.comparing(Student::getName));</p>
+</article>
+
+<article class="question-item" data-id="java-practice-29" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to represent immutable data such as a coordinate pair. Which Java syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">static</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">record</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">method</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">boolean</li>
+  </ul>
+  <p class="question-explanation">Use record: it declares a compact data carrier with generated accessors and common methods. Example: record Point(int x, int y) {}</p>
+</article>
+
+<article class="question-item" data-id="java-practice-30" data-level="Practice" data-topic="Concurrency">
+  <h3 class="question-text">You need to combine tasks that finish later without blocking every step. Which Java syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>CompletableFuture.supplyAsync(() -&gt; loadData());</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">System.out.println()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">CompletableFuture</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exception handling</li>
+  </ul>
+  <p class="question-explanation">Use CompletableFuture: it represents a result that may become available asynchronously. Example: CompletableFuture.supplyAsync(() -&gt; loadData());</p>
+</article>

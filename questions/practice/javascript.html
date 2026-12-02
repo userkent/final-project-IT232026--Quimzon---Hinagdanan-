@@ -1,0 +1,343 @@
+<!-- JavaScript practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="javascript-practice-01" data-level="Practice" data-topic="Variables">
+  <h3 class="question-text">You need to store a value that should keep the same binding. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">object destructuring</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">JSON.parse()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">console.log()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">const</li>
+  </ul>
+  <p class="question-explanation">Use const: it declares a block-scoped variable that cannot be reassigned. Example: const school = &quot;CDKNOW&quot;;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-02" data-level="Practice" data-topic="Variables">
+  <h3 class="question-text">You need to keep a score that changes during a game. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">arrow function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">spread syntax</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">let</li>
+  </ul>
+  <p class="question-explanation">Use let: it declares a block-scoped variable that can be reassigned. Example: let score = 0;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-03" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a greeting message. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">map()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Promise</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">string</li>
+  </ul>
+  <p class="question-explanation">Use string: it represents text. Example: const greeting = &quot;Hello&quot;;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-04" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to keep several names in one variable. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">filter()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">array</li>
+  </ul>
+  <p class="question-explanation">Use array: it stores an ordered list of values. Example: const names = [&quot;Ana&quot;, &quot;Ben&quot;];</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-05" data-level="Practice" data-topic="Output">
+  <h3 class="question-text">You need to inspect a value while learning or debugging. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>console.log(score);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">addEventListener()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">console.log()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reduce()</li>
+  </ul>
+  <p class="question-explanation">Use console.log(): it writes information to the browser or runtime console. Example: console.log(score);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-06" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create a short callback for a button or array method. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">JSON.parse()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">arrow function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">object destructuring</li>
+  </ul>
+  <p class="question-explanation">Use arrow function: it writes a function using a compact arrow syntax. Example: const double = n =&gt; n * 2;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-07" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to convert a list of prices into prices with tax. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">spread syntax</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">map()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">WeakMap</li>
+  </ul>
+  <p class="question-explanation">Use map(): it creates a new array by transforming every item. Example: prices.map(price =&gt; price * 1.12);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-08" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to keep only passing scores. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">filter()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Promise</li>
+  </ul>
+  <p class="question-explanation">Use filter(): it creates a new array containing items that pass a test. Example: scores.filter(score =&gt; score &gt;= 75);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-09" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to calculate the total of a list of numbers. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">reduce()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">async / await</li>
+  </ul>
+  <p class="question-explanation">Use reduce(): it combines array items into one accumulated value. Example: numbers.reduce((total, n) =&gt; total + n, 0);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-10" data-level="Practice" data-topic="Objects">
+  <h3 class="question-text">You need to read a user name and age from an object. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>const { name, age } = user;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">AbortController</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">addEventListener()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">object destructuring</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">microtask queue</li>
+  </ul>
+  <p class="question-explanation">Use object destructuring: it extracts properties from an object into variables. Example: const { name, age } = user;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-11" data-level="Practice" data-topic="Objects and Arrays">
+  <h3 class="question-text">You need to make a shallow copy of an array. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">spread syntax</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">JSON.parse()</li>
+  </ul>
+  <p class="question-explanation">Use spread syntax: it expands iterable items or object properties into another place. Example: const copy = [...items];</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-12" data-level="Practice" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">You need to handle data that will arrive later. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">Promise</li>
+  </ul>
+  <p class="question-explanation">Use Promise: it represents the eventual success or failure of an asynchronous operation. Example: fetchData().then(showData);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-13" data-level="Practice" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">You need to wait for fetched data before using it in a function. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">structuredClone()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">async / await</li>
+  </ul>
+  <p class="question-explanation">Use async / await: it writes promise-based asynchronous code in a sequential style. Example: const data = await response.json();</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-14" data-level="Practice" data-topic="DOM Events">
+  <h3 class="question-text">You need to respond when a user clicks a button. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">addEventListener()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">event loop</li>
+  </ul>
+  <p class="question-explanation">Use addEventListener(): it registers a function to run when an event occurs. Example: button.addEventListener(&quot;click&quot;, save);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-15" data-level="Practice" data-topic="JSON">
+  <h3 class="question-text">You need to read a JSON string received from storage or a server. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>const user = JSON.parse(text);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">JSON.parse()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AbortController</li>
+  </ul>
+  <p class="question-explanation">Use JSON.parse(): it converts a JSON-formatted string into a JavaScript value. Example: const user = JSON.parse(text);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-16" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create a function that remembers a private counter. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">MutationObserver</li>
+  </ul>
+  <p class="question-explanation">Use closure: it lets a function retain access to variables from its outer scope. Example: function makeCounter() { let n = 0; return () =&gt; ++n; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-17" data-level="Practice" data-topic="Objects">
+  <h3 class="question-text">You need to share methods among objects created from a constructor. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">prototype</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">const</li>
+  </ul>
+  <p class="question-explanation">Use prototype: it provides an object from which another object can inherit properties and methods. Example: User.prototype.greet = function () {};</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-18" data-level="Practice" data-topic="Runtime">
+  <h3 class="question-text">You need to understand why a timer callback runs after synchronous code. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">let</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">event loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">structuredClone()</li>
+  </ul>
+  <p class="question-explanation">Use event loop: it coordinates when queued callbacks and tasks run after the current call stack. Example: setTimeout(callback, 0);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-19" data-level="Practice" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">You need to understand the order of promise callbacks and timers. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">microtask queue</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">string</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">optional chaining</li>
+  </ul>
+  <p class="question-explanation">Use microtask queue: it holds promise reactions and other microtasks that run after the current stack before the next task. Example: Promise.resolve().then(update);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-20" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create a sequence that is produced one item at a time. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>function* ids() { yield 1; yield 2; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">generator function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">AbortController</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">array</li>
+  </ul>
+  <p class="question-explanation">Use generator function: it can pause and resume execution while yielding values. Example: function* ids() { yield 1; yield 2; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-21" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to associate private metadata with object keys. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">console.log()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">WeakMap</li>
+  </ul>
+  <p class="question-explanation">Use WeakMap: it stores object keys weakly so the map does not keep those keys alive by itself. Example: const metadata = new WeakMap();</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-22" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to remove repeated values from a list. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">arrow function</li>
+  </ul>
+  <p class="question-explanation">Use Set: it stores unique values without duplicates. Example: const unique = new Set([1, 1, 2]);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-23" data-level="Practice" data-topic="DOM Events">
+  <h3 class="question-text">You need to manage clicks for many list items with one listener. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">structuredClone()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">map()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">event delegation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">let</li>
+  </ul>
+  <p class="question-explanation">Use event delegation: it handles events from child elements using a listener on a shared parent. Example: list.addEventListener(&quot;click&quot;, handleItemClick);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-24" data-level="Practice" data-topic="Web APIs">
+  <h3 class="question-text">You need to cancel a fetch request when a search is replaced. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">AbortController</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">filter()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">string</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">optional chaining</li>
+  </ul>
+  <p class="question-explanation">Use AbortController: it provides a signal that can cancel supported asynchronous operations. Example: controller.abort();</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-25" data-level="Practice" data-topic="Modules">
+  <h3 class="question-text">You need to reuse a helper function from another JavaScript file. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>export const formatName = name =&gt; name.trim();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ES module</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reduce()</li>
+  </ul>
+  <p class="question-explanation">Use ES module: it shares code between files using import and export. Example: export const formatName = name =&gt; name.trim();</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-26" data-level="Practice" data-topic="Performance">
+  <h3 class="question-text">You need to avoid searching after every keystroke while the user is still typing. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">object destructuring</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">console.log()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">debounce</li>
+  </ul>
+  <p class="question-explanation">Use debounce: it delays a function until activity has stopped for a chosen period. Example: const searchLater = debounce(search, 300);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-27" data-level="Practice" data-topic="Objects">
+  <h3 class="question-text">You need to copy a nested data object without sharing its nested references. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">spread syntax</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">structuredClone()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">arrow function</li>
+  </ul>
+  <p class="question-explanation">Use structuredClone(): it creates a deep copy of supported structured data. Example: const copy = structuredClone(data);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-28" data-level="Practice" data-topic="Objects">
+  <h3 class="question-text">You need to read a nested profile field that may be missing. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">let</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">map()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">optional chaining</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Promise</li>
+  </ul>
+  <p class="question-explanation">Use optional chaining: it safely reads a property when an earlier value may be null or undefined. Example: const city = user.address?.city;</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-29" data-level="Practice" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">You need to load several independent resources together. Which JavaScript syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">filter()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">string</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">Promise.all()</li>
+  </ul>
+  <p class="question-explanation">Use Promise.all(): it waits for multiple promises and fulfills when all fulfill. Example: const results = await Promise.all(requests);</p>
+</article>
+
+<article class="question-item" data-id="javascript-practice-30" data-level="Practice" data-topic="DOM APIs">
+  <h3 class="question-text">You need to react when another part of the page adds an element. Which JavaScript syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>observer.observe(target, { childList: true });</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">MutationObserver</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">addEventListener()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reduce()</li>
+  </ul>
+  <p class="question-explanation">Use MutationObserver: it observes changes to a DOM subtree. Example: observer.observe(target, { childList: true });</p>
+</article>

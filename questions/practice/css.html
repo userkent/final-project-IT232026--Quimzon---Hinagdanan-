@@ -1,0 +1,343 @@
+<!-- CSS practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="css-practice-01" data-level="Practice" data-topic="Selectors">
+  <h3 class="question-text">You need to style every paragraph on a page. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">selector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">padding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">custom property</li>
+  </ul>
+  <p class="question-explanation">Use selector: it targets the HTML elements that a rule should style. Example: p { color: #333; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-02" data-level="Practice" data-topic="Colors">
+  <h3 class="question-text">You need to make heading text dark green. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">color</li>
+  </ul>
+  <p class="question-explanation">Use color: it sets the foreground text color. Example: h1 { color: green; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-03" data-level="Practice" data-topic="Colors">
+  <h3 class="question-text">You need to give a card a light background. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">background-color</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">clamp()</li>
+  </ul>
+  <p class="question-explanation">Use background-color: it sets an element’s background color. Example: article { background-color: #f5f5f5; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-04" data-level="Practice" data-topic="Spacing">
+  <h3 class="question-text">You need to separate two cards from each other. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">margin</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">minmax()</li>
+  </ul>
+  <p class="question-explanation">Use margin: it sets space outside an element’s border. Example: .card { margin: 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-05" data-level="Practice" data-topic="Spacing">
+  <h3 class="question-text">You need to add room inside a button. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>button { padding: 0.5rem 1rem; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">specificity</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">padding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calc()</li>
+  </ul>
+  <p class="question-explanation">Use padding: it sets space between an element’s content and border. Example: button { padding: 0.5rem 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-06" data-level="Practice" data-topic="Layout">
+  <h3 class="question-text">You need to place navigation links in a row with even gaps. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Flexbox</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">custom property</li>
+  </ul>
+  <p class="question-explanation">Use Flexbox: it lays out items along one main axis. Example: .nav { display: flex; gap: 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-07" data-level="Practice" data-topic="Layout">
+  <h3 class="question-text">You need to create a three-column card layout. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:is()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Grid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">box-sizing: border-box</li>
+  </ul>
+  <p class="question-explanation">Use Grid: it lays out items in rows and columns. Example: .cards { display: grid; grid-template-columns: repeat(3, 1fr); }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-08" data-level="Practice" data-topic="Positioning">
+  <h3 class="question-text">You need to place a badge at the corner of a card. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">position</li>
+  </ul>
+  <p class="question-explanation">Use position: it controls how an element is positioned in the document. Example: .card { position: relative; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-09" data-level="Practice" data-topic="Responsive Design">
+  <h3 class="question-text">You need to change a two-column layout to one column on a narrow screen. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">media query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@layer</li>
+  </ul>
+  <p class="question-explanation">Use media query: it applies styles only when a media condition matches. Example: @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-10" data-level="Practice" data-topic="Variables">
+  <h3 class="question-text">You need to reuse the same brand color across several components. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>:root { --brand: #166534; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">specificity</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">custom property</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">calc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">Use custom property: it stores a reusable CSS value that can be referenced with var(). Example: :root { --brand: #166534; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-11" data-level="Practice" data-topic="Box Model">
+  <h3 class="question-text">You need to make component sizing easier to calculate. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@keyframes</li>
+  </ul>
+  <p class="question-explanation">Use box-sizing: border-box: it includes padding and border in an element’s declared width and height. Example: * { box-sizing: border-box; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-12" data-level="Practice" data-topic="Positioning">
+  <h3 class="question-text">You need to place a menu above the page content. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:is()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">z-index</li>
+  </ul>
+  <p class="question-explanation">Use z-index: it controls stacking order for positioned elements and relevant stacking contexts. Example: .menu { position: absolute; z-index: 10; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-13" data-level="Practice" data-topic="Selectors">
+  <h3 class="question-text">You need to style a button while the pointer is over it. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">pseudo-class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">:where()</li>
+  </ul>
+  <p class="question-explanation">Use pseudo-class: it selects an element in a particular state. Example: button:hover { opacity: 0.8; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-14" data-level="Practice" data-topic="Cascade">
+  <h3 class="question-text">You need to understand why an ID selector overrides a class selector. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">@layer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">specificity</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">aspect-ratio</li>
+  </ul>
+  <p class="question-explanation">Use specificity: it determines which competing selector has priority when declarations conflict. Example: #menu { color: black; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-15" data-level="Practice" data-topic="Units">
+  <h3 class="question-text">You need to set spacing that scales with the root text size. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>.card { padding: 1.5rem; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">rem unit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calc()</li>
+  </ul>
+  <p class="question-explanation">Use rem unit: it uses the root element’s font size as its reference. Example: .card { padding: 1.5rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-16" data-level="Practice" data-topic="Responsive Design">
+  <h3 class="question-text">You need to change a card layout based on the card’s own container width. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">container query</li>
+  </ul>
+  <p class="question-explanation">Use container query: it applies styles according to the size of a containing element. Example: @container (min-width: 500px) { .card { display: grid; } }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-17" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to make a heading size adapt to the viewport without becoming too small or large. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">selector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">clamp()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">:is()</li>
+  </ul>
+  <p class="question-explanation">Use clamp(): it sets a value that grows between a minimum and maximum. Example: h1 { font-size: clamp(2rem, 5vw, 4rem); }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-18" data-level="Practice" data-topic="Grid">
+  <h3 class="question-text">You need to create responsive columns with a minimum card width. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">color</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">minmax()</li>
+  </ul>
+  <p class="question-explanation">Use minmax(): it sets a lower and upper size range for a grid track. Example: grid-template-columns: repeat(3, minmax(180px, 1fr));</p>
+</article>
+
+<article class="question-item" data-id="css-practice-19" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to make a panel fill the viewport minus a header height. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">calc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">background-color</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@layer</li>
+  </ul>
+  <p class="question-explanation">Use calc(): it performs calculations between compatible CSS values. Example: height: calc(100vh - 4rem);</p>
+</article>
+
+<article class="question-item" data-id="css-practice-20" data-level="Practice" data-topic="Advanced Selectors">
+  <h3 class="question-text">You need to style a form group when its input is invalid. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>.field:has(input:invalid) { border-color: red; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">margin</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">:has()</li>
+  </ul>
+  <p class="question-explanation">Use :has(): it selects an element based on whether it contains a matching descendant or relative element. Example: .field:has(input:invalid) { border-color: red; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-21" data-level="Practice" data-topic="Advanced Selectors">
+  <h3 class="question-text">You need to apply the same rules to several heading levels. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">:is()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">padding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@keyframes</li>
+  </ul>
+  <p class="question-explanation">Use :is(): it groups selectors while keeping the highest specificity among its arguments. Example:  :is(h1, h2, h3) { line-height: 1.2; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-22" data-level="Practice" data-topic="Advanced Selectors">
+  <h3 class="question-text">You need to provide easy-to-override default styles. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">selector</li>
+  </ul>
+  <p class="question-explanation">Use :where(): it groups selectors with zero specificity from its argument list. Example: :where(h1, h2, h3) { margin-top: 0; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-23" data-level="Practice" data-topic="Cascade">
+  <h3 class="question-text">You need to control the priority order of groups of styles. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">@layer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">color</li>
+  </ul>
+  <p class="question-explanation">Use @layer: it organizes CSS declarations into cascade layers. Example: @layer reset, components, utilities;</p>
+</article>
+
+<article class="question-item" data-id="css-practice-24" data-level="Practice" data-topic="Accessibility">
+  <h3 class="question-text">You need to remove nonessential animation for users who request reduced motion. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">background-color</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">Use prefers-reduced-motion: it detects a user preference for less motion. Example: @media (prefers-reduced-motion: reduce) { * { animation: none; } }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-25" data-level="Practice" data-topic="Animation">
+  <h3 class="question-text">You need to make a loading indicator fade in and out. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>@keyframes pulse { 50% { opacity: .4; } }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">margin</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">@keyframes</li>
+  </ul>
+  <p class="question-explanation">Use @keyframes: it defines the stages of a CSS animation. Example: @keyframes pulse { 50% { opacity: .4; } }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-26" data-level="Practice" data-topic="Positioning">
+  <h3 class="question-text">You need to understand why a child cannot appear above elements outside its parent context. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">padding</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">stacking context</li>
+  </ul>
+  <p class="question-explanation">Use stacking context: it creates an independent group for z-index ordering. Example: transform: translateZ(0);</p>
+</article>
+
+<article class="question-item" data-id="css-practice-27" data-level="Practice" data-topic="Internationalization">
+  <h3 class="question-text">You need to set start-side padding without hard-coding left or right. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">logical properties</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">box-sizing: border-box</li>
+  </ul>
+  <p class="question-explanation">Use logical properties: it set spacing and sizing according to writing direction. Example: padding-inline: 1rem;</p>
+</article>
+
+<article class="question-item" data-id="css-practice-28" data-level="Practice" data-topic="Sizing">
+  <h3 class="question-text">You need to keep a preview card square as it changes width. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">color</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">aspect-ratio</li>
+  </ul>
+  <p class="question-explanation">Use aspect-ratio: it sets a preferred width-to-height ratio. Example: img { aspect-ratio: 1 / 1; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-29" data-level="Practice" data-topic="Images">
+  <h3 class="question-text">You need to crop a profile image without distorting it. Which CSS syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">object-fit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">background-color</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">position</li>
+  </ul>
+  <p class="question-explanation">Use object-fit: it controls how replaced content such as an image fills its box. Example: img { width: 100%; height: 200px; object-fit: cover; }</p>
+</article>
+
+<article class="question-item" data-id="css-practice-30" data-level="Practice" data-topic="Grid">
+  <h3 class="question-text">You need to align nested card content to the parent grid tracks. Which CSS syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>grid-template-columns: subgrid;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">specificity</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">subgrid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">margin</li>
+  </ul>
+  <p class="question-explanation">Use subgrid: it lets a nested grid use track sizing from its parent grid. Example: grid-template-columns: subgrid;</p>
+</article>

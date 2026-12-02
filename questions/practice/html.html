@@ -1,0 +1,343 @@
+<!-- HTML practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="html-practice-01" data-level="Practice" data-topic="Document Structure">
+  <h3 class="question-text">You need to start a standard HTML document. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;body&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;!DOCTYPE html&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;ul&gt; and &lt;ol&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;table&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;!DOCTYPE html&gt;: it tells the browser to use modern HTML parsing mode. Example: &lt;!DOCTYPE html&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-02" data-level="Practice" data-topic="Document Structure">
+  <h3 class="question-text">You need to create the root element of a webpage. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;html&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;h1&gt; to &lt;h6&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">semantic elements</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;form&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;html&gt;: it wraps the document and identifies the HTML content. Example: &lt;html lang=&quot;en&quot;&gt;...&lt;/html&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-03" data-level="Practice" data-topic="Document Structure">
+  <h3 class="question-text">You need to place the page title and stylesheet link. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;p&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;head&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;nav&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;label&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;head&gt;: it contains document metadata and linked resources. Example: &lt;head&gt;&lt;title&gt;My Page&lt;/title&gt;&lt;/head&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-04" data-level="Practice" data-topic="Document Structure">
+  <h3 class="question-text">You need to name a webpage in the browser tab. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;a&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;input&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;main&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;title&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;title&gt;: it sets the document title shown in the browser tab. Example: &lt;title&gt;My First Website&lt;/title&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-05" data-level="Practice" data-topic="Document Structure">
+  <h3 class="question-text">You need to place headings and paragraphs users can see. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;body&gt;&lt;h1&gt;Hello&lt;/h1&gt;&lt;/body&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;article&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;button&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;img&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;body&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;body&gt;: it contains the visible content of the webpage. Example: &lt;body&gt;&lt;h1&gt;Hello&lt;/h1&gt;&lt;/body&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-06" data-level="Practice" data-topic="Text">
+  <h3 class="question-text">You need to organize a page with a main heading and subheadings. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;h1&gt; to &lt;h6&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;table&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;ul&gt; and &lt;ol&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;section&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;h1&gt; to &lt;h6&gt;: it creates headings at different levels of importance. Example: &lt;h1&gt;Welcome&lt;/h1&gt;&lt;h2&gt;About&lt;/h2&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-07" data-level="Practice" data-topic="Text">
+  <h3 class="question-text">You need to write a normal block of text. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;p&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">semantic elements</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;form&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">alt attribute</li>
+  </ul>
+  <p class="question-explanation">Use &lt;p&gt;: it marks a paragraph of text. Example: &lt;p&gt;This is my first webpage.&lt;/p&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-08" data-level="Practice" data-topic="Links">
+  <h3 class="question-text">You need to link to another website. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;nav&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;label&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">&lt;a&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">required attribute</li>
+  </ul>
+  <p class="question-explanation">Use &lt;a&gt;: it creates a hyperlink to another page or location. Example: &lt;a href=&quot;https://example.com&quot;&gt;Visit&lt;/a&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-09" data-level="Practice" data-topic="Images">
+  <h3 class="question-text">You need to display a picture with alternative text. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;img&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">data-* attributes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;main&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;input&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;img&gt;: it embeds an image in the page. Example: &lt;img src=&quot;photo.jpg&quot; alt=&quot;A mountain&quot;&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-10" data-level="Practice" data-topic="Lists">
+  <h3 class="question-text">You need to show a list of steps or unordered items. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;/ul&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;article&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">srcset</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">&lt;ul&gt; and &lt;ol&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;button&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;ul&gt; and &lt;ol&gt;: it create unordered and ordered lists of items. Example: &lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;/ul&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-11" data-level="Practice" data-topic="Forms">
+  <h3 class="question-text">You need to collect a name and email address. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;section&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;table&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;picture&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;form&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;form&gt;: it groups controls for submitting user-provided information. Example: &lt;form action=&quot;/send&quot; method=&quot;post&quot;&gt;...&lt;/form&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-12" data-level="Practice" data-topic="Forms">
+  <h3 class="question-text">You need to connect a visible label to an input field. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">semantic elements</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;dialog&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">alt attribute</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;label&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;label&gt;: it provides a text label for a form control. Example: &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-13" data-level="Practice" data-topic="Forms">
+  <h3 class="question-text">You need to let a user enter their email address. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">required attribute</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;input&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;details&gt; and &lt;summary&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;nav&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;input&gt;: it creates a form control for receiving a value. Example: &lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-14" data-level="Practice" data-topic="Forms">
+  <h3 class="question-text">You need to submit a form or trigger a page action. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;template&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;button&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">data-* attributes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;main&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;button&gt;: it creates a clickable control that can perform an action. Example: &lt;button type=&quot;submit&quot;&gt;Send&lt;/button&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-15" data-level="Practice" data-topic="Tables">
+  <h3 class="question-text">You need to show student names and scores in rows. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Mia&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;article&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">sandbox attribute</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">srcset</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;table&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;table&gt;: it represents tabular data arranged in rows and columns. Example: &lt;table&gt;&lt;tr&gt;&lt;td&gt;Mia&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-16" data-level="Practice" data-topic="Semantic HTML">
+  <h3 class="question-text">You need to structure a page with header, main, and footer regions. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;picture&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">semantic elements</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">loading=&quot;lazy&quot;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;section&gt;</li>
+  </ul>
+  <p class="question-explanation">Use semantic elements: it describe the meaning and role of page regions. Example: &lt;header&gt;...&lt;/header&gt;&lt;main&gt;...&lt;/main&gt;&lt;footer&gt;...&lt;/footer&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-17" data-level="Practice" data-topic="Semantic HTML">
+  <h3 class="question-text">You need to group the main links to other site pages. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">alt attribute</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;dialog&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">&lt;nav&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;!DOCTYPE html&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;nav&gt;: it marks a section containing navigation links. Example: &lt;nav&gt;&lt;a href=&quot;/home&quot;&gt;Home&lt;/a&gt;&lt;/nav&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-18" data-level="Practice" data-topic="Semantic HTML">
+  <h3 class="question-text">You need to mark the central content of a page. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;html&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;main&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;details&gt; and &lt;summary&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">required attribute</li>
+  </ul>
+  <p class="question-explanation">Use &lt;main&gt;: it identifies the primary content of the document. Example: &lt;main&gt;&lt;h1&gt;Article&lt;/h1&gt;&lt;/main&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-19" data-level="Practice" data-topic="Semantic HTML">
+  <h3 class="question-text">You need to represent a blog post that makes sense on its own. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;article&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;head&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">data-* attributes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;template&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;article&gt;: it marks a self-contained piece of content. Example: &lt;article&gt;&lt;h2&gt;News&lt;/h2&gt;&lt;p&gt;...&lt;/p&gt;&lt;/article&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-20" data-level="Practice" data-topic="Semantic HTML">
+  <h3 class="question-text">You need to group a page’s services under one heading. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;section&gt;&lt;h2&gt;Services&lt;/h2&gt;&lt;/section&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sandbox attribute</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">srcset</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;title&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;section&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;section&gt;: it groups related content under a common theme. Example: &lt;section&gt;&lt;h2&gt;Services&lt;/h2&gt;&lt;/section&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-21" data-level="Practice" data-topic="Accessibility">
+  <h3 class="question-text">You need to describe an informative image to users who cannot see it. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">loading=&quot;lazy&quot;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">alt attribute</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;picture&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;body&gt;</li>
+  </ul>
+  <p class="question-explanation">Use alt attribute: it provides a text alternative for an image. Example: &lt;img src=&quot;map.png&quot; alt=&quot;Campus map&quot;&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-22" data-level="Practice" data-topic="Forms">
+  <h3 class="question-text">You need to require a user to enter an email address. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;dialog&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;h1&gt; to &lt;h6&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;!DOCTYPE html&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">required attribute</li>
+  </ul>
+  <p class="question-explanation">Use required attribute: it makes a form control required before a valid submission. Example: &lt;input type=&quot;email&quot; required&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-23" data-level="Practice" data-topic="Attributes">
+  <h3 class="question-text">You need to attach a topic ID to a reference card. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;details&gt; and &lt;summary&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;p&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;html&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">data-* attributes</li>
+  </ul>
+  <p class="question-explanation">Use data-* attributes: it store custom data on an HTML element. Example: &lt;article data-topic=&quot;loops&quot;&gt;...&lt;/article&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-24" data-level="Practice" data-topic="Responsive Images">
+  <h3 class="question-text">You need to let the browser choose an appropriate image size. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">srcset</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;template&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;head&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;a&gt;</li>
+  </ul>
+  <p class="question-explanation">Use srcset: it provides multiple image sources for different display conditions. Example: &lt;img src=&quot;small.jpg&quot; srcset=&quot;large.jpg 2x&quot; alt=&quot;...&quot;&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-25" data-level="Practice" data-topic="Responsive Images">
+  <h3 class="question-text">You need to show a different image source at a chosen viewport size. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;picture&gt;&lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;&lt;img src=&quot;small.jpg&quot; alt=&quot;...&quot;&gt; &lt;/picture&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">&lt;picture&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;img&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sandbox attribute</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;title&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;picture&gt;: it offers multiple image sources for responsive or art-directed images. Example: &lt;picture&gt;&lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;&lt;img src=&quot;small.jpg&quot; alt=&quot;...&quot;&gt; &lt;/picture&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-26" data-level="Practice" data-topic="Interactive HTML">
+  <h3 class="question-text">You need to show a modal confirmation or information panel. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;body&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">&lt;dialog&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;ul&gt; and &lt;ol&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">loading=&quot;lazy&quot;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;dialog&gt;: it represents a dialog box that can be opened and closed. Example: &lt;dialog id=&quot;info&quot;&gt;Details&lt;/dialog&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-27" data-level="Practice" data-topic="Interactive HTML">
+  <h3 class="question-text">You need to hide optional explanation until a user opens it. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;h1&gt; to &lt;h6&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;!DOCTYPE html&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;form&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">&lt;details&gt; and &lt;summary&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;details&gt; and &lt;summary&gt;: it create a disclosure widget that can be expanded or collapsed. Example: &lt;details&gt;&lt;summary&gt;More&lt;/summary&gt;&lt;p&gt;Info&lt;/p&gt;&lt;/details&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-28" data-level="Practice" data-topic="Reusable Markup">
+  <h3 class="question-text">You need to store a reusable card structure for later use. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;label&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;p&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">&lt;template&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;html&gt;</li>
+  </ul>
+  <p class="question-explanation">Use &lt;template&gt;: it holds HTML that is not displayed until code clones it. Example: &lt;template id=&quot;card&quot;&gt;&lt;article&gt;...&lt;/article&gt;&lt;/template&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-29" data-level="Practice" data-topic="Embedded Content">
+  <h3 class="question-text">You need to restrict scripts and other actions inside embedded content. Which HTML syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;a&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">&lt;head&gt;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;input&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">sandbox attribute</li>
+  </ul>
+  <p class="question-explanation">Use sandbox attribute: it limits the capabilities of an embedded iframe. Example: &lt;iframe src=&quot;preview.html&quot; sandbox&gt;&lt;/iframe&gt;</p>
+</article>
+
+<article class="question-item" data-id="html-practice-30" data-level="Practice" data-topic="Performance">
+  <h3 class="question-text">You need to delay loading images that are far below the page. Which HTML syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>&lt;img src=&quot;gallery.jpg&quot; loading=&quot;lazy&quot; alt=&quot;...&quot;&gt;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">&lt;img&gt;</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">loading=&quot;lazy&quot;</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">&lt;title&gt;</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">&lt;button&gt;</li>
+  </ul>
+  <p class="question-explanation">Use loading=&quot;lazy&quot;: it allows an image or iframe to wait until it is near the viewport before loading. Example: &lt;img src=&quot;gallery.jpg&quot; loading=&quot;lazy&quot; alt=&quot;...&quot;&gt;</p>
+</article>

@@ -1,0 +1,682 @@
+<!-- C Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="c-advanced-001" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">What is the main purpose of enum in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lets a function call itself to solve a smaller version of a task</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">defines a set of named integer constants</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">releases dynamically allocated memory</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closes an open file stream</li>
+  </ul>
+  <p class="question-explanation">enum defines a set of named integer constants. Example: enum Status { READY, RUNNING, DONE };</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-002" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which C syntax or feature is best for this task: represent a small set of fixed program states?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pointer arithmetic</li>
+  </ul>
+  <p class="question-explanation">enum is suitable because it defines a set of named integer constants. Example: enum Status { READY, RUNNING, DONE };</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-003" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>enum Status { READY, RUNNING, DONE };</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">enum</li>
+  </ul>
+  <p class="question-explanation">The example uses enum: it defines a set of named integer constants.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-004" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which task is a common use of enum in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">read from or write to a file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create an array when its size is known only while the program runs</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">represent a small set of fixed program states</li>
+  </ul>
+  <p class="question-explanation">enum can be used to represent a small set of fixed program states. Example: enum Status { READY, RUNNING, DONE };</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-005" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">What is the main purpose of malloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">releases dynamically allocated memory</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">creates an alias for an existing type</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">allocates a block of memory at runtime</li>
+  </ul>
+  <p class="question-explanation">malloc() allocates a block of memory at runtime. Example: int *items = malloc(count * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-006" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is best for this task: create an array when its size is known only while the program runs?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">typedef</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FILE pointer</li>
+  </ul>
+  <p class="question-explanation">malloc() is suitable because it allocates a block of memory at runtime. Example: int *items = malloc(count * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-007" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int *items = malloc(count * sizeof(int));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">calloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">malloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">free()</li>
+  </ul>
+  <p class="question-explanation">The example uses malloc(): it allocates a block of memory at runtime.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-008" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which task is a common use of malloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represent rows and columns in a small table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read the next element by advancing an element pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">test whether a particular flag bit is enabled</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">create an array when its size is known only while the program runs</li>
+  </ul>
+  <p class="question-explanation">malloc() can be used to create an array when its size is known only while the program runs. Example: int *items = malloc(count * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-009" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">What is the main purpose of calloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents an open file stream</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores values using more than one index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">releases dynamically allocated memory</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">allocates memory for multiple items and initializes the bytes to zero</li>
+  </ul>
+  <p class="question-explanation">calloc() allocates memory for multiple items and initializes the bytes to zero. Example: int *items = calloc(count, sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-010" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is best for this task: create a zero-initialized dynamic array?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">calloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">const pointer</li>
+  </ul>
+  <p class="question-explanation">calloc() is suitable because it allocates memory for multiple items and initializes the bytes to zero. Example: int *items = calloc(count, sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-011" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int *items = calloc(count, sizeof(int));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">calloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">free()</li>
+  </ul>
+  <p class="question-explanation">The example uses calloc(): it allocates memory for multiple items and initializes the bytes to zero.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-012" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which task is a common use of calloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">read from or write to a file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">create a zero-initialized dynamic array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create an array when its size is known only while the program runs</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calculate a factorial using smaller values</li>
+  </ul>
+  <p class="question-explanation">calloc() can be used to create a zero-initialized dynamic array. Example: int *items = calloc(count, sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-013" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">What is the main purpose of realloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allocates a block of memory at runtime</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">changes the size of a previously allocated memory block</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores the address of a function</li>
+  </ul>
+  <p class="question-explanation">realloc() changes the size of a previously allocated memory block. Example: items = realloc(items, newCount * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-014" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is best for this task: grow a dynamic array when more space is needed?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">realloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">recursion</li>
+  </ul>
+  <p class="question-explanation">realloc() is suitable because it changes the size of a previously allocated memory block. Example: items = realloc(items, newCount * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-015" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>items = realloc(items, newCount * sizeof(int));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">realloc()</li>
+  </ul>
+  <p class="question-explanation">The example uses realloc(): it changes the size of a previously allocated memory block.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-016" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which task is a common use of realloc() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">grow a dynamic array when more space is needed</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">represent rows and columns in a small table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create an array when its size is known only while the program runs</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calculate a factorial using smaller values</li>
+  </ul>
+  <p class="question-explanation">realloc() can be used to grow a dynamic array when more space is needed. Example: items = realloc(items, newCount * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-017" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">What is the main purpose of free() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">releases dynamically allocated memory</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">allocates a block of memory at runtime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores the address of a function</li>
+  </ul>
+  <p class="question-explanation">free() releases dynamically allocated memory. Example: free(items);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-018" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is best for this task: release a block after the program is finished using it?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">typedef</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">free()</li>
+  </ul>
+  <p class="question-explanation">free() is suitable because it releases dynamically allocated memory. Example: free(items);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-019" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>free(items);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">free()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">realloc()</li>
+  </ul>
+  <p class="question-explanation">The example uses free(): it releases dynamically allocated memory.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-020" data-level="Advanced" data-topic="Dynamic Memory">
+  <h3 class="question-text">Which task is a common use of free() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">grow a dynamic array when more space is needed</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">release a block after the program is finished using it</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pass a value to a function without allowing changes through that pointer</li>
+  </ul>
+  <p class="question-explanation">free() can be used to release a block after the program is finished using it. Example: free(items);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-021" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">What is the main purpose of pointer arithmetic in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores values using more than one index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">moves a pointer between elements of an array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines a set of named integer constants</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">opens a file and returns a file stream</li>
+  </ul>
+  <p class="question-explanation">pointer arithmetic moves a pointer between elements of an array. Example: int next = *(ptr + 1);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-022" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is best for this task: read the next element by advancing an element pointer?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">pointer arithmetic</li>
+  </ul>
+  <p class="question-explanation">pointer arithmetic is suitable because it moves a pointer between elements of an array. Example: int next = *(ptr + 1);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-023" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int next = *(ptr + 1);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">malloc()</li>
+  </ul>
+  <p class="question-explanation">The example uses pointer arithmetic: it moves a pointer between elements of an array.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-024" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which task is a common use of pointer arithmetic in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">read the next element by advancing an element pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a value to a function without allowing changes through that pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">release a block after the program is finished using it</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">open a text file for reading</li>
+  </ul>
+  <p class="question-explanation">pointer arithmetic can be used to read the next element by advancing an element pointer. Example: int next = *(ptr + 1);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-025" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">What is the main purpose of function pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">creates an alias for an existing type</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores the address of a function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores values using more than one index</li>
+  </ul>
+  <p class="question-explanation">function pointer stores the address of a function. Example: int (*operation)(int, int) = add;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-026" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is best for this task: choose which compatible function to call at runtime?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">function pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">recursion</li>
+  </ul>
+  <p class="question-explanation">function pointer is suitable because it stores the address of a function. Example: int (*operation)(int, int) = add;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-027" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int (*operation)(int, int) = add;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enum</li>
+  </ul>
+  <p class="question-explanation">The example uses function pointer: it stores the address of a function.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-028" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which task is a common use of function pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">open a text file for reading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represent a small set of fixed program states</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pass a value to a function without allowing changes through that pointer</li>
+  </ul>
+  <p class="question-explanation">function pointer can be used to choose which compatible function to call at runtime. Example: int (*operation)(int, int) = add;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-029" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of recursion in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents an open file stream</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">defines a set of named integer constants</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">opens a file and returns a file stream</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lets a function call itself to solve a smaller version of a task</li>
+  </ul>
+  <p class="question-explanation">recursion lets a function call itself to solve a smaller version of a task. Example: int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-030" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which C syntax or feature is best for this task: calculate a factorial using smaller values?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">calloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">typedef</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">recursion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FILE pointer</li>
+  </ul>
+  <p class="question-explanation">recursion is suitable because it lets a function call itself to solve a smaller version of a task. Example: int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-031" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">recursion</li>
+  </ul>
+  <p class="question-explanation">The example uses recursion: it lets a function call itself to solve a smaller version of a task.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-032" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of recursion in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">test whether a particular flag bit is enabled</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read from or write to a file</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">calculate a factorial using smaller values</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">choose which compatible function to call at runtime</li>
+  </ul>
+  <p class="question-explanation">recursion can be used to calculate a factorial using smaller values. Example: int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-033" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What is the main purpose of FILE pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">represents an open file stream</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores values using more than one index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">moves a pointer between elements of an array</li>
+  </ul>
+  <p class="question-explanation">FILE pointer represents an open file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-034" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which C syntax or feature is best for this task: read from or write to a file?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">FILE pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">calloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">realloc()</li>
+  </ul>
+  <p class="question-explanation">FILE pointer is suitable because it represents an open file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-035" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What does this C declaration create?</h3>
+  <pre class="question-code"><code>FILE *file;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">FILE pointer</li>
+  </ul>
+  <p class="question-explanation">The example uses FILE pointer: it represents an open file stream.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-036" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which task is a common use of FILE pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">read from or write to a file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create a zero-initialized dynamic array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calculate a factorial using smaller values</li>
+  </ul>
+  <p class="question-explanation">FILE pointer can be used to read from or write to a file. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-037" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What is the main purpose of fopen() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">opens a file and returns a file stream</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">defines a set of named integer constants</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lets a function call itself to solve a smaller version of a task</li>
+  </ul>
+  <p class="question-explanation">fopen() opens a file and returns a file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-038" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which C syntax or feature is best for this task: open a text file for reading?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">fopen()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">fclose()</li>
+  </ul>
+  <p class="question-explanation">fopen() is suitable because it opens a file and returns a file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-039" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">function pointer</li>
+  </ul>
+  <p class="question-explanation">The example uses fopen(): it opens a file and returns a file stream.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-040" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which task is a common use of fopen() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">represent a small set of fixed program states</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">calculate a factorial using smaller values</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">open a text file for reading</li>
+  </ul>
+  <p class="question-explanation">fopen() can be used to open a text file for reading. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-041" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What is the main purpose of fclose() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">releases dynamically allocated memory</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">changes the size of a previously allocated memory block</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores the address of a function</li>
+  </ul>
+  <p class="question-explanation">fclose() closes an open file stream. Example: fclose(file);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-042" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which C syntax or feature is best for this task: finish using a file and release its resources?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">fclose()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multidimensional array</li>
+  </ul>
+  <p class="question-explanation">fclose() is suitable because it closes an open file stream. Example: fclose(file);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-043" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>fclose(file);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">fclose()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pointer arithmetic</li>
+  </ul>
+  <p class="question-explanation">The example uses fclose(): it closes an open file stream.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-044" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which task is a common use of fclose() in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">give a shorter name to a structure type</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a value to a function without allowing changes through that pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represent rows and columns in a small table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">finish using a file and release its resources</li>
+  </ul>
+  <p class="question-explanation">fclose() can be used to finish using a file and release its resources. Example: fclose(file);</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-045" data-level="Advanced" data-topic="Bitwise Operations">
+  <h3 class="question-text">What is the main purpose of bitwise AND (&amp;) in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores values using more than one index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">compares bits and keeps a bit set only when both bits are set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allocates a block of memory at runtime</li>
+  </ul>
+  <p class="question-explanation">bitwise AND (&amp;) compares bits and keeps a bit set only when both bits are set. Example: if (flags &amp; MASK) { /* enabled */ }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-046" data-level="Advanced" data-topic="Bitwise Operations">
+  <h3 class="question-text">Which C syntax or feature is best for this task: test whether a particular flag bit is enabled?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multidimensional array</li>
+  </ul>
+  <p class="question-explanation">bitwise AND (&amp;) is suitable because it compares bits and keeps a bit set only when both bits are set. Example: if (flags &amp; MASK) { /* enabled */ }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-047" data-level="Advanced" data-topic="Bitwise Operations">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>if (flags &amp; MASK) { /* enabled */ }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">bitwise AND (&amp;)</li>
+  </ul>
+  <p class="question-explanation">The example uses bitwise AND (&amp;): it compares bits and keeps a bit set only when both bits are set.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-048" data-level="Advanced" data-topic="Bitwise Operations">
+  <h3 class="question-text">Which task is a common use of bitwise AND (&amp;) in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a value to a function without allowing changes through that pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">open a text file for reading</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">test whether a particular flag bit is enabled</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">release a block after the program is finished using it</li>
+  </ul>
+  <p class="question-explanation">bitwise AND (&amp;) can be used to test whether a particular flag bit is enabled. Example: if (flags &amp; MASK) { /* enabled */ }</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-049" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">What is the main purpose of typedef in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closes an open file stream</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">creates an alias for an existing type</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">changes the size of a previously allocated memory block</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">moves a pointer between elements of an array</li>
+  </ul>
+  <p class="question-explanation">typedef creates an alias for an existing type. Example: typedef struct Student Student;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-050" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which C syntax or feature is best for this task: give a shorter name to a structure type?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">typedef</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">free()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multidimensional array</li>
+  </ul>
+  <p class="question-explanation">typedef is suitable because it creates an alias for an existing type. Example: typedef struct Student Student;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-051" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>typedef struct Student Student;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">typedef</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">bitwise AND (&amp;)</li>
+  </ul>
+  <p class="question-explanation">The example uses typedef: it creates an alias for an existing type.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-052" data-level="Advanced" data-topic="Custom Types">
+  <h3 class="question-text">Which task is a common use of typedef in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">release a block after the program is finished using it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">open a text file for reading</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read the next element by advancing an element pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">give a shorter name to a structure type</li>
+  </ul>
+  <p class="question-explanation">typedef can be used to give a shorter name to a structure type. Example: typedef struct Student Student;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-053" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">What is the main purpose of const pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets a function call itself to solve a smaller version of a task</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">changes the size of a previously allocated memory block</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allocates a block of memory at runtime</li>
+  </ul>
+  <p class="question-explanation">const pointer a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const. Example: const int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-054" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is best for this task: pass a value to a function without allowing changes through that pointer?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">const pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">typedef</li>
+  </ul>
+  <p class="question-explanation">const pointer is suitable because it a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const. Example: const int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-055" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const int *ptr = &amp;age;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">const pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">bitwise AND (&amp;)</li>
+  </ul>
+  <p class="question-explanation">The example uses const pointer: it a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-056" data-level="Advanced" data-topic="Pointers">
+  <h3 class="question-text">Which task is a common use of const pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a zero-initialized dynamic array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">choose which compatible function to call at runtime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represent rows and columns in a small table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">pass a value to a function without allowing changes through that pointer</li>
+  </ul>
+  <p class="question-explanation">const pointer can be used to pass a value to a function without allowing changes through that pointer. Example: const int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-057" data-level="Advanced" data-topic="Arrays">
+  <h3 class="question-text">What is the main purpose of multidimensional array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">stores values using more than one index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">represents an open file stream</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lets a function call itself to solve a smaller version of a task</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores the address of a function</li>
+  </ul>
+  <p class="question-explanation">multidimensional array stores values using more than one index. Example: int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-058" data-level="Advanced" data-topic="Arrays">
+  <h3 class="question-text">Which C syntax or feature is best for this task: represent rows and columns in a small table?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">multidimensional array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">fopen()</li>
+  </ul>
+  <p class="question-explanation">multidimensional array is suitable because it stores values using more than one index. Example: int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-059" data-level="Advanced" data-topic="Arrays">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">multidimensional array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">free()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FILE pointer</li>
+  </ul>
+  <p class="question-explanation">The example uses multidimensional array: it stores values using more than one index.</p>
+</article>
+
+<article class="question-item" data-id="c-advanced-060" data-level="Advanced" data-topic="Arrays">
+  <h3 class="question-text">Which task is a common use of multidimensional array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a zero-initialized dynamic array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read from or write to a file</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">give a shorter name to a structure type</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">represent rows and columns in a small table</li>
+  </ul>
+  <p class="question-explanation">multidimensional array can be used to represent rows and columns in a small table. Example: int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</p>
+</article>

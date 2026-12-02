@@ -1,0 +1,343 @@
+<!-- C practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="c-practice-01" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a person’s age as a whole number. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">int</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">scanf()</li>
+  </ul>
+  <p class="question-explanation">Use int: it stores a whole number without a decimal part. Example: int age = 18;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-02" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a single letter grade. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enum</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">char</li>
+  </ul>
+  <p class="question-explanation">Use char: it stores one character. Example: char grade = &#x27;A&#x27;;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-03" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a measurement with a decimal part. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">malloc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">float</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">switch</li>
+  </ul>
+  <p class="question-explanation">Use float: it stores a number that can have a decimal part. Example: float height = 1.72f;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-04" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to show a message in the terminal. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">printf()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">calloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">for loop</li>
+  </ul>
+  <p class="question-explanation">Use printf(): it prints formatted text or values to standard output. Example: printf(&quot;Hello, C!&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-05" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to read an integer entered by the user. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>scanf(&quot;%d&quot;, &amp;age);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">scanf()</li>
+  </ul>
+  <p class="question-explanation">Use scanf(): it reads formatted input from standard input. Example: scanf(&quot;%d&quot;, &amp;age);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-06" data-level="Practice" data-topic="Conditions">
+  <h3 class="question-text">You need to run different code for passing and failing scores. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">if / else</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">free()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">string as char array</li>
+  </ul>
+  <p class="question-explanation">Use if / else: it chooses between code paths based on a condition. Example: if (score &gt;= 75) { /* pass */ } else { /* retry */ }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-07" data-level="Practice" data-topic="Conditions">
+  <h3 class="question-text">You need to handle a menu choice with several fixed options. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">switch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enum</li>
+  </ul>
+  <p class="question-explanation">Use switch: it selects one branch from several matching cases. Example: switch (choice) { case 1: break; default: break; }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-08" data-level="Practice" data-topic="Loops">
+  <h3 class="question-text">You need to repeat an action a known number of times. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">for loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">malloc()</li>
+  </ul>
+  <p class="question-explanation">Use for loop: it repeats a block using an initialization, condition, and update. Example: for (int i = 0; i &lt; 5; i++) { printf(&quot;Hi&quot;); }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-09" data-level="Practice" data-topic="Loops">
+  <h3 class="question-text">You need to keep asking while the input is invalid. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calloc()</li>
+  </ul>
+  <p class="question-explanation">Use while loop: it repeats while its condition remains true. Example: while (count &lt; 3) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-10" data-level="Practice" data-topic="Loops">
+  <h3 class="question-text">You need to show a menu at least once before checking whether to repeat. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>do { choice = 0; } while (choice != 0);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">do-while loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">realloc()</li>
+  </ul>
+  <p class="question-explanation">Use do-while loop: it runs its body once before checking the condition. Example: do { choice = 0; } while (choice != 0);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-11" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to keep several quiz scores in one collection. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">free()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">array</li>
+  </ul>
+  <p class="question-explanation">Use array: it stores multiple values of the same type in indexed positions. Example: int scores[3] = {80, 90, 95};</p>
+</article>
+
+<article class="question-item" data-id="c-practice-12" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to reuse an addition operation in different parts of a program. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enum</li>
+  </ul>
+  <p class="question-explanation">Use function: it groups reusable statements and may return a value. Example: int add(int a, int b) { return a + b; }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-13" data-level="Practice" data-topic="Pointers">
+  <h3 class="question-text">You need to access or change a value through its address. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">malloc()</li>
+  </ul>
+  <p class="question-explanation">Use pointer: it stores the memory address of another object. Example: int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-14" data-level="Practice" data-topic="Structures">
+  <h3 class="question-text">You need to keep a student ID and score together. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">typedef</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">calloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">recursion</li>
+  </ul>
+  <p class="question-explanation">Use struct: it groups related fields under one custom type. Example: struct Student { int id; float score; };</p>
+</article>
+
+<article class="question-item" data-id="c-practice-15" data-level="Practice" data-topic="Strings">
+  <h3 class="question-text">You need to store a short name in a character array. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>char name[] = &quot;Mia&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">realloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">string as char array</li>
+  </ul>
+  <p class="question-explanation">Use string as char array: it stores text as characters ending with a null character. Example: char name[] = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-16" data-level="Practice" data-topic="Custom Types">
+  <h3 class="question-text">You need to represent a small set of fixed program states. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">free()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">enum</li>
+  </ul>
+  <p class="question-explanation">Use enum: it defines a set of named integer constants. Example: enum Status { READY, RUNNING, DONE };</p>
+</article>
+
+<article class="question-item" data-id="c-practice-17" data-level="Practice" data-topic="Dynamic Memory">
+  <h3 class="question-text">You need to create an array when its size is known only while the program runs. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">malloc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">fclose()</li>
+  </ul>
+  <p class="question-explanation">Use malloc(): it allocates a block of memory at runtime. Example: int *items = malloc(count * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-practice-18" data-level="Practice" data-topic="Dynamic Memory">
+  <h3 class="question-text">You need to create a zero-initialized dynamic array. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">char</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">calloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">bitwise AND (&amp;)</li>
+  </ul>
+  <p class="question-explanation">Use calloc(): it allocates memory for multiple items and initializes the bytes to zero. Example: int *items = calloc(count, sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-practice-19" data-level="Practice" data-topic="Dynamic Memory">
+  <h3 class="question-text">You need to grow a dynamic array when more space is needed. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">recursion</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">typedef</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">realloc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">float</li>
+  </ul>
+  <p class="question-explanation">Use realloc(): it changes the size of a previously allocated memory block. Example: items = realloc(items, newCount * sizeof(int));</p>
+</article>
+
+<article class="question-item" data-id="c-practice-20" data-level="Practice" data-topic="Dynamic Memory">
+  <h3 class="question-text">You need to release a block after the program is finished using it. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>free(items);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">printf()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FILE pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">free()</li>
+  </ul>
+  <p class="question-explanation">Use free(): it releases dynamically allocated memory. Example: free(items);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-21" data-level="Practice" data-topic="Pointers">
+  <h3 class="question-text">You need to read the next element by advancing an element pointer. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">scanf()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">fopen()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">pointer arithmetic</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multidimensional array</li>
+  </ul>
+  <p class="question-explanation">Use pointer arithmetic: it moves a pointer between elements of an array. Example: int next = *(ptr + 1);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-22" data-level="Practice" data-topic="Pointers">
+  <h3 class="question-text">You need to choose which compatible function to call at runtime. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">fclose()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">function pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">if / else</li>
+  </ul>
+  <p class="question-explanation">Use function pointer: it stores the address of a function. Example: int (*operation)(int, int) = add;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-23" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to calculate a factorial using smaller values. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">char</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">recursion</li>
+  </ul>
+  <p class="question-explanation">Use recursion: it lets a function call itself to solve a smaller version of a task. Example: int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-24" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to read from or write to a file. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">float</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">FILE pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">typedef</li>
+  </ul>
+  <p class="question-explanation">Use FILE pointer: it represents an open file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-25" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to open a text file for reading. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">printf()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">while loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">fopen()</li>
+  </ul>
+  <p class="question-explanation">Use fopen(): it opens a file and returns a file stream. Example: FILE *file = fopen(&quot;notes.txt&quot;, &quot;r&quot;);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-26" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to finish using a file and release its resources. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">multidimensional array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">fclose()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">scanf()</li>
+  </ul>
+  <p class="question-explanation">Use fclose(): it closes an open file stream. Example: fclose(file);</p>
+</article>
+
+<article class="question-item" data-id="c-practice-27" data-level="Practice" data-topic="Bitwise Operations">
+  <h3 class="question-text">You need to test whether a particular flag bit is enabled. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">bitwise AND (&amp;)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">int</li>
+  </ul>
+  <p class="question-explanation">Use bitwise AND (&amp;): it compares bits and keeps a bit set only when both bits are set. Example: if (flags &amp; MASK) { /* enabled */ }</p>
+</article>
+
+<article class="question-item" data-id="c-practice-28" data-level="Practice" data-topic="Custom Types">
+  <h3 class="question-text">You need to give a shorter name to a structure type. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">typedef</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">char</li>
+  </ul>
+  <p class="question-explanation">Use typedef: it creates an alias for an existing type. Example: typedef struct Student Student;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-29" data-level="Practice" data-topic="Pointers">
+  <h3 class="question-text">You need to pass a value to a function without allowing changes through that pointer. Which C syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">float</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">const pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pointer</li>
+  </ul>
+  <p class="question-explanation">Use const pointer: it a pointer declaration that restricts which pointer or pointed value may be changed, depending on placement of const. Example: const int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-practice-30" data-level="Practice" data-topic="Arrays">
+  <h3 class="question-text">You need to represent rows and columns in a small table. Which C syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">multidimensional array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">printf()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">while loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">struct</li>
+  </ul>
+  <p class="question-explanation">Use multidimensional array: it stores values using more than one index. Example: int board[2][3] = {{1, 2, 3}, {4, 5, 6}};</p>
+</article>

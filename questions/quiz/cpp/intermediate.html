@@ -1,0 +1,457 @@
+<!-- C++ Intermediate quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="cpp-intermediate-001" data-level="Intermediate" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of std::vector in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">stores a resizable sequence of values</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets code work with types supplied as parameters</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">groups names and helps prevent naming conflicts</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">runs when an object’s lifetime ends</li>
+  </ul>
+  <p class="question-explanation">std::vector stores a resizable sequence of values. Example: std::vector&lt;int&gt; scores{80, 90};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-002" data-level="Intermediate" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: keep a list of scores that can grow?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::vector</li>
+  </ul>
+  <p class="question-explanation">std::vector is suitable because it stores a resizable sequence of values. Example: std::vector&lt;int&gt; scores{80, 90};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-003" data-level="Intermediate" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::vector&lt;int&gt; scores{80, 90};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::vector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">function overloading</li>
+  </ul>
+  <p class="question-explanation">The example uses std::vector: it stores a resizable sequence of values.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-004" data-level="Intermediate" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of std::vector in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a value to a function without copying it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reuse and extend behavior from a base class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">use a library name without colliding with your own names</li>
+  </ul>
+  <p class="question-explanation">std::vector can be used to keep a list of scores that can grow. Example: std::vector&lt;int&gt; scores{80, 90};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-005" data-level="Intermediate" data-topic="References">
+  <h3 class="question-text">What is the main purpose of reference in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores a resizable sequence of values</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets code work with types supplied as parameters</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">runs when an object’s lifetime ends</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">provides another name for an existing object</li>
+  </ul>
+  <p class="question-explanation">reference provides another name for an existing object. Example: void update(int&amp; value) { value++; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-006" data-level="Intermediate" data-topic="References">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: pass a value to a function without copying it?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reference</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">reference is suitable because it provides another name for an existing object. Example: void update(int&amp; value) { value++; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-007" data-level="Intermediate" data-topic="References">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>void update(int&amp; value) { value++; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reference</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">namespace</li>
+  </ul>
+  <p class="question-explanation">The example uses reference: it provides another name for an existing object.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-008" data-level="Intermediate" data-topic="References">
+  <h3 class="question-text">Which task is a common use of reference in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">set an object’s starting values</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">release a resource owned by an object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">pass a value to a function without copying it</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">print every item in a vector</li>
+  </ul>
+  <p class="question-explanation">reference can be used to pass a value to a function without copying it. Example: void update(int&amp; value) { value++; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-009" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of class in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">visits each item in a range without manually managing an index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">defines a custom type that can contain data and functions</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">creates a class based on another class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">initializes a newly created object</li>
+  </ul>
+  <p class="question-explanation">class defines a custom type that can contain data and functions. Example: class Student { public: int id; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-010" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: model a Student with fields and methods?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">class is suitable because it defines a custom type that can contain data and functions. Example: class Student { public: int id; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-011" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>class Student { public: int id; };</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">class</li>
+  </ul>
+  <p class="question-explanation">The example uses class: it defines a custom type that can contain data and functions.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-012" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of class in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">release a resource owned by an object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">model a Student with fields and methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pass a value to a function without copying it</li>
+  </ul>
+  <p class="question-explanation">class can be used to model a Student with fields and methods. Example: class Student { public: int id; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-013" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of constructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">creates a class based on another class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">initializes a newly created object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides another name for an existing object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines a custom type that can contain data and functions</li>
+  </ul>
+  <p class="question-explanation">constructor initializes a newly created object. Example: Student(int value) : id(value) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-014" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: set an object’s starting values?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">constructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">constructor is suitable because it initializes a newly created object. Example: Student(int value) : id(value) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-015" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Student(int value) : id(value) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">constructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::vector</li>
+  </ul>
+  <p class="question-explanation">The example uses constructor: it initializes a newly created object.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-016" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of constructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a value to a function without copying it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">print every item in a vector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">write one function that can handle several data types</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">set an object’s starting values</li>
+  </ul>
+  <p class="question-explanation">constructor can be used to set an object’s starting values. Example: Student(int value) : id(value) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-017" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of destructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lets code work with types supplied as parameters</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">defines a custom type that can contain data and functions</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">runs when an object’s lifetime ends</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">creates a class based on another class</li>
+  </ul>
+  <p class="question-explanation">destructor runs when an object’s lifetime ends. Example: ~Student() { /* cleanup */ }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-018" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: release a resource owned by an object?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">destructor</li>
+  </ul>
+  <p class="question-explanation">destructor is suitable because it runs when an object’s lifetime ends. Example: ~Student() { /* cleanup */ }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-019" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>~Student() { /* cleanup */ }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">destructor</li>
+  </ul>
+  <p class="question-explanation">The example uses destructor: it runs when an object’s lifetime ends.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-020" data-level="Intermediate" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of destructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">release a resource owned by an object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">print every item in a vector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">write one function that can handle several data types</li>
+  </ul>
+  <p class="question-explanation">destructor can be used to release a resource owned by an object. Example: ~Student() { /* cleanup */ }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-021" data-level="Intermediate" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">What is the main purpose of inheritance in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">runs when an object’s lifetime ends</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores a resizable sequence of values</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">initializes a newly created object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">creates a class based on another class</li>
+  </ul>
+  <p class="question-explanation">inheritance creates a class based on another class. Example: class Dog : public Animal {};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-022" data-level="Intermediate" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: reuse and extend behavior from a base class?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">inheritance</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">range-based for</li>
+  </ul>
+  <p class="question-explanation">inheritance is suitable because it creates a class based on another class. Example: class Dog : public Animal {};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-023" data-level="Intermediate" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>class Dog : public Animal {};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">inheritance</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">The example uses inheritance: it creates a class based on another class.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-024" data-level="Intermediate" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">Which task is a common use of inheritance in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">print every item in a vector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provide one function name for several input types</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reuse and extend behavior from a base class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">use a library name without colliding with your own names</li>
+  </ul>
+  <p class="question-explanation">inheritance can be used to reuse and extend behavior from a base class. Example: class Dog : public Animal {};</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-025" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of function overloading in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides another name for an existing object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">visits each item in a range without manually managing an index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">creates a class based on another class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">allows functions with the same name but different parameter lists</li>
+  </ul>
+  <p class="question-explanation">function overloading allows functions with the same name but different parameter lists. Example: int add(int a, int b); double add(double a, double b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-026" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: provide one function name for several input types?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">function overloading</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">function overloading is suitable because it allows functions with the same name but different parameter lists. Example: int add(int a, int b); double add(double a, double b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-027" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int add(int a, int b); double add(double a, double b);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">function overloading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::vector</li>
+  </ul>
+  <p class="question-explanation">The example uses function overloading: it allows functions with the same name but different parameter lists.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-028" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of function overloading in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">use a library name without colliding with your own names</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">release a resource owned by an object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">model a Student with fields and methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">provide one function name for several input types</li>
+  </ul>
+  <p class="question-explanation">function overloading can be used to provide one function name for several input types. Example: int add(int a, int b); double add(double a, double b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-029" data-level="Intermediate" data-topic="Templates">
+  <h3 class="question-text">What is the main purpose of template in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">creates a class based on another class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allows functions with the same name but different parameter lists</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">visits each item in a range without manually managing an index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lets code work with types supplied as parameters</li>
+  </ul>
+  <p class="question-explanation">template lets code work with types supplied as parameters. Example: template &lt;typename T&gt; T smaller(T a, T b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-030" data-level="Intermediate" data-topic="Templates">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: write one function that can handle several data types?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function overloading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::vector</li>
+  </ul>
+  <p class="question-explanation">template is suitable because it lets code work with types supplied as parameters. Example: template &lt;typename T&gt; T smaller(T a, T b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-031" data-level="Intermediate" data-topic="Templates">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>template &lt;typename T&gt; T smaller(T a, T b);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">range-based for</li>
+  </ul>
+  <p class="question-explanation">The example uses template: it lets code work with types supplied as parameters.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-032" data-level="Intermediate" data-topic="Templates">
+  <h3 class="question-text">Which task is a common use of template in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a value to a function without copying it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">use a library name without colliding with your own names</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">write one function that can handle several data types</li>
+  </ul>
+  <p class="question-explanation">template can be used to write one function that can handle several data types. Example: template &lt;typename T&gt; T smaller(T a, T b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-033" data-level="Intermediate" data-topic="Namespaces">
+  <h3 class="question-text">What is the main purpose of namespace in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">groups names and helps prevent naming conflicts</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">visits each item in a range without manually managing an index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">runs when an object’s lifetime ends</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">initializes a newly created object</li>
+  </ul>
+  <p class="question-explanation">namespace groups names and helps prevent naming conflicts. Example: std::cout &lt;&lt; &quot;Hi&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-034" data-level="Intermediate" data-topic="Namespaces">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: use a library name without colliding with your own names?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">destructor</li>
+  </ul>
+  <p class="question-explanation">namespace is suitable because it groups names and helps prevent naming conflicts. Example: std::cout &lt;&lt; &quot;Hi&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-035" data-level="Intermediate" data-topic="Namespaces">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::cout &lt;&lt; &quot;Hi&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">namespace</li>
+  </ul>
+  <p class="question-explanation">The example uses namespace: it groups names and helps prevent naming conflicts.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-036" data-level="Intermediate" data-topic="Namespaces">
+  <h3 class="question-text">Which task is a common use of namespace in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">model a Student with fields and methods</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a value to a function without copying it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">use a library name without colliding with your own names</li>
+  </ul>
+  <p class="question-explanation">namespace can be used to use a library name without colliding with your own names. Example: std::cout &lt;&lt; &quot;Hi&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-037" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">What is the main purpose of range-based for in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">defines a custom type that can contain data and functions</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets code work with types supplied as parameters</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">creates a class based on another class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">visits each item in a range without manually managing an index</li>
+  </ul>
+  <p class="question-explanation">range-based for visits each item in a range without manually managing an index. Example: for (int score : scores) { std::cout &lt;&lt; score; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-038" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: print every item in a vector?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">range-based for</li>
+  </ul>
+  <p class="question-explanation">range-based for is suitable because it visits each item in a range without manually managing an index. Example: for (int score : scores) { std::cout &lt;&lt; score; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-039" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>for (int score : scores) { std::cout &lt;&lt; score; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">range-based for</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">class</li>
+  </ul>
+  <p class="question-explanation">The example uses range-based for: it visits each item in a range without manually managing an index.</p>
+</article>
+
+<article class="question-item" data-id="cpp-intermediate-040" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which task is a common use of range-based for in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">write one function that can handle several data types</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provide one function name for several input types</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keep a list of scores that can grow</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">print every item in a vector</li>
+  </ul>
+  <p class="question-explanation">range-based for can be used to print every item in a vector. Example: for (int score : scores) { std::cout &lt;&lt; score; }</p>
+</article>

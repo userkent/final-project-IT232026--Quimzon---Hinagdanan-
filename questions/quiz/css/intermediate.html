@@ -1,0 +1,457 @@
+<!-- CSS Intermediate quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="css-intermediate-001" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">What is the main purpose of Flexbox in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">lays out items along one main axis</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lays out items in rows and columns</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">uses the root element’s font size as its reference</li>
+  </ul>
+  <p class="question-explanation">Flexbox lays out items along one main axis. Example: .nav { display: flex; gap: 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-002" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: place navigation links in a row with even gaps?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Flexbox</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">custom property</li>
+  </ul>
+  <p class="question-explanation">Flexbox is suitable because it lays out items along one main axis. Example: .nav { display: flex; gap: 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-003" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.nav { display: flex; gap: 1rem; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">Flexbox</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">position</li>
+  </ul>
+  <p class="question-explanation">The example uses Flexbox: it lays out items along one main axis.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-004" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which task is a common use of Flexbox in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">place navigation links in a row with even gaps</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">place a badge at the corner of a card</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">understand why an ID selector overrides a class selector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">make component sizing easier to calculate</li>
+  </ul>
+  <p class="question-explanation">Flexbox can be used to place navigation links in a row with even gaps. Example: .nav { display: flex; gap: 1rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-005" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">What is the main purpose of Grid in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selects an element in a particular state</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">controls how an element is positioned in the document</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">controls stacking order for positioned elements and relevant stacking contexts</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lays out items in rows and columns</li>
+  </ul>
+  <p class="question-explanation">Grid lays out items in rows and columns. Example: .cards { display: grid; grid-template-columns: repeat(3, 1fr); }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-006" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: create a three-column card layout?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Grid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">z-index</li>
+  </ul>
+  <p class="question-explanation">Grid is suitable because it lays out items in rows and columns. Example: .cards { display: grid; grid-template-columns: repeat(3, 1fr); }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-007" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.cards { display: grid; grid-template-columns: repeat(3, 1fr); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Grid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">media query</li>
+  </ul>
+  <p class="question-explanation">The example uses Grid: it lays out items in rows and columns.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-008" data-level="Intermediate" data-topic="Layout">
+  <h3 class="question-text">Which task is a common use of Grid in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">understand why an ID selector overrides a class selector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">place a badge at the corner of a card</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">set spacing that scales with the root text size</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">create a three-column card layout</li>
+  </ul>
+  <p class="question-explanation">Grid can be used to create a three-column card layout. Example: .cards { display: grid; grid-template-columns: repeat(3, 1fr); }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-009" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">What is the main purpose of position in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">includes padding and border in an element’s declared width and height</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uses the root element’s font size as its reference</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lays out items along one main axis</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">controls how an element is positioned in the document</li>
+  </ul>
+  <p class="question-explanation">position controls how an element is positioned in the document. Example: .card { position: relative; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-010" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: place a badge at the corner of a card?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">specificity</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">position</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pseudo-class</li>
+  </ul>
+  <p class="question-explanation">position is suitable because it controls how an element is positioned in the document. Example: .card { position: relative; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-011" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.card { position: relative; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">specificity</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">position</li>
+  </ul>
+  <p class="question-explanation">The example uses position: it controls how an element is positioned in the document.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-012" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which task is a common use of position in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">place a badge at the corner of a card</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">set spacing that scales with the root text size</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reuse the same brand color across several components</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">place navigation links in a row with even gaps</li>
+  </ul>
+  <p class="question-explanation">position can be used to place a badge at the corner of a card. Example: .card { position: relative; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-013" data-level="Intermediate" data-topic="Responsive Design">
+  <h3 class="question-text">What is the main purpose of media query in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selects an element in a particular state</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lays out items in rows and columns</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">includes padding and border in an element’s declared width and height</li>
+  </ul>
+  <p class="question-explanation">media query applies styles only when a media condition matches. Example: @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-014" data-level="Intermediate" data-topic="Responsive Design">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: change a two-column layout to one column on a narrow screen?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">media query</li>
+  </ul>
+  <p class="question-explanation">media query is suitable because it applies styles only when a media condition matches. Example: @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-015" data-level="Intermediate" data-topic="Responsive Design">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">media query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">rem unit</li>
+  </ul>
+  <p class="question-explanation">The example uses media query: it applies styles only when a media condition matches.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-016" data-level="Intermediate" data-topic="Responsive Design">
+  <h3 class="question-text">Which task is a common use of media query in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">style a button while the pointer is over it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">change a two-column layout to one column on a narrow screen</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">set spacing that scales with the root text size</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">place navigation links in a row with even gaps</li>
+  </ul>
+  <p class="question-explanation">media query can be used to change a two-column layout to one column on a narrow screen. Example: @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-017" data-level="Intermediate" data-topic="Variables">
+  <h3 class="question-text">What is the main purpose of custom property in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lays out items in rows and columns</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">selects an element in a particular state</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">uses the root element’s font size as its reference</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">stores a reusable CSS value that can be referenced with var()</li>
+  </ul>
+  <p class="question-explanation">custom property stores a reusable CSS value that can be referenced with var(). Example: :root { --brand: #166534; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-018" data-level="Intermediate" data-topic="Variables">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: reuse the same brand color across several components?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">rem unit</li>
+  </ul>
+  <p class="question-explanation">custom property is suitable because it stores a reusable CSS value that can be referenced with var(). Example: :root { --brand: #166534; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-019" data-level="Intermediate" data-topic="Variables">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>:root { --brand: #166534; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pseudo-class</li>
+  </ul>
+  <p class="question-explanation">The example uses custom property: it stores a reusable CSS value that can be referenced with var().</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-020" data-level="Intermediate" data-topic="Variables">
+  <h3 class="question-text">Which task is a common use of custom property in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a three-column card layout</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">reuse the same brand color across several components</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">understand why an ID selector overrides a class selector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">style a button while the pointer is over it</li>
+  </ul>
+  <p class="question-explanation">custom property can be used to reuse the same brand color across several components. Example: :root { --brand: #166534; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-021" data-level="Intermediate" data-topic="Box Model">
+  <h3 class="question-text">What is the main purpose of box-sizing: border-box in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">uses the root element’s font size as its reference</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">includes padding and border in an element’s declared width and height</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">controls stacking order for positioned elements and relevant stacking contexts</li>
+  </ul>
+  <p class="question-explanation">box-sizing: border-box includes padding and border in an element’s declared width and height. Example: * { box-sizing: border-box; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-022" data-level="Intermediate" data-topic="Box Model">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: make component sizing easier to calculate?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">media query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Grid</li>
+  </ul>
+  <p class="question-explanation">box-sizing: border-box is suitable because it includes padding and border in an element’s declared width and height. Example: * { box-sizing: border-box; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-023" data-level="Intermediate" data-topic="Box Model">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>* { box-sizing: border-box; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">position</li>
+  </ul>
+  <p class="question-explanation">The example uses box-sizing: border-box: it includes padding and border in an element’s declared width and height.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-024" data-level="Intermediate" data-topic="Box Model">
+  <h3 class="question-text">Which task is a common use of box-sizing: border-box in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reuse the same brand color across several components</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">make component sizing easier to calculate</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">place navigation links in a row with even gaps</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">place a badge at the corner of a card</li>
+  </ul>
+  <p class="question-explanation">box-sizing: border-box can be used to make component sizing easier to calculate. Example: * { box-sizing: border-box; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-025" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">What is the main purpose of z-index in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lays out items along one main axis</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores a reusable CSS value that can be referenced with var()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">controls stacking order for positioned elements and relevant stacking contexts</li>
+  </ul>
+  <p class="question-explanation">z-index controls stacking order for positioned elements and relevant stacking contexts. Example: .menu { position: absolute; z-index: 10; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-026" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: place a menu above the page content?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">z-index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">box-sizing: border-box</li>
+  </ul>
+  <p class="question-explanation">z-index is suitable because it controls stacking order for positioned elements and relevant stacking contexts. Example: .menu { position: absolute; z-index: 10; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-027" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.menu { position: absolute; z-index: 10; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">box-sizing: border-box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">z-index</li>
+  </ul>
+  <p class="question-explanation">The example uses z-index: it controls stacking order for positioned elements and relevant stacking contexts.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-028" data-level="Intermediate" data-topic="Positioning">
+  <h3 class="question-text">Which task is a common use of z-index in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">understand why an ID selector overrides a class selector</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">style a button while the pointer is over it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reuse the same brand color across several components</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">place a menu above the page content</li>
+  </ul>
+  <p class="question-explanation">z-index can be used to place a menu above the page content. Example: .menu { position: absolute; z-index: 10; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-029" data-level="Intermediate" data-topic="Selectors">
+  <h3 class="question-text">What is the main purpose of pseudo-class in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">determines which competing selector has priority when declarations conflict</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">controls how an element is positioned in the document</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">selects an element in a particular state</li>
+  </ul>
+  <p class="question-explanation">pseudo-class selects an element in a particular state. Example: button:hover { opacity: 0.8; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-030" data-level="Intermediate" data-topic="Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: style a button while the pointer is over it?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pseudo-class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">rem unit</li>
+  </ul>
+  <p class="question-explanation">pseudo-class is suitable because it selects an element in a particular state. Example: button:hover { opacity: 0.8; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-031" data-level="Intermediate" data-topic="Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>button:hover { opacity: 0.8; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pseudo-class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">box-sizing: border-box</li>
+  </ul>
+  <p class="question-explanation">The example uses pseudo-class: it selects an element in a particular state.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-032" data-level="Intermediate" data-topic="Selectors">
+  <h3 class="question-text">Which task is a common use of pseudo-class in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">make component sizing easier to calculate</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">set spacing that scales with the root text size</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">style a button while the pointer is over it</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">understand why an ID selector overrides a class selector</li>
+  </ul>
+  <p class="question-explanation">pseudo-class can be used to style a button while the pointer is over it. Example: button:hover { opacity: 0.8; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-033" data-level="Intermediate" data-topic="Cascade">
+  <h3 class="question-text">What is the main purpose of specificity in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selects an element in a particular state</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uses the root element’s font size as its reference</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">controls stacking order for positioned elements and relevant stacking contexts</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">determines which competing selector has priority when declarations conflict</li>
+  </ul>
+  <p class="question-explanation">specificity determines which competing selector has priority when declarations conflict. Example: #menu { color: black; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-034" data-level="Intermediate" data-topic="Cascade">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: understand why an ID selector overrides a class selector?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">specificity</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Flexbox</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">box-sizing: border-box</li>
+  </ul>
+  <p class="question-explanation">specificity is suitable because it determines which competing selector has priority when declarations conflict. Example: #menu { color: black; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-035" data-level="Intermediate" data-topic="Cascade">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>#menu { color: black; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">rem unit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">z-index</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">specificity</li>
+  </ul>
+  <p class="question-explanation">The example uses specificity: it determines which competing selector has priority when declarations conflict.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-036" data-level="Intermediate" data-topic="Cascade">
+  <h3 class="question-text">Which task is a common use of specificity in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">change a two-column layout to one column on a narrow screen</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">understand why an ID selector overrides a class selector</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">place navigation links in a row with even gaps</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">set spacing that scales with the root text size</li>
+  </ul>
+  <p class="question-explanation">specificity can be used to understand why an ID selector overrides a class selector. Example: #menu { color: black; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-037" data-level="Intermediate" data-topic="Units">
+  <h3 class="question-text">What is the main purpose of rem unit in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">applies styles only when a media condition matches</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">controls stacking order for positioned elements and relevant stacking contexts</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">determines which competing selector has priority when declarations conflict</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">uses the root element’s font size as its reference</li>
+  </ul>
+  <p class="question-explanation">rem unit uses the root element’s font size as its reference. Example: .card { padding: 1.5rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-038" data-level="Intermediate" data-topic="Units">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: set spacing that scales with the root text size?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">rem unit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Grid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">specificity</li>
+  </ul>
+  <p class="question-explanation">rem unit is suitable because it uses the root element’s font size as its reference. Example: .card { padding: 1.5rem; }</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-039" data-level="Intermediate" data-topic="Units">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.card { padding: 1.5rem; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">custom property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pseudo-class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">position</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">rem unit</li>
+  </ul>
+  <p class="question-explanation">The example uses rem unit: it uses the root element’s font size as its reference.</p>
+</article>
+
+<article class="question-item" data-id="css-intermediate-040" data-level="Intermediate" data-topic="Units">
+  <h3 class="question-text">Which task is a common use of rem unit in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a three-column card layout</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">place navigation links in a row with even gaps</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">set spacing that scales with the root text size</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">change a two-column layout to one column on a narrow screen</li>
+  </ul>
+  <p class="question-explanation">rem unit can be used to set spacing that scales with the root text size. Example: .card { padding: 1.5rem; }</p>
+</article>

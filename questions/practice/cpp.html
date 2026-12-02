@@ -1,0 +1,343 @@
+<!-- C++ practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="cpp-practice-01" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a student’s age. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">int</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">bool</li>
+  </ul>
+  <p class="question-explanation">Use int: it stores a whole number. Example: int age = 18;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-02" data-level="Practice" data-topic="Strings">
+  <h3 class="question-text">You need to store a person’s name. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::string</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::vector</li>
+  </ul>
+  <p class="question-explanation">Use std::string: it stores text as a string object. Example: std::string name = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-03" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to display a message in the terminal. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function overloading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::cout</li>
+  </ul>
+  <p class="question-explanation">Use std::cout: it writes output to the standard output stream. Example: std::cout &lt;&lt; &quot;Hello&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-04" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to read a number typed by the user. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">std::cin</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">template</li>
+  </ul>
+  <p class="question-explanation">Use std::cin: it reads input from the standard input stream. Example: std::cin &gt;&gt; age;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-05" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store whether a user is active. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>bool isActive = true;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">bool</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">virtual function</li>
+  </ul>
+  <p class="question-explanation">Use bool: it stores either true or false. Example: bool isActive = true;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-06" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to keep a list of scores that can grow. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">std::vector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">virtual destructor</li>
+  </ul>
+  <p class="question-explanation">Use std::vector: it stores a resizable sequence of values. Example: std::vector&lt;int&gt; scores{80, 90};</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-07" data-level="Practice" data-topic="References">
+  <h3 class="question-text">You need to pass a value to a function without copying it. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">reference</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">inheritance</li>
+  </ul>
+  <p class="question-explanation">Use reference: it provides another name for an existing object. Example: void update(int&amp; value) { value++; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-08" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to model a Student with fields and methods. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">function overloading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">class</li>
+  </ul>
+  <p class="question-explanation">Use class: it defines a custom type that can contain data and functions. Example: class Student { public: int id; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-09" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to set an object’s starting values. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">template</li>
+  </ul>
+  <p class="question-explanation">Use constructor: it initializes a newly created object. Example: Student(int value) : id(value) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-10" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to release a resource owned by an object. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>~Student() { /* cleanup */ }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">destructor</li>
+  </ul>
+  <p class="question-explanation">Use destructor: it runs when an object’s lifetime ends. Example: ~Student() { /* cleanup */ }</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-11" data-level="Practice" data-topic="Object-Oriented Programming">
+  <h3 class="question-text">You need to reuse and extend behavior from a base class. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">virtual destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">range-based for</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">inheritance</li>
+  </ul>
+  <p class="question-explanation">Use inheritance: it creates a class based on another class. Example: class Dog : public Animal {};</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-12" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to provide one function name for several input types. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">function overloading</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exception handling</li>
+  </ul>
+  <p class="question-explanation">Use function overloading: it allows functions with the same name but different parameter lists. Example: int add(int a, int b); double add(double a, double b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-13" data-level="Practice" data-topic="Templates">
+  <h3 class="question-text">You need to write one function that can handle several data types. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">template</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::shared_ptr</li>
+  </ul>
+  <p class="question-explanation">Use template: it lets code work with types supplied as parameters. Example: template &lt;typename T&gt; T smaller(T a, T b);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-14" data-level="Practice" data-topic="Namespaces">
+  <h3 class="question-text">You need to use a library name without colliding with your own names. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">namespace</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">const member function</li>
+  </ul>
+  <p class="question-explanation">Use namespace: it groups names and helps prevent naming conflicts. Example: std::cout &lt;&lt; &quot;Hi&quot;;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-15" data-level="Practice" data-topic="Loops">
+  <h3 class="question-text">You need to print every item in a vector. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>for (int score : scores) { std::cout &lt;&lt; score; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">range-based for</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">virtual function</li>
+  </ul>
+  <p class="question-explanation">Use range-based for: it visits each item in a range without manually managing an index. Example: for (int score : scores) { std::cout &lt;&lt; score; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-16" data-level="Practice" data-topic="Smart Pointers">
+  <h3 class="question-text">You need to manage an object with one clear owner. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">virtual destructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unordered_map</li>
+  </ul>
+  <p class="question-explanation">Use std::unique_ptr: it owns an object exclusively and releases it automatically. Example: auto item = std::make_unique&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-17" data-level="Practice" data-topic="Smart Pointers">
+  <h3 class="question-text">You need to let several parts of a program share one object’s lifetime. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">int</li>
+  </ul>
+  <p class="question-explanation">Use std::shared_ptr: it shares ownership of an object among multiple smart pointers. Example: auto item = std::make_shared&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-18" data-level="Practice" data-topic="Memory and Objects">
+  <h3 class="question-text">You need to move a large temporary object into its destination. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::string</li>
+  </ul>
+  <p class="question-explanation">Use move semantics: it transfers eligible resources instead of making an expensive copy. Example: auto target = std::move(source);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-19" data-level="Practice" data-topic="Polymorphism">
+  <h3 class="question-text">You need to call the derived class implementation through a base pointer. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::cout</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">virtual function</li>
+  </ul>
+  <p class="question-explanation">Use virtual function: it supports runtime method overriding through a base-class interface. Example: virtual void draw() const;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-20" data-level="Practice" data-topic="Polymorphism">
+  <h3 class="question-text">You need to safely destroy derived objects through a base pointer. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>virtual ~Shape() = default;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">virtual destructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::cin</li>
+  </ul>
+  <p class="question-explanation">Use virtual destructor: it allows derived cleanup to run when deleting through a base pointer. Example: virtual ~Shape() = default;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-21" data-level="Practice" data-topic="Polymorphism">
+  <h3 class="question-text">You need to call the correct overridden method for different shapes. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">bool</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::thread</li>
+  </ul>
+  <p class="question-explanation">Use polymorphism: it allows different derived types to be used through a shared interface. Example: shape-&gt;draw();</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-22" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to pass a short operation to an algorithm. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exception handling</li>
+  </ul>
+  <p class="question-explanation">Use lambda expression: it creates a small unnamed callable object. Example: auto doubleIt = [](int n) { return n * 2; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-23" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to visit container elements with standard algorithms. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reference</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::string</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">RAII</li>
+  </ul>
+  <p class="question-explanation">Use iterator: it provides a way to move through elements in a container. Example: auto it = scores.begin();</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-24" data-level="Practice" data-topic="Standard Library">
+  <h3 class="question-text">You need to sort a vector without writing the sorting loop. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::cout</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">STL algorithm</li>
+  </ul>
+  <p class="question-explanation">Use STL algorithm: it performs a common operation on a range of elements. Example: std::sort(scores.begin(), scores.end());</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-25" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to look up a value quickly by its key on average. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>std::unordered_map&lt;std::string, int&gt; ages;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::cin</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">constructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::optional</li>
+  </ul>
+  <p class="question-explanation">Use std::unordered_map: it stores key-value pairs using a hash table. Example: std::unordered_map&lt;std::string, int&gt; ages;</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-26" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to handle an operation that may report an error. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">exception handling</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::thread</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">bool</li>
+  </ul>
+  <p class="question-explanation">Use exception handling: it uses try, throw, and catch to handle exceptional situations. Example: try { work(); } catch (const std::exception&amp; e) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-27" data-level="Practice" data-topic="Resource Management">
+  <h3 class="question-text">You need to ensure a file or lock is released when an object leaves scope. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">inheritance</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::vector</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">RAII</li>
+  </ul>
+  <p class="question-explanation">Use RAII: it ties resource lifetime to object lifetime. Example: std::lock_guard&lt;std::mutex&gt; lock(mutex);</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-28" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to allow a read-only method to be called on a const object. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::string</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function overloading</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">const member function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reference</li>
+  </ul>
+  <p class="question-explanation">Use const member function: it promises not to modify the observable state of the object. Example: int getId() const { return id; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-29" data-level="Practice" data-topic="Standard Library">
+  <h3 class="question-text">You need to return a result that may be missing without a special sentinel. Which C++ syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::cout</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">template</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::optional</li>
+  </ul>
+  <p class="question-explanation">Use std::optional: it represents a value that may or may not be present. Example: std::optional&lt;int&gt; findScore();</p>
+</article>
+
+<article class="question-item" data-id="cpp-practice-30" data-level="Practice" data-topic="Concurrency">
+  <h3 class="question-text">You need to perform independent work concurrently. Which C++ syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>std::thread worker(doWork);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">std::thread</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::cin</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">namespace</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">constructor</li>
+  </ul>
+  <p class="question-explanation">Use std::thread: it runs a callable function on a separate thread of execution. Example: std::thread worker(doWork);</p>
+</article>

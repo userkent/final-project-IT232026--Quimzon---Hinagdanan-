@@ -1,0 +1,343 @@
+<!-- SQL practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="sql-practice-01" data-level="Practice" data-topic="Queries">
+  <h3 class="question-text">You need to show the name and score columns. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">AS alias</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">SELECT</li>
+  </ul>
+  <p class="question-explanation">Use SELECT: it chooses which columns or expressions to return. Example: SELECT name, score</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-02" data-level="Practice" data-topic="Queries">
+  <h3 class="question-text">You need to read records from the Students table. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">UPDATE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">FROM</li>
+  </ul>
+  <p class="question-explanation">Use FROM: it identifies the table or source to read. Example: FROM Students</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-03" data-level="Practice" data-topic="Filtering">
+  <h3 class="question-text">You need to show only students with a score above 75. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">WHERE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">DELETE</li>
+  </ul>
+  <p class="question-explanation">Use WHERE: it filters rows using a condition. Example: WHERE score &gt; 75</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-04" data-level="Practice" data-topic="Sorting">
+  <h3 class="question-text">You need to list students from highest score to lowest. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">ORDER BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">JOIN</li>
+  </ul>
+  <p class="question-explanation">Use ORDER BY: it sorts returned rows by one or more expressions. Example: ORDER BY score DESC</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-05" data-level="Practice" data-topic="Data Changes">
+  <h3 class="question-text">You need to add a new student record. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">INSERT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">GROUP BY</li>
+  </ul>
+  <p class="question-explanation">Use INSERT: it adds new rows to a table. Example: INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-06" data-level="Practice" data-topic="Data Changes">
+  <h3 class="question-text">You need to change one student’s score. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">UPDATE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AS alias</li>
+  </ul>
+  <p class="question-explanation">Use UPDATE: it changes values in existing rows. Example: UPDATE Students SET score = 90 WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-07" data-level="Practice" data-topic="Data Changes">
+  <h3 class="question-text">You need to remove one old record by its ID. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">DELETE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">DISTINCT</li>
+  </ul>
+  <p class="question-explanation">Use DELETE: it removes rows that match a condition. Example: DELETE FROM Students WHERE id = 1;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-08" data-level="Practice" data-topic="Joins">
+  <h3 class="question-text">You need to show each student together with their course name. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">transaction</li>
+  </ul>
+  <p class="question-explanation">Use JOIN: it combines related rows from two tables. Example: SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-09" data-level="Practice" data-topic="Aggregation">
+  <h3 class="question-text">You need to count students in each course. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">GROUP BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">COMMIT</li>
+  </ul>
+  <p class="question-explanation">Use GROUP BY: it groups rows that share values so aggregate functions can be calculated. Example: SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-10" data-level="Practice" data-topic="Aggregation">
+  <h3 class="question-text">You need to show only courses with more than ten students. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>GROUP BY course_id HAVING COUNT(*) &gt; 10</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">HAVING</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">LIMIT</li>
+  </ul>
+  <p class="question-explanation">Use HAVING: it filters grouped results after aggregation. Example: GROUP BY course_id HAVING COUNT(*) &gt; 10</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-11" data-level="Practice" data-topic="Queries">
+  <h3 class="question-text">You need to list each course ID only once. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">AS alias</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">DISTINCT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">PARTITION BY</li>
+  </ul>
+  <p class="question-explanation">Use DISTINCT: it removes duplicate result rows. Example: SELECT DISTINCT course_id FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-12" data-level="Practice" data-topic="Aggregation">
+  <h3 class="question-text">You need to count how many students are in a table. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">COUNT()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">primary key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">subquery</li>
+  </ul>
+  <p class="question-explanation">Use COUNT(): it counts rows or non-null values. Example: SELECT COUNT(*) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-13" data-level="Practice" data-topic="Filtering">
+  <h3 class="question-text">You need to find names that begin with the letter A. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">transaction</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">LIKE</li>
+  </ul>
+  <p class="question-explanation">Use LIKE: it matches text against a pattern. Example: WHERE name LIKE &#x27;A%&#x27;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-14" data-level="Practice" data-topic="Queries">
+  <h3 class="question-text">You need to show only the first five results. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">Use LIMIT: it restricts the number of rows returned in databases that support it. Example: SELECT * FROM Students LIMIT 5;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-15" data-level="Practice" data-topic="Queries">
+  <h3 class="question-text">You need to return a calculated column under a readable label. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>SELECT score * 2 AS doubled_score FROM Students;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">AS alias</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">OVER()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreign key</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ROLLBACK</li>
+  </ul>
+  <p class="question-explanation">Use AS alias: it gives a column or table a temporary query name. Example: SELECT score * 2 AS doubled_score FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-16" data-level="Practice" data-topic="Constraints">
+  <h3 class="question-text">You need to ensure each student record has a unique ID. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">primary key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">PARTITION BY</li>
+  </ul>
+  <p class="question-explanation">Use primary key: it uniquely identifies each row in a table. Example: id INTEGER PRIMARY KEY</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-17" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to break a long query into a readable named step. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">common table expression (CTE)</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">subquery</li>
+  </ul>
+  <p class="question-explanation">Use common table expression (CTE): it names a temporary query result that can be referenced by the statement. Example: WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-18" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to rank students while keeping each student row visible. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">window function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">transaction</li>
+  </ul>
+  <p class="question-explanation">Use window function: it calculates a result across related rows without collapsing them into one group row. Example: SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-19" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to apply a ranking function across a selected set of rows. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">COMMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">OVER()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">Use OVER(): it defines the window used by a window function. Example: RANK() OVER (ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-20" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to rank students separately inside each course. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ROLLBACK</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">PARTITION BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreign key</li>
+  </ul>
+  <p class="question-explanation">Use PARTITION BY: it divides rows into groups for a window function. Example: RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-21" data-level="Practice" data-topic="Performance">
+  <h3 class="question-text">You need to speed up frequent lookups by student ID. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">index</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">LEFT JOIN</li>
+  </ul>
+  <p class="question-explanation">Use index: it helps a database find rows more efficiently for suitable queries. Example: CREATE INDEX idx_student_id ON Students(id);</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-22" data-level="Practice" data-topic="Transactions">
+  <h3 class="question-text">You need to update related records as one logical operation. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subquery</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">UPDATE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">transaction</li>
+  </ul>
+  <p class="question-explanation">Use transaction: it groups database operations into one unit of work. Example: BEGIN; UPDATE Accounts SET balance = balance - 10;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-23" data-level="Practice" data-topic="Transactions">
+  <h3 class="question-text">You need to save a successful set of database changes. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">COMMIT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">EXISTS</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FROM</li>
+  </ul>
+  <p class="question-explanation">Use COMMIT: it makes the changes in the current transaction permanent. Example: COMMIT;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-24" data-level="Practice" data-topic="Transactions">
+  <h3 class="question-text">You need to cancel a transaction after an error. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">JOIN</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">UNION ALL</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">ROLLBACK</li>
+  </ul>
+  <p class="question-explanation">Use ROLLBACK: it undoes uncommitted changes in the current transaction. Example: ROLLBACK;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-25" data-level="Practice" data-topic="Joins">
+  <h3 class="question-text">You need to show all students even when no course is assigned. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">GROUP BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">LEFT JOIN</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreign key</li>
+  </ul>
+  <p class="question-explanation">Use LEFT JOIN: it keeps every row from the left table and matching rows from the right table. Example: SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-26" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to compare each score with the average score. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">HAVING</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">trigger</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">subquery</li>
+  </ul>
+  <p class="question-explanation">Use subquery: it uses one query inside another query. Example: SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-27" data-level="Practice" data-topic="Advanced Queries">
+  <h3 class="question-text">You need to find students who have at least one submitted quiz. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">UPDATE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">DISTINCT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">EXISTS</li>
+  </ul>
+  <p class="question-explanation">Use EXISTS: it tests whether a subquery returns at least one row. Example: WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-28" data-level="Practice" data-topic="Set Operations">
+  <h3 class="question-text">You need to append current and archived records without removing duplicates. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">COUNT()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">DELETE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">UNION ALL</li>
+  </ul>
+  <p class="question-explanation">Use UNION ALL: it combines result sets and keeps duplicate rows. Example: SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-29" data-level="Practice" data-topic="Constraints">
+  <h3 class="question-text">You need to ensure a course ID in Students refers to an existing course. Which SQL syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">LIKE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">foreign key</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">JOIN</li>
+  </ul>
+  <p class="question-explanation">Use foreign key: it links a column to a key in another table and enforces a relationship. Example: course_id INTEGER REFERENCES Courses(id)</p>
+</article>
+
+<article class="question-item" data-id="sql-practice-30" data-level="Practice" data-topic="Database Objects">
+  <h3 class="question-text">You need to record an audit entry after an update. Which SQL syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">trigger</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">LIMIT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">GROUP BY</li>
+  </ul>
+  <p class="question-explanation">Use trigger: it runs a defined database action automatically when a specified event occurs. Example: CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</p>
+</article>

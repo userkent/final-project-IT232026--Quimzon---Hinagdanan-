@@ -1,0 +1,457 @@
+<!-- PHP Intermediate quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="php-intermediate-001" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">What is the main purpose of foreach in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">loops through each item in an array or iterable</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">handles exceptions thrown by code</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">loads another PHP file and stops with an error if it cannot be loaded</li>
+  </ul>
+  <p class="question-explanation">foreach loops through each item in an array or iterable. Example: foreach ($names as $name) { echo $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-002" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: display every name in a list?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">foreach</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">include</li>
+  </ul>
+  <p class="question-explanation">foreach is suitable because it loops through each item in an array or iterable. Example: foreach ($names as $name) { echo $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-003" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>foreach ($names as $name) { echo $name; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">foreach</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">associative array</li>
+  </ul>
+  <p class="question-explanation">The example uses foreach: it loops through each item in an array or iterable.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-004" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which task is a common use of foreach in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create one reusable greeting operation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reuse a shared navigation file while allowing the page to continue after a missing include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">display every name in a list</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">handle a database operation that may fail</li>
+  </ul>
+  <p class="question-explanation">foreach can be used to display every name in a list. Example: foreach ($names as $name) { echo $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-005" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of function in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handles exceptions thrown by code</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">defines reusable behavior that can accept parameters and return a value</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">loads and evaluates another PHP file, with a warning if it cannot be loaded</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">contains values sent through URL query parameters</li>
+  </ul>
+  <p class="question-explanation">function defines reusable behavior that can accept parameters and return a value. Example: function greet($name) { return &quot;Hi &quot; . $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-006" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: create one reusable greeting operation?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">$_GET</li>
+  </ul>
+  <p class="question-explanation">function is suitable because it defines reusable behavior that can accept parameters and return a value. Example: function greet($name) { return &quot;Hi &quot; . $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-007" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>function greet($name) { return &quot;Hi &quot; . $name; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">include</li>
+  </ul>
+  <p class="question-explanation">The example uses function: it defines reusable behavior that can accept parameters and return a value.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-008" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of function in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">display every name in a list</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">load a file that the page must have to run correctly</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">create one reusable greeting operation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">read a search term from a query string</li>
+  </ul>
+  <p class="question-explanation">function can be used to create one reusable greeting operation. Example: function greet($name) { return &quot;Hi &quot; . $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-009" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">What is the main purpose of associative array in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">loads another PHP file and stops with an error if it cannot be loaded</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">loads and evaluates another PHP file, with a warning if it cannot be loaded</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">stores values using named keys instead of only numeric indexes</li>
+  </ul>
+  <p class="question-explanation">associative array stores values using named keys instead of only numeric indexes. Example: $student = [&quot;name&quot; =&gt; &quot;Mia&quot;, &quot;age&quot; =&gt; 18];</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-010" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: store a student record using name and age keys?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">associative array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreach</li>
+  </ul>
+  <p class="question-explanation">associative array is suitable because it stores values using named keys instead of only numeric indexes. Example: $student = [&quot;name&quot; =&gt; &quot;Mia&quot;, &quot;age&quot; =&gt; 18];</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-011" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>$student = [&quot;name&quot; =&gt; &quot;Mia&quot;, &quot;age&quot; =&gt; 18];</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreach</li>
+  </ul>
+  <p class="question-explanation">The example uses associative array: it stores values using named keys instead of only numeric indexes.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-012" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which task is a common use of associative array in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">read a search term from a query string</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">store a student record using name and age keys</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">load a file that the page must have to run correctly</li>
+  </ul>
+  <p class="question-explanation">associative array can be used to store a student record using name and age keys. Example: $student = [&quot;name&quot; =&gt; &quot;Mia&quot;, &quot;age&quot; =&gt; 18];</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-013" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">What is the main purpose of include in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">defines a custom object type with properties and methods</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">loads and evaluates another PHP file, with a warning if it cannot be loaded</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">contains form values sent using the POST request method</li>
+  </ul>
+  <p class="question-explanation">include loads and evaluates another PHP file, with a warning if it cannot be loaded. Example: include &quot;nav.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-014" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: reuse a shared navigation file while allowing the page to continue after a missing include?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">require</li>
+  </ul>
+  <p class="question-explanation">include is suitable because it loads and evaluates another PHP file, with a warning if it cannot be loaded. Example: include &quot;nav.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-015" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>include &quot;nav.php&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">class</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">include</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">$_POST</li>
+  </ul>
+  <p class="question-explanation">The example uses include: it loads and evaluates another PHP file, with a warning if it cannot be loaded.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-016" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which task is a common use of include in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">load a file that the page must have to run correctly</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create one reusable greeting operation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">reuse a shared navigation file while allowing the page to continue after a missing include</li>
+  </ul>
+  <p class="question-explanation">include can be used to reuse a shared navigation file while allowing the page to continue after a missing include. Example: include &quot;nav.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-017" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">What is the main purpose of require in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">loads another PHP file and stops with an error if it cannot be loaded</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">contains form values sent using the POST request method</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">loops through each item in an array or iterable</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines reusable behavior that can accept parameters and return a value</li>
+  </ul>
+  <p class="question-explanation">require loads another PHP file and stops with an error if it cannot be loaded. Example: require &quot;config.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-018" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: load a file that the page must have to run correctly?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">$_POST</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">require</li>
+  </ul>
+  <p class="question-explanation">require is suitable because it loads another PHP file and stops with an error if it cannot be loaded. Example: require &quot;config.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-019" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>require &quot;config.php&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">require</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">class</li>
+  </ul>
+  <p class="question-explanation">The example uses require: it loads another PHP file and stops with an error if it cannot be loaded.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-020" data-level="Intermediate" data-topic="File Organization">
+  <h3 class="question-text">Which task is a common use of require in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">store a student record using name and age keys</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">model a Student with a name property</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">load a file that the page must have to run correctly</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">create one reusable greeting operation</li>
+  </ul>
+  <p class="question-explanation">require can be used to load a file that the page must have to run correctly. Example: require &quot;config.php&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-021" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">What is the main purpose of $_GET in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores values using named keys instead of only numeric indexes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">loops through each item in an array or iterable</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">handles exceptions thrown by code</li>
+  </ul>
+  <p class="question-explanation">$_GET contains values sent through URL query parameters. Example: $term = $_GET[&quot;q&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-022" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: read a search term from a query string?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">$_GET</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreach</li>
+  </ul>
+  <p class="question-explanation">$_GET is suitable because it contains values sent through URL query parameters. Example: $term = $_GET[&quot;q&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-023" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>$term = $_GET[&quot;q&quot;] ?? &quot;&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">$_GET</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">try / catch</li>
+  </ul>
+  <p class="question-explanation">The example uses $_GET: it contains values sent through URL query parameters.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-024" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which task is a common use of $_GET in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">load a file that the page must have to run correctly</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reuse a shared navigation file while allowing the page to continue after a missing include</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">read a search term from a query string</li>
+  </ul>
+  <p class="question-explanation">$_GET can be used to read a search term from a query string. Example: $term = $_GET[&quot;q&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-025" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">What is the main purpose of $_POST in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">loops through each item in an array or iterable</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">contains form values sent using the POST request method</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">loads and evaluates another PHP file, with a warning if it cannot be loaded</li>
+  </ul>
+  <p class="question-explanation">$_POST contains form values sent using the POST request method. Example: $email = $_POST[&quot;email&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-026" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: read a form field submitted in the request body?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">include</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">require</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">$_POST</li>
+  </ul>
+  <p class="question-explanation">$_POST is suitable because it contains form values sent using the POST request method. Example: $email = $_POST[&quot;email&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-027" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>$email = $_POST[&quot;email&quot;] ?? &quot;&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">session</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">$_POST</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreach</li>
+  </ul>
+  <p class="question-explanation">The example uses $_POST: it contains form values sent using the POST request method.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-028" data-level="Intermediate" data-topic="Superglobals">
+  <h3 class="question-text">Which task is a common use of $_POST in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">load a file that the page must have to run correctly</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">handle a database operation that may fail</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep a user’s signed-in state between pages</li>
+  </ul>
+  <p class="question-explanation">$_POST can be used to read a form field submitted in the request body. Example: $email = $_POST[&quot;email&quot;] ?? &quot;&quot;;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-029" data-level="Intermediate" data-topic="Sessions">
+  <h3 class="question-text">What is the main purpose of session in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">stores user-specific data across multiple requests on the server</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">contains values sent through URL query parameters</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores values using named keys instead of only numeric indexes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">handles exceptions thrown by code</li>
+  </ul>
+  <p class="question-explanation">session stores user-specific data across multiple requests on the server. Example: session_start(); $_SESSION[&quot;user_id&quot;] = 5;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-030" data-level="Intermediate" data-topic="Sessions">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: keep a user’s signed-in state between pages?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">session</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">foreach</li>
+  </ul>
+  <p class="question-explanation">session is suitable because it stores user-specific data across multiple requests on the server. Example: session_start(); $_SESSION[&quot;user_id&quot;] = 5;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-031" data-level="Intermediate" data-topic="Sessions">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>session_start(); $_SESSION[&quot;user_id&quot;] = 5;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">session</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">$_GET</li>
+  </ul>
+  <p class="question-explanation">The example uses session: it stores user-specific data across multiple requests on the server.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-032" data-level="Intermediate" data-topic="Sessions">
+  <h3 class="question-text">Which task is a common use of session in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">display every name in a list</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">keep a user’s signed-in state between pages</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">handle a database operation that may fail</li>
+  </ul>
+  <p class="question-explanation">session can be used to keep a user’s signed-in state between pages. Example: session_start(); $_SESSION[&quot;user_id&quot;] = 5;</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-033" data-level="Intermediate" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">What is the main purpose of class in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">loops through each item in an array or iterable</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">defines a custom object type with properties and methods</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">handles exceptions thrown by code</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines reusable behavior that can accept parameters and return a value</li>
+  </ul>
+  <p class="question-explanation">class defines a custom object type with properties and methods. Example: class Student { public string $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-034" data-level="Intermediate" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: model a Student with a name property?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associative array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">class</li>
+  </ul>
+  <p class="question-explanation">class is suitable because it defines a custom object type with properties and methods. Example: class Student { public string $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-035" data-level="Intermediate" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>class Student { public string $name; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">$_POST</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">class</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">try / catch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">session</li>
+  </ul>
+  <p class="question-explanation">The example uses class: it defines a custom object type with properties and methods.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-036" data-level="Intermediate" data-topic="Object-Oriented PHP">
+  <h3 class="question-text">Which task is a common use of class in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">model a Student with a name property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">read a form field submitted in the request body</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">handle a database operation that may fail</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep a user’s signed-in state between pages</li>
+  </ul>
+  <p class="question-explanation">class can be used to model a Student with a name property. Example: class Student { public string $name; }</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-037" data-level="Intermediate" data-topic="Error Handling">
+  <h3 class="question-text">What is the main purpose of try / catch in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">contains form values sent using the POST request method</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">handles exceptions thrown by code</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores user-specific data across multiple requests on the server</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores values using named keys instead of only numeric indexes</li>
+  </ul>
+  <p class="question-explanation">try / catch handles exceptions thrown by code. Example: try { runTask(); } catch (Throwable $error) {}</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-038" data-level="Intermediate" data-topic="Error Handling">
+  <h3 class="question-text">Which PHP syntax or feature is best for this task: handle a database operation that may fail?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">try / catch</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">$_POST</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">require</li>
+  </ul>
+  <p class="question-explanation">try / catch is suitable because it handles exceptions thrown by code. Example: try { runTask(); } catch (Throwable $error) {}</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-039" data-level="Intermediate" data-topic="Error Handling">
+  <h3 class="question-text">Which PHP syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>try { runTask(); } catch (Throwable $error) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">try / catch</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">foreach</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">$_GET</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">function</li>
+  </ul>
+  <p class="question-explanation">The example uses try / catch: it handles exceptions thrown by code.</p>
+</article>
+
+<article class="question-item" data-id="php-intermediate-040" data-level="Intermediate" data-topic="Error Handling">
+  <h3 class="question-text">Which task is a common use of try / catch in PHP?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">store a student record using name and age keys</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">handle a database operation that may fail</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read a search term from a query string</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">read a form field submitted in the request body</li>
+  </ul>
+  <p class="question-explanation">try / catch can be used to handle a database operation that may fail. Example: try { runTask(); } catch (Throwable $error) {}</p>
+</article>

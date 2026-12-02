@@ -1,0 +1,682 @@
+<!-- C++ Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="cpp-advanced-001" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">What is the main purpose of std::unique_ptr in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a way to move through elements in a container</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">supports runtime method overriding through a base-class interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transfers eligible resources instead of making an expensive copy</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">owns an object exclusively and releases it automatically</li>
+  </ul>
+  <p class="question-explanation">std::unique_ptr owns an object exclusively and releases it automatically. Example: auto item = std::make_unique&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-002" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: manage an object with one clear owner?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">virtual destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::unique_ptr</li>
+  </ul>
+  <p class="question-explanation">std::unique_ptr is suitable because it owns an object exclusively and releases it automatically. Example: auto item = std::make_unique&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-003" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>auto item = std::make_unique&lt;int&gt;(5);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">virtual destructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">move semantics</li>
+  </ul>
+  <p class="question-explanation">The example uses std::unique_ptr: it owns an object exclusively and releases it automatically.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-004" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which task is a common use of std::unique_ptr in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move a large temporary object into its destination</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pass a short operation to an algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">sort a vector without writing the sorting loop</li>
+  </ul>
+  <p class="question-explanation">std::unique_ptr can be used to manage an object with one clear owner. Example: auto item = std::make_unique&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-005" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">What is the main purpose of std::shared_ptr in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores key-value pairs using a hash table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">shares ownership of an object among multiple smart pointers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">represents a value that may or may not be present</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">supports runtime method overriding through a base-class interface</li>
+  </ul>
+  <p class="question-explanation">std::shared_ptr shares ownership of an object among multiple smart pointers. Example: auto item = std::make_shared&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-006" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: let several parts of a program share one object’s lifetime?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::shared_ptr</li>
+  </ul>
+  <p class="question-explanation">std::shared_ptr is suitable because it shares ownership of an object among multiple smart pointers. Example: auto item = std::make_shared&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-007" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>auto item = std::make_shared&lt;int&gt;(5);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::shared_ptr</li>
+  </ul>
+  <p class="question-explanation">The example uses std::shared_ptr: it shares ownership of an object among multiple smart pointers.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-008" data-level="Advanced" data-topic="Smart Pointers">
+  <h3 class="question-text">Which task is a common use of std::shared_ptr in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allow a read-only method to be called on a const object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">call the correct overridden method for different shapes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">visit container elements with standard algorithms</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">let several parts of a program share one object’s lifetime</li>
+  </ul>
+  <p class="question-explanation">std::shared_ptr can be used to let several parts of a program share one object’s lifetime. Example: auto item = std::make_shared&lt;int&gt;(5);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-009" data-level="Advanced" data-topic="Memory and Objects">
+  <h3 class="question-text">What is the main purpose of move semantics in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">uses try, throw, and catch to handle exceptional situations</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores key-value pairs using a hash table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">supports runtime method overriding through a base-class interface</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">transfers eligible resources instead of making an expensive copy</li>
+  </ul>
+  <p class="question-explanation">move semantics transfers eligible resources instead of making an expensive copy. Example: auto target = std::move(source);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-010" data-level="Advanced" data-topic="Memory and Objects">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: move a large temporary object into its destination?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">move semantics</li>
+  </ul>
+  <p class="question-explanation">move semantics is suitable because it transfers eligible resources instead of making an expensive copy. Example: auto target = std::move(source);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-011" data-level="Advanced" data-topic="Memory and Objects">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>auto target = std::move(source);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">move semantics</li>
+  </ul>
+  <p class="question-explanation">The example uses move semantics: it transfers eligible resources instead of making an expensive copy.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-012" data-level="Advanced" data-topic="Memory and Objects">
+  <h3 class="question-text">Which task is a common use of move semantics in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handle an operation that may report an error</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">move a large temporary object into its destination</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">call the correct overridden method for different shapes</li>
+  </ul>
+  <p class="question-explanation">move semantics can be used to move a large temporary object into its destination. Example: auto target = std::move(source);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-013" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">What is the main purpose of virtual function in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a way to move through elements in a container</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">supports runtime method overriding through a base-class interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transfers eligible resources instead of making an expensive copy</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">creates a small unnamed callable object</li>
+  </ul>
+  <p class="question-explanation">virtual function supports runtime method overriding through a base-class interface. Example: virtual void draw() const;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-014" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: call the derived class implementation through a base pointer?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">virtual function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">const member function</li>
+  </ul>
+  <p class="question-explanation">virtual function is suitable because it supports runtime method overriding through a base-class interface. Example: virtual void draw() const;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-015" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>virtual void draw() const;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">virtual function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">polymorphism</li>
+  </ul>
+  <p class="question-explanation">The example uses virtual function: it supports runtime method overriding through a base-class interface.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-016" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which task is a common use of virtual function in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handle an operation that may report an error</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">call the derived class implementation through a base pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">perform independent work concurrently</li>
+  </ul>
+  <p class="question-explanation">virtual function can be used to call the derived class implementation through a base pointer. Example: virtual void draw() const;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-017" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">What is the main purpose of virtual destructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">allows derived cleanup to run when deleting through a base pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">uses try, throw, and catch to handle exceptional situations</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ties resource lifetime to object lifetime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">promises not to modify the observable state of the object</li>
+  </ul>
+  <p class="question-explanation">virtual destructor allows derived cleanup to run when deleting through a base pointer. Example: virtual ~Shape() = default;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-018" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: safely destroy derived objects through a base pointer?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">virtual destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">const member function</li>
+  </ul>
+  <p class="question-explanation">virtual destructor is suitable because it allows derived cleanup to run when deleting through a base pointer. Example: virtual ~Shape() = default;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-019" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>virtual ~Shape() = default;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">virtual destructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">RAII</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unique_ptr</li>
+  </ul>
+  <p class="question-explanation">The example uses virtual destructor: it allows derived cleanup to run when deleting through a base pointer.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-020" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which task is a common use of virtual destructor in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">safely destroy derived objects through a base pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">perform independent work concurrently</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">look up a value quickly by its key on average</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">return a result that may be missing without a special sentinel</li>
+  </ul>
+  <p class="question-explanation">virtual destructor can be used to safely destroy derived objects through a base pointer. Example: virtual ~Shape() = default;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-021" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">What is the main purpose of polymorphism in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">represents a value that may or may not be present</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">allows different derived types to be used through a shared interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores key-value pairs using a hash table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allows derived cleanup to run when deleting through a base pointer</li>
+  </ul>
+  <p class="question-explanation">polymorphism allows different derived types to be used through a shared interface. Example: shape-&gt;draw();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-022" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: call the correct overridden method for different shapes?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">virtual function</li>
+  </ul>
+  <p class="question-explanation">polymorphism is suitable because it allows different derived types to be used through a shared interface. Example: shape-&gt;draw();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-023" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>shape-&gt;draw();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">polymorphism</li>
+  </ul>
+  <p class="question-explanation">The example uses polymorphism: it allows different derived types to be used through a shared interface.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-024" data-level="Advanced" data-topic="Polymorphism">
+  <h3 class="question-text">Which task is a common use of polymorphism in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">look up a value quickly by its key on average</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">sort a vector without writing the sorting loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">call the correct overridden method for different shapes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allow a read-only method to be called on a const object</li>
+  </ul>
+  <p class="question-explanation">polymorphism can be used to call the correct overridden method for different shapes. Example: shape-&gt;draw();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-025" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of lambda expression in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ties resource lifetime to object lifetime</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">transfers eligible resources instead of making an expensive copy</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">creates a small unnamed callable object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">runs a callable function on a separate thread of execution</li>
+  </ul>
+  <p class="question-explanation">lambda expression creates a small unnamed callable object. Example: auto doubleIt = [](int n) { return n * 2; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-026" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: pass a short operation to an algorithm?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">lambda expression</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unordered_map</li>
+  </ul>
+  <p class="question-explanation">lambda expression is suitable because it creates a small unnamed callable object. Example: auto doubleIt = [](int n) { return n * 2; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-027" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>auto doubleIt = [](int n) { return n * 2; };</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lambda expression</li>
+  </ul>
+  <p class="question-explanation">The example uses lambda expression: it creates a small unnamed callable object.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-028" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of lambda expression in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">visit container elements with standard algorithms</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ensure a file or lock is released when an object leaves scope</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sort a vector without writing the sorting loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">pass a short operation to an algorithm</li>
+  </ul>
+  <p class="question-explanation">lambda expression can be used to pass a short operation to an algorithm. Example: auto doubleIt = [](int n) { return n * 2; };</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-029" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of iterator in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">shares ownership of an object among multiple smart pointers</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">supports runtime method overriding through a base-class interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provides a way to move through elements in a container</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ties resource lifetime to object lifetime</li>
+  </ul>
+  <p class="question-explanation">iterator provides a way to move through elements in a container. Example: auto it = scores.begin();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-030" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: visit container elements with standard algorithms?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">iterator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unordered_map</li>
+  </ul>
+  <p class="question-explanation">iterator is suitable because it provides a way to move through elements in a container. Example: auto it = scores.begin();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-031" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>auto it = scores.begin();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::shared_ptr</li>
+  </ul>
+  <p class="question-explanation">The example uses iterator: it provides a way to move through elements in a container.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-032" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of iterator in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">let several parts of a program share one object’s lifetime</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allow a read-only method to be called on a const object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pass a short operation to an algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">visit container elements with standard algorithms</li>
+  </ul>
+  <p class="question-explanation">iterator can be used to visit container elements with standard algorithms. Example: auto it = scores.begin();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-033" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">What is the main purpose of STL algorithm in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores key-value pairs using a hash table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">allows different derived types to be used through a shared interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">allows derived cleanup to run when deleting through a base pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">performs a common operation on a range of elements</li>
+  </ul>
+  <p class="question-explanation">STL algorithm performs a common operation on a range of elements. Example: std::sort(scores.begin(), scores.end());</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-034" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: sort a vector without writing the sorting loop?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">virtual function</li>
+  </ul>
+  <p class="question-explanation">STL algorithm is suitable because it performs a common operation on a range of elements. Example: std::sort(scores.begin(), scores.end());</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-035" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::sort(scores.begin(), scores.end());</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">move semantics</li>
+  </ul>
+  <p class="question-explanation">The example uses STL algorithm: it performs a common operation on a range of elements.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-036" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which task is a common use of STL algorithm in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">return a result that may be missing without a special sentinel</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">sort a vector without writing the sorting loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">look up a value quickly by its key on average</li>
+  </ul>
+  <p class="question-explanation">STL algorithm can be used to sort a vector without writing the sorting loop. Example: std::sort(scores.begin(), scores.end());</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-037" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of std::unordered_map in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">transfers eligible resources instead of making an expensive copy</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">runs a callable function on a separate thread of execution</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores key-value pairs using a hash table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">performs a common operation on a range of elements</li>
+  </ul>
+  <p class="question-explanation">std::unordered_map stores key-value pairs using a hash table. Example: std::unordered_map&lt;std::string, int&gt; ages;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-038" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: look up a value quickly by its key on average?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">iterator</li>
+  </ul>
+  <p class="question-explanation">std::unordered_map is suitable because it stores key-value pairs using a hash table. Example: std::unordered_map&lt;std::string, int&gt; ages;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-039" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::unordered_map&lt;std::string, int&gt; ages;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda expression</li>
+  </ul>
+  <p class="question-explanation">The example uses std::unordered_map: it stores key-value pairs using a hash table.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-040" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of std::unordered_map in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allow a read-only method to be called on a const object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pass a short operation to an algorithm</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ensure a file or lock is released when an object leaves scope</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">look up a value quickly by its key on average</li>
+  </ul>
+  <p class="question-explanation">std::unordered_map can be used to look up a value quickly by its key on average. Example: std::unordered_map&lt;std::string, int&gt; ages;</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-041" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">What is the main purpose of exception handling in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">owns an object exclusively and releases it automatically</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">uses try, throw, and catch to handle exceptional situations</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides a way to move through elements in a container</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">performs a common operation on a range of elements</li>
+  </ul>
+  <p class="question-explanation">exception handling uses try, throw, and catch to handle exceptional situations. Example: try { work(); } catch (const std::exception&amp; e) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-042" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: handle an operation that may report an error?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lambda expression</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">exception handling</li>
+  </ul>
+  <p class="question-explanation">exception handling is suitable because it uses try, throw, and catch to handle exceptional situations. Example: try { work(); } catch (const std::exception&amp; e) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-043" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>try { work(); } catch (const std::exception&amp; e) {}</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">exception handling</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">polymorphism</li>
+  </ul>
+  <p class="question-explanation">The example uses exception handling: it uses try, throw, and catch to handle exceptional situations.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-044" data-level="Advanced" data-topic="Error Handling">
+  <h3 class="question-text">Which task is a common use of exception handling in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pass a short operation to an algorithm</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">handle an operation that may report an error</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">return a result that may be missing without a special sentinel</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">move a large temporary object into its destination</li>
+  </ul>
+  <p class="question-explanation">exception handling can be used to handle an operation that may report an error. Example: try { work(); } catch (const std::exception&amp; e) {}</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-045" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">What is the main purpose of RAII in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">runs a callable function on a separate thread of execution</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">supports runtime method overriding through a base-class interface</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">ties resource lifetime to object lifetime</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">represents a value that may or may not be present</li>
+  </ul>
+  <p class="question-explanation">RAII ties resource lifetime to object lifetime. Example: std::lock_guard&lt;std::mutex&gt; lock(mutex);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-046" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: ensure a file or lock is released when an object leaves scope?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">polymorphism</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">RAII</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::shared_ptr</li>
+  </ul>
+  <p class="question-explanation">RAII is suitable because it ties resource lifetime to object lifetime. Example: std::lock_guard&lt;std::mutex&gt; lock(mutex);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-047" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::lock_guard&lt;std::mutex&gt; lock(mutex);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">RAII</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">STL algorithm</li>
+  </ul>
+  <p class="question-explanation">The example uses RAII: it ties resource lifetime to object lifetime.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-048" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which task is a common use of RAII in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ensure a file or lock is released when an object leaves scope</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">look up a value quickly by its key on average</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sort a vector without writing the sorting loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">handle an operation that may report an error</li>
+  </ul>
+  <p class="question-explanation">RAII can be used to ensure a file or lock is released when an object leaves scope. Example: std::lock_guard&lt;std::mutex&gt; lock(mutex);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-049" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of const member function in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allows derived cleanup to run when deleting through a base pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">promises not to modify the observable state of the object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">transfers eligible resources instead of making an expensive copy</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">creates a small unnamed callable object</li>
+  </ul>
+  <p class="question-explanation">const member function promises not to modify the observable state of the object. Example: int getId() const { return id; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-050" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: allow a read-only method to be called on a const object?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">const member function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">exception handling</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unique_ptr</li>
+  </ul>
+  <p class="question-explanation">const member function is suitable because it promises not to modify the observable state of the object. Example: int getId() const { return id; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-051" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int getId() const { return id; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move semantics</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">const member function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">virtual destructor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exception handling</li>
+  </ul>
+  <p class="question-explanation">The example uses const member function: it promises not to modify the observable state of the object.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-052" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of const member function in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">move a large temporary object into its destination</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">look up a value quickly by its key on average</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">allow a read-only method to be called on a const object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">perform independent work concurrently</li>
+  </ul>
+  <p class="question-explanation">const member function can be used to allow a read-only method to be called on a const object. Example: int getId() const { return id; }</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-053" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">What is the main purpose of std::optional in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">allows derived cleanup to run when deleting through a base pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ties resource lifetime to object lifetime</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">performs a common operation on a range of elements</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">represents a value that may or may not be present</li>
+  </ul>
+  <p class="question-explanation">std::optional represents a value that may or may not be present. Example: std::optional&lt;int&gt; findScore();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-054" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: return a result that may be missing without a special sentinel?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">STL algorithm</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">std::optional</li>
+  </ul>
+  <p class="question-explanation">std::optional is suitable because it represents a value that may or may not be present. Example: std::optional&lt;int&gt; findScore();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-055" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::optional&lt;int&gt; findScore();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">std::optional</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">std::unordered_map</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">const member function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">STL algorithm</li>
+  </ul>
+  <p class="question-explanation">The example uses std::optional: it represents a value that may or may not be present.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-056" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which task is a common use of std::optional in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">return a result that may be missing without a special sentinel</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move a large temporary object into its destination</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">perform independent work concurrently</li>
+  </ul>
+  <p class="question-explanation">std::optional can be used to return a result that may be missing without a special sentinel. Example: std::optional&lt;int&gt; findScore();</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-057" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">What is the main purpose of std::thread in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a way to move through elements in a container</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">creates a small unnamed callable object</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">runs a callable function on a separate thread of execution</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">allows different derived types to be used through a shared interface</li>
+  </ul>
+  <p class="question-explanation">std::thread runs a callable function on a separate thread of execution. Example: std::thread worker(doWork);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-058" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which C++ syntax or feature is best for this task: perform independent work concurrently?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">virtual function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::shared_ptr</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">RAII</li>
+  </ul>
+  <p class="question-explanation">std::thread is suitable because it runs a callable function on a separate thread of execution. Example: std::thread worker(doWork);</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-059" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which C++ syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>std::thread worker(doWork);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">std::unique_ptr</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">std::thread</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">std::optional</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">std::unordered_map</li>
+  </ul>
+  <p class="question-explanation">The example uses std::thread: it runs a callable function on a separate thread of execution.</p>
+</article>
+
+<article class="question-item" data-id="cpp-advanced-060" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which task is a common use of std::thread in C++?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handle an operation that may report an error</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">move a large temporary object into its destination</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">manage an object with one clear owner</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">perform independent work concurrently</li>
+  </ul>
+  <p class="question-explanation">std::thread can be used to perform independent work concurrently. Example: std::thread worker(doWork);</p>
+</article>

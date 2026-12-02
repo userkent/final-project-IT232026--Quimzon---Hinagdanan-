@@ -1,0 +1,232 @@
+<!-- SQL Beginner quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="sql-beginner-001" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">What is the main purpose of SELECT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">chooses which columns or expressions to return</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">adds new rows to a table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">identifies the table or source to read</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">filters rows using a condition</li>
+  </ul>
+  <p class="question-explanation">SELECT chooses which columns or expressions to return. Example: SELECT name, score</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-002" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show the name and score columns?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">SELECT</li>
+  </ul>
+  <p class="question-explanation">SELECT is suitable because it chooses which columns or expressions to return. Example: SELECT name, score</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-003" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>SELECT name, score</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">SELECT</li>
+  </ul>
+  <p class="question-explanation">The example uses SELECT: it chooses which columns or expressions to return.</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-004" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which task is a common use of SELECT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">list students from highest score to lowest</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">add a new student record</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read records from the Students table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">show the name and score columns</li>
+  </ul>
+  <p class="question-explanation">SELECT can be used to show the name and score columns. Example: SELECT name, score</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-005" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">What is the main purpose of FROM in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">adds new rows to a table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">identifies the table or source to read</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sorts returned rows by one or more expressions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">filters rows using a condition</li>
+  </ul>
+  <p class="question-explanation">FROM identifies the table or source to read. Example: FROM Students</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-006" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: read records from the Students table?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">FROM</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">WHERE</li>
+  </ul>
+  <p class="question-explanation">FROM is suitable because it identifies the table or source to read. Example: FROM Students</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-007" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>FROM Students</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">FROM</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">ORDER BY</li>
+  </ul>
+  <p class="question-explanation">The example uses FROM: it identifies the table or source to read.</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-008" data-level="Beginner" data-topic="Queries">
+  <h3 class="question-text">Which task is a common use of FROM in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">show only students with a score above 75</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show the name and score columns</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">read records from the Students table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">add a new student record</li>
+  </ul>
+  <p class="question-explanation">FROM can be used to read records from the Students table. Example: FROM Students</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-009" data-level="Beginner" data-topic="Filtering">
+  <h3 class="question-text">What is the main purpose of WHERE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">chooses which columns or expressions to return</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">adds new rows to a table</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">filters rows using a condition</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">sorts returned rows by one or more expressions</li>
+  </ul>
+  <p class="question-explanation">WHERE filters rows using a condition. Example: WHERE score &gt; 75</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-010" data-level="Beginner" data-topic="Filtering">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: show only students with a score above 75?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">WHERE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FROM</li>
+  </ul>
+  <p class="question-explanation">WHERE is suitable because it filters rows using a condition. Example: WHERE score &gt; 75</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-011" data-level="Beginner" data-topic="Filtering">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>WHERE score &gt; 75</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">WHERE</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">FROM</li>
+  </ul>
+  <p class="question-explanation">The example uses WHERE: it filters rows using a condition.</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-012" data-level="Beginner" data-topic="Filtering">
+  <h3 class="question-text">Which task is a common use of WHERE in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">list students from highest score to lowest</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show the name and score columns</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">add a new student record</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">show only students with a score above 75</li>
+  </ul>
+  <p class="question-explanation">WHERE can be used to show only students with a score above 75. Example: WHERE score &gt; 75</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-013" data-level="Beginner" data-topic="Sorting">
+  <h3 class="question-text">What is the main purpose of ORDER BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">identifies the table or source to read</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">sorts returned rows by one or more expressions</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">adds new rows to a table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">chooses which columns or expressions to return</li>
+  </ul>
+  <p class="question-explanation">ORDER BY sorts returned rows by one or more expressions. Example: ORDER BY score DESC</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-014" data-level="Beginner" data-topic="Sorting">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: list students from highest score to lowest?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">ORDER BY</li>
+  </ul>
+  <p class="question-explanation">ORDER BY is suitable because it sorts returned rows by one or more expressions. Example: ORDER BY score DESC</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-015" data-level="Beginner" data-topic="Sorting">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>ORDER BY score DESC</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ORDER BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">WHERE</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">INSERT</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">SELECT</li>
+  </ul>
+  <p class="question-explanation">The example uses ORDER BY: it sorts returned rows by one or more expressions.</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-016" data-level="Beginner" data-topic="Sorting">
+  <h3 class="question-text">Which task is a common use of ORDER BY in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">add a new student record</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show only students with a score above 75</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read records from the Students table</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">list students from highest score to lowest</li>
+  </ul>
+  <p class="question-explanation">ORDER BY can be used to list students from highest score to lowest. Example: ORDER BY score DESC</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-017" data-level="Beginner" data-topic="Data Changes">
+  <h3 class="question-text">What is the main purpose of INSERT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">chooses which columns or expressions to return</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">filters rows using a condition</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sorts returned rows by one or more expressions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">adds new rows to a table</li>
+  </ul>
+  <p class="question-explanation">INSERT adds new rows to a table. Example: INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-018" data-level="Beginner" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is best for this task: add a new student record?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">INSERT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">SELECT</li>
+  </ul>
+  <p class="question-explanation">INSERT is suitable because it adds new rows to a table. Example: INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-019" data-level="Beginner" data-topic="Data Changes">
+  <h3 class="question-text">Which SQL syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">FROM</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">SELECT</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ORDER BY</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">INSERT</li>
+  </ul>
+  <p class="question-explanation">The example uses INSERT: it adds new rows to a table.</p>
+</article>
+
+<article class="question-item" data-id="sql-beginner-020" data-level="Beginner" data-topic="Data Changes">
+  <h3 class="question-text">Which task is a common use of INSERT in SQL?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">read records from the Students table</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">add a new student record</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list students from highest score to lowest</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show the name and score columns</li>
+  </ul>
+  <p class="question-explanation">INSERT can be used to add a new student record. Example: INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</p>
+</article>

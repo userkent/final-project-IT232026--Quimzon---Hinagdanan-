@@ -1,0 +1,682 @@
+<!-- JavaScript Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="javascript-advanced-001" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of closure in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">lets a function retain access to variables from its outer scope</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores object keys weakly so the map does not keep those keys alive by itself</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+  </ul>
+  <p class="question-explanation">closure lets a function retain access to variables from its outer scope. Example: function makeCounter() { let n = 0; return () =&gt; ++n; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-002" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: create a function that remembers a private counter?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">structuredClone()</li>
+  </ul>
+  <p class="question-explanation">closure is suitable because it lets a function retain access to variables from its outer scope. Example: function makeCounter() { let n = 0; return () =&gt; ++n; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-003" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>function makeCounter() { let n = 0; return () =&gt; ++n; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Promise.all()</li>
+  </ul>
+  <p class="question-explanation">The example uses closure: it lets a function retain access to variables from its outer scope.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-004" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of closure in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reuse a helper function from another JavaScript file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">associate private metadata with object keys</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">create a function that remembers a private counter</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">understand the order of promise callbacks and timers</li>
+  </ul>
+  <p class="question-explanation">closure can be used to create a function that remembers a private counter. Example: function makeCounter() { let n = 0; return () =&gt; ++n; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-005" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">What is the main purpose of prototype in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores object keys weakly so the map does not keep those keys alive by itself</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">observes changes to a DOM subtree</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provides an object from which another object can inherit properties and methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lets a function retain access to variables from its outer scope</li>
+  </ul>
+  <p class="question-explanation">prototype provides an object from which another object can inherit properties and methods. Example: User.prototype.greet = function () {};</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-006" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: share methods among objects created from a constructor?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">prototype</li>
+  </ul>
+  <p class="question-explanation">prototype is suitable because it provides an object from which another object can inherit properties and methods. Example: User.prototype.greet = function () {};</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-007" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>User.prototype.greet = function () {};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">debounce</li>
+  </ul>
+  <p class="question-explanation">The example uses prototype: it provides an object from which another object can inherit properties and methods.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-008" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which task is a common use of prototype in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">load several independent resources together</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">share methods among objects created from a constructor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reuse a helper function from another JavaScript file</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">create a sequence that is produced one item at a time</li>
+  </ul>
+  <p class="question-explanation">prototype can be used to share methods among objects created from a constructor. Example: User.prototype.greet = function () {};</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-009" data-level="Advanced" data-topic="Runtime">
+  <h3 class="question-text">What is the main purpose of event loop in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores unique values without duplicates</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">coordinates when queued callbacks and tasks run after the current call stack</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+  </ul>
+  <p class="question-explanation">event loop coordinates when queued callbacks and tasks run after the current call stack. Example: setTimeout(callback, 0);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-010" data-level="Advanced" data-topic="Runtime">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: understand why a timer callback runs after synchronous code?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">MutationObserver</li>
+  </ul>
+  <p class="question-explanation">event loop is suitable because it coordinates when queued callbacks and tasks run after the current call stack. Example: setTimeout(callback, 0);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-011" data-level="Advanced" data-topic="Runtime">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>setTimeout(callback, 0);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">structuredClone()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">optional chaining</li>
+  </ul>
+  <p class="question-explanation">The example uses event loop: it coordinates when queued callbacks and tasks run after the current call stack.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-012" data-level="Advanced" data-topic="Runtime">
+  <h3 class="question-text">Which task is a common use of event loop in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">cancel a fetch request when a search is replaced</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">understand why a timer callback runs after synchronous code</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associate private metadata with object keys</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">event loop can be used to understand why a timer callback runs after synchronous code. Example: setTimeout(callback, 0);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-013" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">What is the main purpose of microtask queue in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handles events from child elements using a listener on a shared parent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores object keys weakly so the map does not keep those keys alive by itself</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">safely reads a property when an earlier value may be null or undefined</li>
+  </ul>
+  <p class="question-explanation">microtask queue holds promise reactions and other microtasks that run after the current stack before the next task. Example: Promise.resolve().then(update);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-014" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: understand the order of promise callbacks and timers?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">microtask queue</li>
+  </ul>
+  <p class="question-explanation">microtask queue is suitable because it holds promise reactions and other microtasks that run after the current stack before the next task. Example: Promise.resolve().then(update);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-015" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>Promise.resolve().then(update);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">microtask queue</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generator function</li>
+  </ul>
+  <p class="question-explanation">The example uses microtask queue: it holds promise reactions and other microtasks that run after the current stack before the next task.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-016" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which task is a common use of microtask queue in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">load several independent resources together</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">understand the order of promise callbacks and timers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">cancel a fetch request when a search is replaced</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">copy a nested data object without sharing its nested references</li>
+  </ul>
+  <p class="question-explanation">microtask queue can be used to understand the order of promise callbacks and timers. Example: Promise.resolve().then(update);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-017" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of generator function in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lets a function retain access to variables from its outer scope</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">can pause and resume execution while yielding values</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">shares code between files using import and export</li>
+  </ul>
+  <p class="question-explanation">generator function can pause and resume execution while yielding values. Example: function* ids() { yield 1; yield 2; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-018" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: create a sequence that is produced one item at a time?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">generator function</li>
+  </ul>
+  <p class="question-explanation">generator function is suitable because it can pause and resume execution while yielding values. Example: function* ids() { yield 1; yield 2; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-019" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>function* ids() { yield 1; yield 2; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">generator function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">AbortController</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prototype</li>
+  </ul>
+  <p class="question-explanation">The example uses generator function: it can pause and resume execution while yielding values.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-020" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of generator function in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share methods among objects created from a constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">create a sequence that is produced one item at a time</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">associate private metadata with object keys</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">generator function can be used to create a sequence that is produced one item at a time. Example: function* ids() { yield 1; yield 2; }</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-021" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of WeakMap in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">observes changes to a DOM subtree</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">stores object keys weakly so the map does not keep those keys alive by itself</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides a signal that can cancel supported asynchronous operations</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">waits for multiple promises and fulfills when all fulfill</li>
+  </ul>
+  <p class="question-explanation">WeakMap stores object keys weakly so the map does not keep those keys alive by itself. Example: const metadata = new WeakMap();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-022" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: associate private metadata with object keys?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">WeakMap</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">structuredClone()</li>
+  </ul>
+  <p class="question-explanation">WeakMap is suitable because it stores object keys weakly so the map does not keep those keys alive by itself. Example: const metadata = new WeakMap();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-023" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const metadata = new WeakMap();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">AbortController</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">WeakMap</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">debounce</li>
+  </ul>
+  <p class="question-explanation">The example uses WeakMap: it stores object keys weakly so the map does not keep those keys alive by itself.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-024" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of WeakMap in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a function that remembers a private counter</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">manage clicks for many list items with one listener</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">associate private metadata with object keys</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">react when another part of the page adds an element</li>
+  </ul>
+  <p class="question-explanation">WeakMap can be used to associate private metadata with object keys. Example: const metadata = new WeakMap();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-025" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">What is the main purpose of Set in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores object keys weakly so the map does not keep those keys alive by itself</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">delays a function until activity has stopped for a chosen period</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores unique values without duplicates</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+  </ul>
+  <p class="question-explanation">Set stores unique values without duplicates. Example: const unique = new Set([1, 1, 2]);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-026" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: remove repeated values from a list?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Promise.all()</li>
+  </ul>
+  <p class="question-explanation">Set is suitable because it stores unique values without duplicates. Example: const unique = new Set([1, 1, 2]);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-027" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const unique = new Set([1, 1, 2]);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Set</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prototype</li>
+  </ul>
+  <p class="question-explanation">The example uses Set: it stores unique values without duplicates.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-028" data-level="Advanced" data-topic="Collections">
+  <h3 class="question-text">Which task is a common use of Set in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">understand the order of promise callbacks and timers</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create a function that remembers a private counter</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">copy a nested data object without sharing its nested references</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">Set can be used to remove repeated values from a list. Example: const unique = new Set([1, 1, 2]);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-029" data-level="Advanced" data-topic="DOM Events">
+  <h3 class="question-text">What is the main purpose of event delegation in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">handles events from child elements using a listener on a shared parent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">delays a function until activity has stopped for a chosen period</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides a signal that can cancel supported asynchronous operations</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+  </ul>
+  <p class="question-explanation">event delegation handles events from child elements using a listener on a shared parent. Example: list.addEventListener(&quot;click&quot;, handleItemClick);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-030" data-level="Advanced" data-topic="DOM Events">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: manage clicks for many list items with one listener?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">event delegation</li>
+  </ul>
+  <p class="question-explanation">event delegation is suitable because it handles events from child elements using a listener on a shared parent. Example: list.addEventListener(&quot;click&quot;, handleItemClick);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-031" data-level="Advanced" data-topic="DOM Events">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>list.addEventListener(&quot;click&quot;, handleItemClick);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">event delegation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Set</li>
+  </ul>
+  <p class="question-explanation">The example uses event delegation: it handles events from child elements using a listener on a shared parent.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-032" data-level="Advanced" data-topic="DOM Events">
+  <h3 class="question-text">Which task is a common use of event delegation in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">create a sequence that is produced one item at a time</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">load several independent resources together</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">manage clicks for many list items with one listener</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">event delegation can be used to manage clicks for many list items with one listener. Example: list.addEventListener(&quot;click&quot;, handleItemClick);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-033" data-level="Advanced" data-topic="Web APIs">
+  <h3 class="question-text">What is the main purpose of AbortController in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">lets a function retain access to variables from its outer scope</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">provides a signal that can cancel supported asynchronous operations</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">safely reads a property when an earlier value may be null or undefined</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores object keys weakly so the map does not keep those keys alive by itself</li>
+  </ul>
+  <p class="question-explanation">AbortController provides a signal that can cancel supported asynchronous operations. Example: controller.abort();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-034" data-level="Advanced" data-topic="Web APIs">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: cancel a fetch request when a search is replaced?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">debounce</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">AbortController</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">Set</li>
+  </ul>
+  <p class="question-explanation">AbortController is suitable because it provides a signal that can cancel supported asynchronous operations. Example: controller.abort();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-035" data-level="Advanced" data-topic="Web APIs">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>controller.abort();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">AbortController</li>
+  </ul>
+  <p class="question-explanation">The example uses AbortController: it provides a signal that can cancel supported asynchronous operations.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-036" data-level="Advanced" data-topic="Web APIs">
+  <h3 class="question-text">Which task is a common use of AbortController in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share methods among objects created from a constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">react when another part of the page adds an element</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">cancel a fetch request when a search is replaced</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">associate private metadata with object keys</li>
+  </ul>
+  <p class="question-explanation">AbortController can be used to cancel a fetch request when a search is replaced. Example: controller.abort();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-037" data-level="Advanced" data-topic="Modules">
+  <h3 class="question-text">What is the main purpose of ES module in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">safely reads a property when an earlier value may be null or undefined</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">delays a function until activity has stopped for a chosen period</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">shares code between files using import and export</li>
+  </ul>
+  <p class="question-explanation">ES module shares code between files using import and export. Example: export const formatName = name =&gt; name.trim();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-038" data-level="Advanced" data-topic="Modules">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: reuse a helper function from another JavaScript file?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ES module</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">AbortController</li>
+  </ul>
+  <p class="question-explanation">ES module is suitable because it shares code between files using import and export. Example: export const formatName = name =&gt; name.trim();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-039" data-level="Advanced" data-topic="Modules">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>export const formatName = name =&gt; name.trim();</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">ES module</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Promise.all()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">structuredClone()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">event delegation</li>
+  </ul>
+  <p class="question-explanation">The example uses ES module: it shares code between files using import and export.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-040" data-level="Advanced" data-topic="Modules">
+  <h3 class="question-text">Which task is a common use of ES module in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">avoid searching after every keystroke while the user is still typing</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">reuse a helper function from another JavaScript file</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create a sequence that is produced one item at a time</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">create a function that remembers a private counter</li>
+  </ul>
+  <p class="question-explanation">ES module can be used to reuse a helper function from another JavaScript file. Example: export const formatName = name =&gt; name.trim();</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-041" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">What is the main purpose of debounce in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">shares code between files using import and export</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">delays a function until activity has stopped for a chosen period</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">handles events from child elements using a listener on a shared parent</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">can pause and resume execution while yielding values</li>
+  </ul>
+  <p class="question-explanation">debounce delays a function until activity has stopped for a chosen period. Example: const searchLater = debounce(search, 300);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-042" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: avoid searching after every keystroke while the user is still typing?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">debounce</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">structuredClone()</li>
+  </ul>
+  <p class="question-explanation">debounce is suitable because it delays a function until activity has stopped for a chosen period. Example: const searchLater = debounce(search, 300);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-043" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const searchLater = debounce(search, 300);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">debounce</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generator function</li>
+  </ul>
+  <p class="question-explanation">The example uses debounce: it delays a function until activity has stopped for a chosen period.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-044" data-level="Advanced" data-topic="Performance">
+  <h3 class="question-text">Which task is a common use of debounce in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reuse a helper function from another JavaScript file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">understand the order of promise callbacks and timers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">avoid searching after every keystroke while the user is still typing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">read a nested profile field that may be missing</li>
+  </ul>
+  <p class="question-explanation">debounce can be used to avoid searching after every keystroke while the user is still typing. Example: const searchLater = debounce(search, 300);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-045" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">What is the main purpose of structuredClone() in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">observes changes to a DOM subtree</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets a function retain access to variables from its outer scope</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">creates a deep copy of supported structured data</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">holds promise reactions and other microtasks that run after the current stack before the next task</li>
+  </ul>
+  <p class="question-explanation">structuredClone() creates a deep copy of supported structured data. Example: const copy = structuredClone(data);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-046" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: copy a nested data object without sharing its nested references?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">structuredClone()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">AbortController</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">WeakMap</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">microtask queue</li>
+  </ul>
+  <p class="question-explanation">structuredClone() is suitable because it creates a deep copy of supported structured data. Example: const copy = structuredClone(data);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-047" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const copy = structuredClone(data);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">Set</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">structuredClone()</li>
+  </ul>
+  <p class="question-explanation">The example uses structuredClone(): it creates a deep copy of supported structured data.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-048" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which task is a common use of structuredClone() in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">share methods among objects created from a constructor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">copy a nested data object without sharing its nested references</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">react when another part of the page adds an element</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">structuredClone() can be used to copy a nested data object without sharing its nested references. Example: const copy = structuredClone(data);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-049" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">What is the main purpose of optional chaining in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">handles events from child elements using a listener on a shared parent</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">safely reads a property when an earlier value may be null or undefined</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">shares code between files using import and export</li>
+  </ul>
+  <p class="question-explanation">optional chaining safely reads a property when an earlier value may be null or undefined. Example: const city = user.address?.city;</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-050" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: read a nested profile field that may be missing?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">structuredClone()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">optional chaining</li>
+  </ul>
+  <p class="question-explanation">optional chaining is suitable because it safely reads a property when an earlier value may be null or undefined. Example: const city = user.address?.city;</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-051" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const city = user.address?.city;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">optional chaining</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">ES module</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">microtask queue</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">WeakMap</li>
+  </ul>
+  <p class="question-explanation">The example uses optional chaining: it safely reads a property when an earlier value may be null or undefined.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-052" data-level="Advanced" data-topic="Objects">
+  <h3 class="question-text">Which task is a common use of optional chaining in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reuse a helper function from another JavaScript file</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create a sequence that is produced one item at a time</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">read a nested profile field that may be missing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">understand the order of promise callbacks and timers</li>
+  </ul>
+  <p class="question-explanation">optional chaining can be used to read a nested profile field that may be missing. Example: const city = user.address?.city;</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-053" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">What is the main purpose of Promise.all() in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides a signal that can cancel supported asynchronous operations</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">delays a function until activity has stopped for a chosen period</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">waits for multiple promises and fulfills when all fulfill</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides an object from which another object can inherit properties and methods</li>
+  </ul>
+  <p class="question-explanation">Promise.all() waits for multiple promises and fulfills when all fulfill. Example: const results = await Promise.all(requests);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-054" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: load several independent resources together?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">Promise.all()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">MutationObserver</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prototype</li>
+  </ul>
+  <p class="question-explanation">Promise.all() is suitable because it waits for multiple promises and fulfills when all fulfill. Example: const results = await Promise.all(requests);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-055" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>const results = await Promise.all(requests);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">optional chaining</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">Promise.all()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generator function</li>
+  </ul>
+  <p class="question-explanation">The example uses Promise.all(): it waits for multiple promises and fulfills when all fulfill.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-056" data-level="Advanced" data-topic="Asynchronous JavaScript">
+  <h3 class="question-text">Which task is a common use of Promise.all() in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">load several independent resources together</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">understand the order of promise callbacks and timers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">react when another part of the page adds an element</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove repeated values from a list</li>
+  </ul>
+  <p class="question-explanation">Promise.all() can be used to load several independent resources together. Example: const results = await Promise.all(requests);</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-057" data-level="Advanced" data-topic="DOM APIs">
+  <h3 class="question-text">What is the main purpose of MutationObserver in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">safely reads a property when an earlier value may be null or undefined</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">observes changes to a DOM subtree</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores unique values without duplicates</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lets a function retain access to variables from its outer scope</li>
+  </ul>
+  <p class="question-explanation">MutationObserver observes changes to a DOM subtree. Example: observer.observe(target, { childList: true });</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-058" data-level="Advanced" data-topic="DOM APIs">
+  <h3 class="question-text">Which JavaScript syntax or feature is best for this task: react when another part of the page adds an element?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prototype</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">MutationObserver</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">event delegation</li>
+  </ul>
+  <p class="question-explanation">MutationObserver is suitable because it observes changes to a DOM subtree. Example: observer.observe(target, { childList: true });</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-059" data-level="Advanced" data-topic="DOM APIs">
+  <h3 class="question-text">Which JavaScript syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>observer.observe(target, { childList: true });</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">event delegation</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">MutationObserver</li>
+  </ul>
+  <p class="question-explanation">The example uses MutationObserver: it observes changes to a DOM subtree.</p>
+</article>
+
+<article class="question-item" data-id="javascript-advanced-060" data-level="Advanced" data-topic="DOM APIs">
+  <h3 class="question-text">Which task is a common use of MutationObserver in JavaScript?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">remove repeated values from a list</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">react when another part of the page adds an element</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">understand why a timer callback runs after synchronous code</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">copy a nested data object without sharing its nested references</li>
+  </ul>
+  <p class="question-explanation">MutationObserver can be used to react when another part of the page adds an element. Example: observer.observe(target, { childList: true });</p>
+</article>

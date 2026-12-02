@@ -1,0 +1,682 @@
+<!-- CSS Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="css-advanced-001" data-level="Advanced" data-topic="Responsive Design">
+  <h3 class="question-text">What is the main purpose of container query in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">groups selectors while keeping the highest specificity among its arguments</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">applies styles according to the size of a containing element</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">detects a user preference for less motion</li>
+  </ul>
+  <p class="question-explanation">container query applies styles according to the size of a containing element. Example: @container (min-width: 500px) { .card { display: grid; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-002" data-level="Advanced" data-topic="Responsive Design">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: change a card layout based on the card’s own container width?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">container query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">:is()</li>
+  </ul>
+  <p class="question-explanation">container query is suitable because it applies styles according to the size of a containing element. Example: @container (min-width: 500px) { .card { display: grid; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-003" data-level="Advanced" data-topic="Responsive Design">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@container (min-width: 500px) { .card { display: grid; } }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">container query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@layer</li>
+  </ul>
+  <p class="question-explanation">The example uses container query: it applies styles according to the size of a containing element.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-004" data-level="Advanced" data-topic="Responsive Design">
+  <h3 class="question-text">Which task is a common use of container query in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">change a card layout based on the card’s own container width</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">remove nonessential animation for users who request reduced motion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">control the priority order of groups of styles</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">style a form group when its input is invalid</li>
+  </ul>
+  <p class="question-explanation">container query can be used to change a card layout based on the card’s own container width. Example: @container (min-width: 500px) { .card { display: grid; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-005" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of clamp() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selects an element based on whether it contains a matching descendant or relative element</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines the stages of a CSS animation</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">sets a value that grows between a minimum and maximum</li>
+  </ul>
+  <p class="question-explanation">clamp() sets a value that grows between a minimum and maximum. Example: h1 { font-size: clamp(2rem, 5vw, 4rem); }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-006" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: make a heading size adapt to the viewport without becoming too small or large?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">clamp()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@layer</li>
+  </ul>
+  <p class="question-explanation">clamp() is suitable because it sets a value that grows between a minimum and maximum. Example: h1 { font-size: clamp(2rem, 5vw, 4rem); }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-007" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>h1 { font-size: clamp(2rem, 5vw, 4rem); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">calc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">clamp()</li>
+  </ul>
+  <p class="question-explanation">The example uses clamp(): it sets a value that grows between a minimum and maximum.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-008" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of clamp() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">make a heading size adapt to the viewport without becoming too small or large</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provide easy-to-override default styles</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">crop a profile image without distorting it</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">change a card layout based on the card’s own container width</li>
+  </ul>
+  <p class="question-explanation">clamp() can be used to make a heading size adapt to the viewport without becoming too small or large. Example: h1 { font-size: clamp(2rem, 5vw, 4rem); }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-009" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">What is the main purpose of minmax() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">set spacing and sizing according to writing direction</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">groups selectors while keeping the highest specificity among its arguments</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">selects an element based on whether it contains a matching descendant or relative element</li>
+  </ul>
+  <p class="question-explanation">minmax() sets a lower and upper size range for a grid track. Example: grid-template-columns: repeat(3, minmax(180px, 1fr));</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-010" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: create responsive columns with a minimum card width?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">minmax()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">container query</li>
+  </ul>
+  <p class="question-explanation">minmax() is suitable because it sets a lower and upper size range for a grid track. Example: grid-template-columns: repeat(3, minmax(180px, 1fr));</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-011" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>grid-template-columns: repeat(3, minmax(180px, 1fr));</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">minmax()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">calc()</li>
+  </ul>
+  <p class="question-explanation">The example uses minmax(): it sets a lower and upper size range for a grid track.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-012" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which task is a common use of minmax() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">make a panel fill the viewport minus a header height</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">make a loading indicator fade in and out</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">create responsive columns with a minimum card width</li>
+  </ul>
+  <p class="question-explanation">minmax() can be used to create responsive columns with a minimum card width. Example: grid-template-columns: repeat(3, minmax(180px, 1fr));</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-013" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of calc() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">defines the stages of a CSS animation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">set spacing and sizing according to writing direction</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">performs calculations between compatible CSS values</li>
+  </ul>
+  <p class="question-explanation">calc() performs calculations between compatible CSS values. Example: height: calc(100vh - 4rem);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-014" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: make a panel fill the viewport minus a header height?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">calc()</li>
+  </ul>
+  <p class="question-explanation">calc() is suitable because it performs calculations between compatible CSS values. Example: height: calc(100vh - 4rem);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-015" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>height: calc(100vh - 4rem);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">calc()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">:is()</li>
+  </ul>
+  <p class="question-explanation">The example uses calc(): it performs calculations between compatible CSS values.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-016" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of calc() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">make a panel fill the viewport minus a header height</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create responsive columns with a minimum card width</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">style a form group when its input is invalid</li>
+  </ul>
+  <p class="question-explanation">calc() can be used to make a panel fill the viewport minus a header height. Example: height: calc(100vh - 4rem);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-017" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">What is the main purpose of :has() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets a value that grows between a minimum and maximum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">selects an element based on whether it contains a matching descendant or relative element</li>
+  </ul>
+  <p class="question-explanation">:has() selects an element based on whether it contains a matching descendant or relative element. Example: .field:has(input:invalid) { border-color: red; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-018" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: style a form group when its input is invalid?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:is()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">:has()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">object-fit</li>
+  </ul>
+  <p class="question-explanation">:has() is suitable because it selects an element based on whether it contains a matching descendant or relative element. Example: .field:has(input:invalid) { border-color: red; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-019" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>.field:has(input:invalid) { border-color: red; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">@layer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">:has()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">logical properties</li>
+  </ul>
+  <p class="question-explanation">The example uses :has(): it selects an element based on whether it contains a matching descendant or relative element.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-020" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which task is a common use of :has() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">style a form group when its input is invalid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">understand why a child cannot appear above elements outside its parent context</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provide easy-to-override default styles</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">control the priority order of groups of styles</li>
+  </ul>
+  <p class="question-explanation">:has() can be used to style a form group when its input is invalid. Example: .field:has(input:invalid) { border-color: red; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-021" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">What is the main purpose of :is() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">groups selectors while keeping the highest specificity among its arguments</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">applies styles according to the size of a containing element</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">performs calculations between compatible CSS values</li>
+  </ul>
+  <p class="question-explanation">:is() groups selectors while keeping the highest specificity among its arguments. Example:  :is(h1, h2, h3) { line-height: 1.2; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-022" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: apply the same rules to several heading levels?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">:is()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">subgrid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">object-fit</li>
+  </ul>
+  <p class="question-explanation">:is() is suitable because it groups selectors while keeping the highest specificity among its arguments. Example:  :is(h1, h2, h3) { line-height: 1.2; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-023" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code> :is(h1, h2, h3) { line-height: 1.2; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">:is()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">subgrid</li>
+  </ul>
+  <p class="question-explanation">The example uses :is(): it groups selectors while keeping the highest specificity among its arguments.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-024" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which task is a common use of :is() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">crop a profile image without distorting it</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create responsive columns with a minimum card width</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">apply the same rules to several heading levels</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">make a panel fill the viewport minus a header height</li>
+  </ul>
+  <p class="question-explanation">:is() can be used to apply the same rules to several heading levels. Example:  :is(h1, h2, h3) { line-height: 1.2; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-025" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">What is the main purpose of :where() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">groups selectors while keeping the highest specificity among its arguments</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">groups selectors with zero specificity from its argument list</li>
+  </ul>
+  <p class="question-explanation">:where() groups selectors with zero specificity from its argument list. Example: :where(h1, h2, h3) { margin-top: 0; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-026" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: provide easy-to-override default styles?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">:where()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stacking context</li>
+  </ul>
+  <p class="question-explanation">:where() is suitable because it groups selectors with zero specificity from its argument list. Example: :where(h1, h2, h3) { margin-top: 0; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-027" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>:where(h1, h2, h3) { margin-top: 0; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">The example uses :where(): it groups selectors with zero specificity from its argument list.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-028" data-level="Advanced" data-topic="Advanced Selectors">
+  <h3 class="question-text">Which task is a common use of :where() in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">make a heading size adapt to the viewport without becoming too small or large</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">style a form group when its input is invalid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provide easy-to-override default styles</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">remove nonessential animation for users who request reduced motion</li>
+  </ul>
+  <p class="question-explanation">:where() can be used to provide easy-to-override default styles. Example: :where(h1, h2, h3) { margin-top: 0; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-029" data-level="Advanced" data-topic="Cascade">
+  <h3 class="question-text">What is the main purpose of @layer in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets a value that grows between a minimum and maximum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lets a nested grid use track sizing from its parent grid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">selects an element based on whether it contains a matching descendant or relative element</li>
+  </ul>
+  <p class="question-explanation">@layer organizes CSS declarations into cascade layers. Example: @layer reset, components, utilities;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-030" data-level="Advanced" data-topic="Cascade">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: control the priority order of groups of styles?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">@layer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:has()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">@layer is suitable because it organizes CSS declarations into cascade layers. Example: @layer reset, components, utilities;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-031" data-level="Advanced" data-topic="Cascade">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@layer reset, components, utilities;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">@layer</li>
+  </ul>
+  <p class="question-explanation">The example uses @layer: it organizes CSS declarations into cascade layers.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-032" data-level="Advanced" data-topic="Cascade">
+  <h3 class="question-text">Which task is a common use of @layer in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">understand why a child cannot appear above elements outside its parent context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">control the priority order of groups of styles</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">change a card layout based on the card’s own container width</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep a preview card square as it changes width</li>
+  </ul>
+  <p class="question-explanation">@layer can be used to control the priority order of groups of styles. Example: @layer reset, components, utilities;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-033" data-level="Advanced" data-topic="Accessibility">
+  <h3 class="question-text">What is the main purpose of prefers-reduced-motion in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">set spacing and sizing according to writing direction</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">detects a user preference for less motion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">sets a lower and upper size range for a grid track</li>
+  </ul>
+  <p class="question-explanation">prefers-reduced-motion detects a user preference for less motion. Example: @media (prefers-reduced-motion: reduce) { * { animation: none; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-034" data-level="Advanced" data-topic="Accessibility">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: remove nonessential animation for users who request reduced motion?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">prefers-reduced-motion is suitable because it detects a user preference for less motion. Example: @media (prefers-reduced-motion: reduce) { * { animation: none; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-035" data-level="Advanced" data-topic="Accessibility">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@media (prefers-reduced-motion: reduce) { * { animation: none; } }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">object-fit</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">calc()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">prefers-reduced-motion</li>
+  </ul>
+  <p class="question-explanation">The example uses prefers-reduced-motion: it detects a user preference for less motion.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-036" data-level="Advanced" data-topic="Accessibility">
+  <h3 class="question-text">Which task is a common use of prefers-reduced-motion in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">style a form group when its input is invalid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">crop a profile image without distorting it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">change a card layout based on the card’s own container width</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">remove nonessential animation for users who request reduced motion</li>
+  </ul>
+  <p class="question-explanation">prefers-reduced-motion can be used to remove nonessential animation for users who request reduced motion. Example: @media (prefers-reduced-motion: reduce) { * { animation: none; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-037" data-level="Advanced" data-topic="Animation">
+  <h3 class="question-text">What is the main purpose of @keyframes in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">applies styles according to the size of a containing element</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">groups selectors with zero specificity from its argument list</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">performs calculations between compatible CSS values</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">defines the stages of a CSS animation</li>
+  </ul>
+  <p class="question-explanation">@keyframes defines the stages of a CSS animation. Example: @keyframes pulse { 50% { opacity: .4; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-038" data-level="Advanced" data-topic="Animation">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: make a loading indicator fade in and out?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">@layer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">@keyframes</li>
+  </ul>
+  <p class="question-explanation">@keyframes is suitable because it defines the stages of a CSS animation. Example: @keyframes pulse { 50% { opacity: .4; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-039" data-level="Advanced" data-topic="Animation">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@keyframes pulse { 50% { opacity: .4; } }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">container query</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">@keyframes</li>
+  </ul>
+  <p class="question-explanation">The example uses @keyframes: it defines the stages of a CSS animation.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-040" data-level="Advanced" data-topic="Animation">
+  <h3 class="question-text">Which task is a common use of @keyframes in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">make a loading indicator fade in and out</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">make a heading size adapt to the viewport without becoming too small or large</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">style a form group when its input is invalid</li>
+  </ul>
+  <p class="question-explanation">@keyframes can be used to make a loading indicator fade in and out. Example: @keyframes pulse { 50% { opacity: .4; } }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-041" data-level="Advanced" data-topic="Positioning">
+  <h3 class="question-text">What is the main purpose of stacking context in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets a value that grows between a minimum and maximum</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">creates an independent group for z-index ordering</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sets a preferred width-to-height ratio</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lets a nested grid use track sizing from its parent grid</li>
+  </ul>
+  <p class="question-explanation">stacking context creates an independent group for z-index ordering. Example: transform: translateZ(0);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-042" data-level="Advanced" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: understand why a child cannot appear above elements outside its parent context?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">container query</li>
+  </ul>
+  <p class="question-explanation">stacking context is suitable because it creates an independent group for z-index ordering. Example: transform: translateZ(0);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-043" data-level="Advanced" data-topic="Positioning">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>transform: translateZ(0);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">:is()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stacking context</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">@layer</li>
+  </ul>
+  <p class="question-explanation">The example uses stacking context: it creates an independent group for z-index ordering.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-044" data-level="Advanced" data-topic="Positioning">
+  <h3 class="question-text">Which task is a common use of stacking context in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">crop a profile image without distorting it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create responsive columns with a minimum card width</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">understand why a child cannot appear above elements outside its parent context</li>
+  </ul>
+  <p class="question-explanation">stacking context can be used to understand why a child cannot appear above elements outside its parent context. Example: transform: translateZ(0);</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-045" data-level="Advanced" data-topic="Internationalization">
+  <h3 class="question-text">What is the main purpose of logical properties in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">defines the stages of a CSS animation</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">sets a preferred width-to-height ratio</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">set spacing and sizing according to writing direction</li>
+  </ul>
+  <p class="question-explanation">logical properties set spacing and sizing according to writing direction. Example: padding-inline: 1rem;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-046" data-level="Advanced" data-topic="Internationalization">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: set start-side padding without hard-coding left or right?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">prefers-reduced-motion</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">logical properties</li>
+  </ul>
+  <p class="question-explanation">logical properties is suitable because it set spacing and sizing according to writing direction. Example: padding-inline: 1rem;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-047" data-level="Advanced" data-topic="Internationalization">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>padding-inline: 1rem;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">logical properties</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">@keyframes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">object-fit</li>
+  </ul>
+  <p class="question-explanation">The example uses logical properties: it set spacing and sizing according to writing direction.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-048" data-level="Advanced" data-topic="Internationalization">
+  <h3 class="question-text">Which task is a common use of logical properties in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keep a preview card square as it changes width</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">style a form group when its input is invalid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">set start-side padding without hard-coding left or right</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">understand why a child cannot appear above elements outside its parent context</li>
+  </ul>
+  <p class="question-explanation">logical properties can be used to set start-side padding without hard-coding left or right. Example: padding-inline: 1rem;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-049" data-level="Advanced" data-topic="Sizing">
+  <h3 class="question-text">What is the main purpose of aspect-ratio in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">sets a preferred width-to-height ratio</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">detects a user preference for less motion</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">performs calculations between compatible CSS values</li>
+  </ul>
+  <p class="question-explanation">aspect-ratio sets a preferred width-to-height ratio. Example: img { aspect-ratio: 1 / 1; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-050" data-level="Advanced" data-topic="Sizing">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: keep a preview card square as it changes width?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">logical properties</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">aspect-ratio</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">minmax()</li>
+  </ul>
+  <p class="question-explanation">aspect-ratio is suitable because it sets a preferred width-to-height ratio. Example: img { aspect-ratio: 1 / 1; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-051" data-level="Advanced" data-topic="Sizing">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>img { aspect-ratio: 1 / 1; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">calc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">:where()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">aspect-ratio</li>
+  </ul>
+  <p class="question-explanation">The example uses aspect-ratio: it sets a preferred width-to-height ratio.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-052" data-level="Advanced" data-topic="Sizing">
+  <h3 class="question-text">Which task is a common use of aspect-ratio in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">remove nonessential animation for users who request reduced motion</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">keep a preview card square as it changes width</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">set start-side padding without hard-coding left or right</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provide easy-to-override default styles</li>
+  </ul>
+  <p class="question-explanation">aspect-ratio can be used to keep a preview card square as it changes width. Example: img { aspect-ratio: 1 / 1; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-053" data-level="Advanced" data-topic="Images">
+  <h3 class="question-text">What is the main purpose of object-fit in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">selects an element based on whether it contains a matching descendant or relative element</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">defines the stages of a CSS animation</li>
+  </ul>
+  <p class="question-explanation">object-fit controls how replaced content such as an image fills its box. Example: img { width: 100%; height: 200px; object-fit: cover; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-054" data-level="Advanced" data-topic="Images">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: crop a profile image without distorting it?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">@layer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">object-fit</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">logical properties</li>
+  </ul>
+  <p class="question-explanation">object-fit is suitable because it controls how replaced content such as an image fills its box. Example: img { width: 100%; height: 200px; object-fit: cover; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-055" data-level="Advanced" data-topic="Images">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>img { width: 100%; height: 200px; object-fit: cover; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">clamp()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">object-fit</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stacking context</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">logical properties</li>
+  </ul>
+  <p class="question-explanation">The example uses object-fit: it controls how replaced content such as an image fills its box.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-056" data-level="Advanced" data-topic="Images">
+  <h3 class="question-text">Which task is a common use of object-fit in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provide easy-to-override default styles</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">crop a profile image without distorting it</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">style a form group when its input is invalid</li>
+  </ul>
+  <p class="question-explanation">object-fit can be used to crop a profile image without distorting it. Example: img { width: 100%; height: 200px; object-fit: cover; }</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-057" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">What is the main purpose of subgrid in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">controls how replaced content such as an image fills its box</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">organizes CSS declarations into cascade layers</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">sets a lower and upper size range for a grid track</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lets a nested grid use track sizing from its parent grid</li>
+  </ul>
+  <p class="question-explanation">subgrid lets a nested grid use track sizing from its parent grid. Example: grid-template-columns: subgrid;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-058" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which CSS syntax or feature is best for this task: align nested card content to the parent grid tracks?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">calc()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">@layer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">subgrid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">container query</li>
+  </ul>
+  <p class="question-explanation">subgrid is suitable because it lets a nested grid use track sizing from its parent grid. Example: grid-template-columns: subgrid;</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-059" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which CSS syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>grid-template-columns: subgrid;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">subgrid</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">minmax()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">:is()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">aspect-ratio</li>
+  </ul>
+  <p class="question-explanation">The example uses subgrid: it lets a nested grid use track sizing from its parent grid.</p>
+</article>
+
+<article class="question-item" data-id="css-advanced-060" data-level="Advanced" data-topic="Grid">
+  <h3 class="question-text">Which task is a common use of subgrid in CSS?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">align nested card content to the parent grid tracks</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">understand why a child cannot appear above elements outside its parent context</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">style a form group when its input is invalid</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">set start-side padding without hard-coding left or right</li>
+  </ul>
+  <p class="question-explanation">subgrid can be used to align nested card content to the parent grid tracks. Example: grid-template-columns: subgrid;</p>
+</article>

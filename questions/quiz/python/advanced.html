@@ -1,0 +1,742 @@
+<!-- Python Advanced quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="python-advanced-001" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">What is the main purpose of generator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generates common methods for classes mainly used to store data</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lets an inner function retain access to variables from an outer function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">produces values one at a time and can pause between them</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">wraps a function or class to add or change behavior</li>
+  </ul>
+  <p class="question-explanation">generator produces values one at a time and can pause between them. Example: def count():
+    yield 1
+    yield 2</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-002" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: process a large sequence without building it all at once?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enumerate()</li>
+  </ul>
+  <p class="question-explanation">generator is suitable because it produces values one at a time and can pause between them. Example: def count():
+    yield 1
+    yield 2</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-003" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>def count():
+    yield 1
+    yield 2</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">generator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">zip()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enumerate()</li>
+  </ul>
+  <p class="question-explanation">The example uses generator: it produces values one at a time and can pause between them.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-004" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which task is a common use of generator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">join path parts and read a file using a Path object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pair names with matching scores</li>
+  </ul>
+  <p class="question-explanation">generator can be used to process a large sequence without building it all at once. Example: def count():
+    yield 1
+    yield 2</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-005" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of decorator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">runs work in separate processes to use multiple CPU cores</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provides values one at a time through the iterator protocol</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">defines and waits for asynchronous coroutine operations</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">wraps a function or class to add or change behavior</li>
+  </ul>
+  <p class="question-explanation">decorator wraps a function or class to add or change behavior. Example: @timer
+def work():
+    pass</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-006" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: add timing or logging around a function?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">decorator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multiprocessing</li>
+  </ul>
+  <p class="question-explanation">decorator is suitable because it wraps a function or class to add or change behavior. Example: @timer
+def work():
+    pass</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-007" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@timer
+def work():
+    pass</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">decorator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">itertools</li>
+  </ul>
+  <p class="question-explanation">The example uses decorator: it wraps a function or class to add or change behavior.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-008" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of decorator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">add timing or logging around a function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">split CPU-heavy tasks across processes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">join path parts and read a file using a Path object</li>
+  </ul>
+  <p class="question-explanation">decorator can be used to add timing or logging around a function. Example: @timer
+def work():
+    pass</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-009" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">What is the main purpose of context manager in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">customizes attribute access through methods such as __get__ and __set__</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">sets up and cleans up a resource around a with block</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">runs work in separate processes to use multiple CPU cores</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exposes a method through attribute-style access</li>
+  </ul>
+  <p class="question-explanation">context manager sets up and cleans up a resource around a with block. Example: with open(path) as file:
+    data = file.read()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-010" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: ensure a resource is released after a block finishes?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">context manager</li>
+  </ul>
+  <p class="question-explanation">context manager is suitable because it sets up and cleans up a resource around a with block. Example: with open(path) as file:
+    data = file.read()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-011" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>with open(path) as file:
+    data = file.read()</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">zip()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">context manager</li>
+  </ul>
+  <p class="question-explanation">The example uses context manager: it sets up and cleans up a resource around a with block.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-012" data-level="Advanced" data-topic="Resource Management">
+  <h3 class="question-text">Which task is a common use of context manager in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">join path parts and read a file using a Path object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pair names with matching scores</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">read items from an object using next()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">ensure a resource is released after a block finishes</li>
+  </ul>
+  <p class="question-explanation">context manager can be used to ensure a resource is released after a block finishes. Example: with open(path) as file:
+    data = file.read()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-013" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">What is the main purpose of iterator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">provides values one at a time through the iterator protocol</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">documents expected types for variables, parameters, and results</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">customizes attribute access through methods such as __get__ and __set__</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generates common methods for classes mainly used to store data</li>
+  </ul>
+  <p class="question-explanation">iterator provides values one at a time through the iterator protocol. Example: item = next(iter(values))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-014" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: read items from an object using next()?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">iterator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closure</li>
+  </ul>
+  <p class="question-explanation">iterator is suitable because it provides values one at a time through the iterator protocol. Example: item = next(iter(values))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-015" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>item = next(iter(values))</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">descriptor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">iterator</li>
+  </ul>
+  <p class="question-explanation">The example uses iterator: it provides values one at a time through the iterator protocol.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-016" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which task is a common use of iterator in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">perform asynchronous network work without blocking the event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">read items from an object using next()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">ensure a resource is released after a block finishes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">split CPU-heavy tasks across processes</li>
+  </ul>
+  <p class="question-explanation">iterator can be used to read items from an object using next(). Example: item = next(iter(values))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-017" data-level="Advanced" data-topic="Asynchronous Python">
+  <h3 class="question-text">What is the main purpose of async / await in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">sets up and cleans up a resource around a with block</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">runs work in separate processes to use multiple CPU cores</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides values one at a time through the iterator protocol</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">defines and waits for asynchronous coroutine operations</li>
+  </ul>
+  <p class="question-explanation">async / await defines and waits for asynchronous coroutine operations. Example: async def load():
+    return await fetch()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-018" data-level="Advanced" data-topic="Asynchronous Python">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: perform asynchronous network work without blocking the event loop?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">iterator</li>
+  </ul>
+  <p class="question-explanation">async / await is suitable because it defines and waits for asynchronous coroutine operations. Example: async def load():
+    return await fetch()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-019" data-level="Advanced" data-topic="Asynchronous Python">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>async def load():
+    return await fetch()</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closure</li>
+  </ul>
+  <p class="question-explanation">The example uses async / await: it defines and waits for asynchronous coroutine operations.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-020" data-level="Advanced" data-topic="Asynchronous Python">
+  <h3 class="question-text">Which task is a common use of async / await in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">perform asynchronous network work without blocking the event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pair names with matching scores</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">add timing or logging around a function</li>
+  </ul>
+  <p class="question-explanation">async / await can be used to perform asynchronous network work without blocking the event loop. Example: async def load():
+    return await fetch()</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-021" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of dataclass in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines items from iterables position by position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">generates common methods for classes mainly used to store data</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">lets an inner function retain access to variables from an outer function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides values one at a time through the iterator protocol</li>
+  </ul>
+  <p class="question-explanation">dataclass generates common methods for classes mainly used to store data. Example: @dataclass
+class Point:
+    x: int
+    y: int</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-022" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: define a small data record with less repeated code?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">dataclass</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">itertools</li>
+  </ul>
+  <p class="question-explanation">dataclass is suitable because it generates common methods for classes mainly used to store data. Example: @dataclass
+class Point:
+    x: int
+    y: int</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-023" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@dataclass
+class Point:
+    x: int
+    y: int</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closure</li>
+  </ul>
+  <p class="question-explanation">The example uses dataclass: it generates common methods for classes mainly used to store data.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-024" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of dataclass in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">perform asynchronous network work without blocking the event loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">define a small data record with less repeated code</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">make a function’s expected input and return types clearer</li>
+  </ul>
+  <p class="question-explanation">dataclass can be used to define a small data record with less repeated code. Example: @dataclass
+class Point:
+    x: int
+    y: int</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-025" data-level="Advanced" data-topic="Type Hints">
+  <h3 class="question-text">What is the main purpose of type hint in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generates common methods for classes mainly used to store data</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combines items from iterables position by position</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">documents expected types for variables, parameters, and results</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exposes a method through attribute-style access</li>
+  </ul>
+  <p class="question-explanation">type hint documents expected types for variables, parameters, and results. Example: def total(values: list[int]) -&gt; int:</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-026" data-level="Advanced" data-topic="Type Hints">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: make a function’s expected input and return types clearer?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">type hint</li>
+  </ul>
+  <p class="question-explanation">type hint is suitable because it documents expected types for variables, parameters, and results. Example: def total(values: list[int]) -&gt; int:</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-027" data-level="Advanced" data-topic="Type Hints">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>def total(values: list[int]) -&gt; int:</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">type hint</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">iterator</li>
+  </ul>
+  <p class="question-explanation">The example uses type hint: it documents expected types for variables, parameters, and results.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-028" data-level="Advanced" data-topic="Type Hints">
+  <h3 class="question-text">Which task is a common use of type hint in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">make a function’s expected input and return types clearer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">add timing or logging around a function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">loop through a list while keeping its position</li>
+  </ul>
+  <p class="question-explanation">type hint can be used to make a function’s expected input and return types clearer. Example: def total(values: list[int]) -&gt; int:</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-029" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">What is the main purpose of property in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides efficient tools for working with iterators</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">combines items from iterables position by position</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">exposes a method through attribute-style access</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">customizes attribute access through methods such as __get__ and __set__</li>
+  </ul>
+  <p class="question-explanation">property exposes a method through attribute-style access. Example: @property
+def age(self):
+    return self._age</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-030" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: validate a value when it is read or updated?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">enumerate()</li>
+  </ul>
+  <p class="question-explanation">property is suitable because it exposes a method through attribute-style access. Example: @property
+def age(self):
+    return self._age</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-031" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>@property
+def age(self):
+    return self._age</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">decorator</li>
+  </ul>
+  <p class="question-explanation">The example uses property: it exposes a method through attribute-style access.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-032" data-level="Advanced" data-topic="Classes">
+  <h3 class="question-text">Which task is a common use of property in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">validate a value when it is read or updated</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">split CPU-heavy tasks across processes</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">perform asynchronous network work without blocking the event loop</li>
+  </ul>
+  <p class="question-explanation">property can be used to validate a value when it is read or updated. Example: @property
+def age(self):
+    return self._age</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-033" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">What is the main purpose of pathlib in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides values one at a time through the iterator protocol</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">runs work in separate processes to use multiple CPU cores</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provides object-oriented tools for filesystem paths</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides each item together with its index</li>
+  </ul>
+  <p class="question-explanation">pathlib provides object-oriented tools for filesystem paths. Example: path = Path(&quot;data&quot;) / &quot;notes.txt&quot;</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-034" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: join path parts and read a file using a Path object?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">descriptor</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">pathlib</li>
+  </ul>
+  <p class="question-explanation">pathlib is suitable because it provides object-oriented tools for filesystem paths. Example: path = Path(&quot;data&quot;) / &quot;notes.txt&quot;</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-035" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>path = Path(&quot;data&quot;) / &quot;notes.txt&quot;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">pathlib</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">property</li>
+  </ul>
+  <p class="question-explanation">The example uses pathlib: it provides object-oriented tools for filesystem paths.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-036" data-level="Advanced" data-topic="File Handling">
+  <h3 class="question-text">Which task is a common use of pathlib in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">perform asynchronous network work without blocking the event loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pair names with matching scores</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">join path parts and read a file using a Path object</li>
+  </ul>
+  <p class="question-explanation">pathlib can be used to join path parts and read a file using a Path object. Example: path = Path(&quot;data&quot;) / &quot;notes.txt&quot;</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-037" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">What is the main purpose of itertools in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">combines items from iterables position by position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">provides object-oriented tools for filesystem paths</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">generates common methods for classes mainly used to store data</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">provides efficient tools for working with iterators</li>
+  </ul>
+  <p class="question-explanation">itertools provides efficient tools for working with iterators. Example: pairs = itertools.combinations(items, 2)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-038" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: create combinations or grouped iteration without manual nested loops?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">itertools</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">property</li>
+  </ul>
+  <p class="question-explanation">itertools is suitable because it provides efficient tools for working with iterators. Example: pairs = itertools.combinations(items, 2)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-039" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>pairs = itertools.combinations(items, 2)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">itertools</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">closure</li>
+  </ul>
+  <p class="question-explanation">The example uses itertools: it provides efficient tools for working with iterators.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-040" data-level="Advanced" data-topic="Standard Library">
+  <h3 class="question-text">Which task is a common use of itertools in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">loop through a list while keeping its position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">create combinations or grouped iteration without manual nested loops</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">process a large sequence without building it all at once</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">join path parts and read a file using a Path object</li>
+  </ul>
+  <p class="question-explanation">itertools can be used to create combinations or grouped iteration without manual nested loops. Example: pairs = itertools.combinations(items, 2)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-041" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of closure in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">runs work in separate processes to use multiple CPU cores</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">exposes a method through attribute-style access</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">produces values one at a time and can pause between them</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">lets an inner function retain access to variables from an outer function</li>
+  </ul>
+  <p class="question-explanation">closure lets an inner function retain access to variables from an outer function. Example: def make_adder(x):
+    return lambda y: x + y</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-042" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: create a function that remembers a starting value?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">closure</li>
+  </ul>
+  <p class="question-explanation">closure is suitable because it lets an inner function retain access to variables from an outer function. Example: def make_adder(x):
+    return lambda y: x + y</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-043" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>def make_adder(x):
+    return lambda y: x + y</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">context manager</li>
+  </ul>
+  <p class="question-explanation">The example uses closure: it lets an inner function retain access to variables from an outer function.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-044" data-level="Advanced" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of closure in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">validate a value when it is read or updated</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">perform asynchronous network work without blocking the event loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">make a function’s expected input and return types clearer</li>
+  </ul>
+  <p class="question-explanation">closure can be used to create a function that remembers a starting value. Example: def make_adder(x):
+    return lambda y: x + y</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-045" data-level="Advanced" data-topic="Advanced Classes">
+  <h3 class="question-text">What is the main purpose of descriptor in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">produces values one at a time and can pause between them</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">customizes attribute access through methods such as __get__ and __set__</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides object-oriented tools for filesystem paths</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">exposes a method through attribute-style access</li>
+  </ul>
+  <p class="question-explanation">descriptor customizes attribute access through methods such as __get__ and __set__. Example: class Positive:
+    def __set__(self, obj, value): ...</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-046" data-level="Advanced" data-topic="Advanced Classes">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: create reusable validation for class attributes?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">descriptor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pathlib</li>
+  </ul>
+  <p class="question-explanation">descriptor is suitable because it customizes attribute access through methods such as __get__ and __set__. Example: class Positive:
+    def __set__(self, obj, value): ...</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-047" data-level="Advanced" data-topic="Advanced Classes">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>class Positive:
+    def __set__(self, obj, value): ...</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">descriptor</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">dataclass</li>
+  </ul>
+  <p class="question-explanation">The example uses descriptor: it customizes attribute access through methods such as __get__ and __set__.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-048" data-level="Advanced" data-topic="Advanced Classes">
+  <h3 class="question-text">Which task is a common use of descriptor in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">define a small data record with less repeated code</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">create reusable validation for class attributes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">make a function’s expected input and return types clearer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">process a large sequence without building it all at once</li>
+  </ul>
+  <p class="question-explanation">descriptor can be used to create reusable validation for class attributes. Example: class Positive:
+    def __set__(self, obj, value): ...</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-049" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">What is the main purpose of multiprocessing in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides object-oriented tools for filesystem paths</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">documents expected types for variables, parameters, and results</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">produces values one at a time and can pause between them</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">runs work in separate processes to use multiple CPU cores</li>
+  </ul>
+  <p class="question-explanation">multiprocessing runs work in separate processes to use multiple CPU cores. Example: with multiprocessing.Pool() as pool:
+    pool.map(work, items)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-050" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: split CPU-heavy tasks across processes?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">zip()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">multiprocessing</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">dataclass</li>
+  </ul>
+  <p class="question-explanation">multiprocessing is suitable because it runs work in separate processes to use multiple CPU cores. Example: with multiprocessing.Pool() as pool:
+    pool.map(work, items)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-051" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>with multiprocessing.Pool() as pool:
+    pool.map(work, items)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">multiprocessing</li>
+  </ul>
+  <p class="question-explanation">The example uses multiprocessing: it runs work in separate processes to use multiple CPU cores.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-052" data-level="Advanced" data-topic="Concurrency">
+  <h3 class="question-text">Which task is a common use of multiprocessing in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">join path parts and read a file using a Path object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">make a function’s expected input and return types clearer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">add timing or logging around a function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">split CPU-heavy tasks across processes</li>
+  </ul>
+  <p class="question-explanation">multiprocessing can be used to split CPU-heavy tasks across processes. Example: with multiprocessing.Pool() as pool:
+    pool.map(work, items)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-053" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">What is the main purpose of zip() in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">combines items from iterables position by position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">generates common methods for classes mainly used to store data</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">provides efficient tools for working with iterators</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">provides values one at a time through the iterator protocol</li>
+  </ul>
+  <p class="question-explanation">zip() combines items from iterables position by position. Example: pairs = list(zip(names, scores))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-054" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: pair names with matching scores?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">zip()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">dataclass</li>
+  </ul>
+  <p class="question-explanation">zip() is suitable because it combines items from iterables position by position. Example: pairs = list(zip(names, scores))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-055" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>pairs = list(zip(names, scores))</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">zip()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">itertools</li>
+  </ul>
+  <p class="question-explanation">The example uses zip(): it combines items from iterables position by position.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-056" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which task is a common use of zip() in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">define a small data record with less repeated code</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pair names with matching scores</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">add timing or logging around a function</li>
+  </ul>
+  <p class="question-explanation">zip() can be used to pair names with matching scores. Example: pairs = list(zip(names, scores))</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-057" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">What is the main purpose of enumerate() in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">provides efficient tools for working with iterators</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">sets up and cleans up a resource around a with block</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">provides each item together with its index</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lets an inner function retain access to variables from an outer function</li>
+  </ul>
+  <p class="question-explanation">enumerate() provides each item together with its index. Example: for index, name in enumerate(names):
+    print(index, name)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-058" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is best for this task: loop through a list while keeping its position?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">enumerate()</li>
+  </ul>
+  <p class="question-explanation">enumerate() is suitable because it provides each item together with its index. Example: for index, name in enumerate(names):
+    print(index, name)</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-059" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which Python syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>for index, name in enumerate(names):
+    print(index, name)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">enumerate()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">itertools</li>
+  </ul>
+  <p class="question-explanation">The example uses enumerate(): it provides each item together with its index.</p>
+</article>
+
+<article class="question-item" data-id="python-advanced-060" data-level="Advanced" data-topic="Iteration">
+  <h3 class="question-text">Which task is a common use of enumerate() in Python?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">loop through a list while keeping its position</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">split CPU-heavy tasks across processes</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">create a function that remembers a starting value</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">join path parts and read a file using a Path object</li>
+  </ul>
+  <p class="question-explanation">enumerate() can be used to loop through a list while keeping its position. Example: for index, name in enumerate(names):
+    print(index, name)</p>
+</article>

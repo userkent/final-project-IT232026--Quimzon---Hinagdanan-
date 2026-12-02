@@ -1,0 +1,457 @@
+<!-- C Intermediate quiz bank. Questions are content only. -->
+<!-- QUESTION FILE GUIDE:
+  Each article is one quiz question. data-id is its unique ID; data-level and
+  data-topic describe it. The question-text is the prompt, question-code is
+  optional example code, answer-item elements are the choices, and
+  data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="c-intermediate-001" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">What is the main purpose of if / else in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores the memory address of another object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">groups related fields under one custom type</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores multiple values of the same type in indexed positions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">chooses between code paths based on a condition</li>
+  </ul>
+  <p class="question-explanation">if / else chooses between code paths based on a condition. Example: if (score &gt;= 75) { /* pass */ } else { /* retry */ }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-002" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which C syntax or feature is best for this task: run different code for passing and failing scores?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">if / else</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">switch</li>
+  </ul>
+  <p class="question-explanation">if / else is suitable because it chooses between code paths based on a condition. Example: if (score &gt;= 75) { /* pass */ } else { /* retry */ }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-003" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>if (score &gt;= 75) { /* pass */ } else { /* retry */ }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">if / else</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">switch</li>
+  </ul>
+  <p class="question-explanation">The example uses if / else: it chooses between code paths based on a condition.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-004" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which task is a common use of if / else in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">run different code for passing and failing scores</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">store a short name in a character array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">repeat an action a known number of times</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">show a menu at least once before checking whether to repeat</li>
+  </ul>
+  <p class="question-explanation">if / else can be used to run different code for passing and failing scores. Example: if (score &gt;= 75) { /* pass */ } else { /* retry */ }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-005" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">What is the main purpose of switch in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">repeats while its condition remains true</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">repeats a block using an initialization, condition, and update</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">chooses between code paths based on a condition</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">selects one branch from several matching cases</li>
+  </ul>
+  <p class="question-explanation">switch selects one branch from several matching cases. Example: switch (choice) { case 1: break; default: break; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-006" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which C syntax or feature is best for this task: handle a menu choice with several fixed options?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">switch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">for loop</li>
+  </ul>
+  <p class="question-explanation">switch is suitable because it selects one branch from several matching cases. Example: switch (choice) { case 1: break; default: break; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-007" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>switch (choice) { case 1: break; default: break; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">switch</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">for loop</li>
+  </ul>
+  <p class="question-explanation">The example uses switch: it selects one branch from several matching cases.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-008" data-level="Intermediate" data-topic="Conditions">
+  <h3 class="question-text">Which task is a common use of switch in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">show a menu at least once before checking whether to repeat</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">handle a menu choice with several fixed options</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep asking while the input is invalid</li>
+  </ul>
+  <p class="question-explanation">switch can be used to handle a menu choice with several fixed options. Example: switch (choice) { case 1: break; default: break; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-009" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">What is the main purpose of for loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">groups related fields under one custom type</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">repeats a block using an initialization, condition, and update</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores multiple values of the same type in indexed positions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">groups reusable statements and may return a value</li>
+  </ul>
+  <p class="question-explanation">for loop repeats a block using an initialization, condition, and update. Example: for (int i = 0; i &lt; 5; i++) { printf(&quot;Hi&quot;); }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-010" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is best for this task: repeat an action a known number of times?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">for loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">while loop</li>
+  </ul>
+  <p class="question-explanation">for loop is suitable because it repeats a block using an initialization, condition, and update. Example: for (int i = 0; i &lt; 5; i++) { printf(&quot;Hi&quot;); }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-011" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>for (int i = 0; i &lt; 5; i++) { printf(&quot;Hi&quot;); }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">for loop</li>
+  </ul>
+  <p class="question-explanation">The example uses for loop: it repeats a block using an initialization, condition, and update.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-012" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which task is a common use of for loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">repeat an action a known number of times</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">reuse an addition operation in different parts of a program</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keep a student ID and score together</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">access or change a value through its address</li>
+  </ul>
+  <p class="question-explanation">for loop can be used to repeat an action a known number of times. Example: for (int i = 0; i &lt; 5; i++) { printf(&quot;Hi&quot;); }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-013" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">What is the main purpose of while loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">repeats a block using an initialization, condition, and update</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">repeats while its condition remains true</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">selects one branch from several matching cases</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores multiple values of the same type in indexed positions</li>
+  </ul>
+  <p class="question-explanation">while loop repeats while its condition remains true. Example: while (count &lt; 3) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-014" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is best for this task: keep asking while the input is invalid?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">string as char array</li>
+  </ul>
+  <p class="question-explanation">while loop is suitable because it repeats while its condition remains true. Example: while (count &lt; 3) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-015" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>while (count &lt; 3) { count++; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">while loop</li>
+  </ul>
+  <p class="question-explanation">The example uses while loop: it repeats while its condition remains true.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-016" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which task is a common use of while loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">keep asking while the input is invalid</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">store a short name in a character array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">repeat an action a known number of times</li>
+  </ul>
+  <p class="question-explanation">while loop can be used to keep asking while the input is invalid. Example: while (count &lt; 3) { count++; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-017" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">What is the main purpose of do-while loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores the memory address of another object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">runs its body once before checking the condition</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">repeats a block using an initialization, condition, and update</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores text as characters ending with a null character</li>
+  </ul>
+  <p class="question-explanation">do-while loop runs its body once before checking the condition. Example: do { choice = 0; } while (choice != 0);</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-018" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is best for this task: show a menu at least once before checking whether to repeat?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">do-while loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">switch</li>
+  </ul>
+  <p class="question-explanation">do-while loop is suitable because it runs its body once before checking the condition. Example: do { choice = 0; } while (choice != 0);</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-019" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>do { choice = 0; } while (choice != 0);</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">while loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">do-while loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pointer</li>
+  </ul>
+  <p class="question-explanation">The example uses do-while loop: it runs its body once before checking the condition.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-020" data-level="Intermediate" data-topic="Loops">
+  <h3 class="question-text">Which task is a common use of do-while loop in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">show a menu at least once before checking whether to repeat</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">reuse an addition operation in different parts of a program</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep asking while the input is invalid</li>
+  </ul>
+  <p class="question-explanation">do-while loop can be used to show a menu at least once before checking whether to repeat. Example: do { choice = 0; } while (choice != 0);</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-021" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">What is the main purpose of array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">selects one branch from several matching cases</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">stores text as characters ending with a null character</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores multiple values of the same type in indexed positions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">runs its body once before checking the condition</li>
+  </ul>
+  <p class="question-explanation">array stores multiple values of the same type in indexed positions. Example: int scores[3] = {80, 90, 95};</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-022" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which C syntax or feature is best for this task: keep several quiz scores in one collection?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">function</li>
+  </ul>
+  <p class="question-explanation">array is suitable because it stores multiple values of the same type in indexed positions. Example: int scores[3] = {80, 90, 95};</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-023" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int scores[3] = {80, 90, 95};</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">array</li>
+  </ul>
+  <p class="question-explanation">The example uses array: it stores multiple values of the same type in indexed positions.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-024" data-level="Intermediate" data-topic="Arrays">
+  <h3 class="question-text">Which task is a common use of array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">store a short name in a character array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">run different code for passing and failing scores</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">repeat an action a known number of times</li>
+  </ul>
+  <p class="question-explanation">array can be used to keep several quiz scores in one collection. Example: int scores[3] = {80, 90, 95};</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-025" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">What is the main purpose of function in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores the memory address of another object</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">groups reusable statements and may return a value</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">groups related fields under one custom type</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores text as characters ending with a null character</li>
+  </ul>
+  <p class="question-explanation">function groups reusable statements and may return a value. Example: int add(int a, int b) { return a + b; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-026" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which C syntax or feature is best for this task: reuse an addition operation in different parts of a program?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">function</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">while loop</li>
+  </ul>
+  <p class="question-explanation">function is suitable because it groups reusable statements and may return a value. Example: int add(int a, int b) { return a + b; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-027" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int add(int a, int b) { return a + b; }</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">function</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">if / else</li>
+  </ul>
+  <p class="question-explanation">The example uses function: it groups reusable statements and may return a value.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-028" data-level="Intermediate" data-topic="Functions">
+  <h3 class="question-text">Which task is a common use of function in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">access or change a value through its address</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">reuse an addition operation in different parts of a program</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">repeat an action a known number of times</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">keep several quiz scores in one collection</li>
+  </ul>
+  <p class="question-explanation">function can be used to reuse an addition operation in different parts of a program. Example: int add(int a, int b) { return a + b; }</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-029" data-level="Intermediate" data-topic="Pointers">
+  <h3 class="question-text">What is the main purpose of pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">repeats while its condition remains true</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">selects one branch from several matching cases</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores the memory address of another object</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores text as characters ending with a null character</li>
+  </ul>
+  <p class="question-explanation">pointer stores the memory address of another object. Example: int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-030" data-level="Intermediate" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is best for this task: access or change a value through its address?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">switch</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">struct</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">pointer</li>
+  </ul>
+  <p class="question-explanation">pointer is suitable because it stores the memory address of another object. Example: int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-031" data-level="Intermediate" data-topic="Pointers">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>int *ptr = &amp;age;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">switch</li>
+  </ul>
+  <p class="question-explanation">The example uses pointer: it stores the memory address of another object.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-032" data-level="Intermediate" data-topic="Pointers">
+  <h3 class="question-text">Which task is a common use of pointer in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">reuse an addition operation in different parts of a program</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">repeat an action a known number of times</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">access or change a value through its address</li>
+  </ul>
+  <p class="question-explanation">pointer can be used to access or change a value through its address. Example: int *ptr = &amp;age;</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-033" data-level="Intermediate" data-topic="Structures">
+  <h3 class="question-text">What is the main purpose of struct in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">stores text as characters ending with a null character</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">selects one branch from several matching cases</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">stores multiple values of the same type in indexed positions</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">groups related fields under one custom type</li>
+  </ul>
+  <p class="question-explanation">struct groups related fields under one custom type. Example: struct Student { int id; float score; };</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-034" data-level="Intermediate" data-topic="Structures">
+  <h3 class="question-text">Which C syntax or feature is best for this task: keep a student ID and score together?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">struct</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">pointer</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">if / else</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">for loop</li>
+  </ul>
+  <p class="question-explanation">struct is suitable because it groups related fields under one custom type. Example: struct Student { int id; float score; };</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-035" data-level="Intermediate" data-topic="Structures">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>struct Student { int id; float score; };</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">struct</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">string as char array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">do-while loop</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pointer</li>
+  </ul>
+  <p class="question-explanation">The example uses struct: it groups related fields under one custom type.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-036" data-level="Intermediate" data-topic="Structures">
+  <h3 class="question-text">Which task is a common use of struct in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keep several quiz scores in one collection</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">access or change a value through its address</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">keep a student ID and score together</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">reuse an addition operation in different parts of a program</li>
+  </ul>
+  <p class="question-explanation">struct can be used to keep a student ID and score together. Example: struct Student { int id; float score; };</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-037" data-level="Intermediate" data-topic="Strings">
+  <h3 class="question-text">What is the main purpose of string as char array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">chooses between code paths based on a condition</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">repeats a block using an initialization, condition, and update</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">stores text as characters ending with a null character</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">stores multiple values of the same type in indexed positions</li>
+  </ul>
+  <p class="question-explanation">string as char array stores text as characters ending with a null character. Example: char name[] = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-038" data-level="Intermediate" data-topic="Strings">
+  <h3 class="question-text">Which C syntax or feature is best for this task: store a short name in a character array?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">array</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">string as char array</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">do-while loop</li>
+  </ul>
+  <p class="question-explanation">string as char array is suitable because it stores text as characters ending with a null character. Example: char name[] = &quot;Mia&quot;;</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-039" data-level="Intermediate" data-topic="Strings">
+  <h3 class="question-text">Which C syntax or feature is shown in this example?</h3>
+  <pre class="question-code"><code>char name[] = &quot;Mia&quot;;</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">string as char array</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">for loop</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">function</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">array</li>
+  </ul>
+  <p class="question-explanation">The example uses string as char array: it stores text as characters ending with a null character.</p>
+</article>
+
+<article class="question-item" data-id="c-intermediate-040" data-level="Intermediate" data-topic="Strings">
+  <h3 class="question-text">Which task is a common use of string as char array in C?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">run different code for passing and failing scores</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">handle a menu choice with several fixed options</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keep a student ID and score together</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">store a short name in a character array</li>
+  </ul>
+  <p class="question-explanation">string as char array can be used to store a short name in a character array. Example: char name[] = &quot;Mia&quot;;</p>
+</article>

@@ -1,0 +1,366 @@
+<!-- Python practice question bank. Content only; functionality is in practice.js. -->
+<!-- PRACTICE FILE GUIDE:
+  Each article is one practice question. data-id is its unique ID and
+  data-topic groups similar questions. question-text is the prompt,
+  question-code is an optional example, answer-item elements are choices,
+  and data-correct="true" marks the correct choice. utils.js reads these fields.
+-->
+
+<article class="question-item" data-id="python-practice-01" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a person’s age. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">input()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">def</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">int</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">lambda</li>
+  </ul>
+  <p class="question-explanation">Use int: it represents a whole number. Example: age = 18</p>
+</article>
+
+<article class="question-item" data-id="python-practice-02" data-level="Practice" data-topic="Data Types">
+  <h3 class="question-text">You need to store a person’s name. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">keyword arguments</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">tuple</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">str</li>
+  </ul>
+  <p class="question-explanation">Use str: it represents text. Example: name = &quot;Mia&quot;</p>
+</article>
+
+<article class="question-item" data-id="python-practice-03" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to keep several scores in one variable. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dictionary</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">import</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">list</li>
+  </ul>
+  <p class="question-explanation">Use list: it stores an ordered, changeable collection. Example: scores = [80, 90, 95]</p>
+</article>
+
+<article class="question-item" data-id="python-practice-04" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to show a greeting to the user. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try / except</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">print()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">set</li>
+  </ul>
+  <p class="question-explanation">Use print(): it displays information in the output. Example: print(&quot;Hello, Python!&quot;)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-05" data-level="Practice" data-topic="Input and Output">
+  <h3 class="question-text">You need to ask the user to enter a name. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>name = input(&quot;Name: &quot;)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">with statement</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list comprehension</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">input()</li>
+  </ul>
+  <p class="question-explanation">Use input(): it reads text entered by the user. Example: name = input(&quot;Name: &quot;)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-06" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to keep a fixed coordinate pair. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">def</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">tuple</li>
+  </ul>
+  <p class="question-explanation">Use tuple: it stores an ordered collection that cannot be changed after creation. Example: point = (3, 4)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-07" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to look up a student name using an ID. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">keyword arguments</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">dictionary</li>
+  </ul>
+  <p class="question-explanation">Use dictionary: it stores values using keys. Example: student = {&quot;name&quot;: &quot;Mia&quot;, &quot;age&quot;: 18}</p>
+</article>
+
+<article class="question-item" data-id="python-practice-08" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to remove duplicate values from a collection. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">set</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">import</li>
+  </ul>
+  <p class="question-explanation">Use set: it stores unique hashable values. Example: unique = {1, 2, 3}</p>
+</article>
+
+<article class="question-item" data-id="python-practice-09" data-level="Practice" data-topic="Collections">
+  <h3 class="question-text">You need to create a list of squares from a range. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">try / except</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">list comprehension</li>
+  </ul>
+  <p class="question-explanation">Use list comprehension: it builds a list from an iterable using a compact expression. Example: squares = [n * n for n in range(5)]</p>
+</article>
+
+<article class="question-item" data-id="python-practice-10" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create a function that greets a user. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>def greet(name):
+    return &quot;Hi &quot; + name</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">def</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">with statement</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">iterator</li>
+  </ul>
+  <p class="question-explanation">Use def: it defines a reusable function. Example: def greet(name):
+    return &quot;Hi &quot; + name</p>
+</article>
+
+<article class="question-item" data-id="python-practice-11" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to make a function call easier to read when it has several options. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">lambda</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">keyword arguments</li>
+  </ul>
+  <p class="question-explanation">Use keyword arguments: it pass function arguments by naming their parameters. Example: show_message(text=&quot;Hello&quot;, repeat=2)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-12" data-level="Practice" data-topic="Modules">
+  <h3 class="question-text">You need to use a function from the math module. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">import</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">generator</li>
+  </ul>
+  <p class="question-explanation">Use import: it makes names from another module available. Example: import math</p>
+</article>
+
+<article class="question-item" data-id="python-practice-13" data-level="Practice" data-topic="Error Handling">
+  <h3 class="question-text">You need to handle invalid number input without crashing the program. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">try / except</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">descriptor</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">decorator</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">type hint</li>
+  </ul>
+  <p class="question-explanation">Use try / except: it handles an exception raised by code. Example: try:
+    age = int(text)
+except ValueError:
+    print(&quot;Enter a number&quot;)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-14" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to open a file and have it close automatically. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">context manager</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">property</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">with statement</li>
+  </ul>
+  <p class="question-explanation">Use with statement: it runs a block while managing a context resource. Example: with open(&quot;notes.txt&quot;) as file:
+    text = file.read()</p>
+</article>
+
+<article class="question-item" data-id="python-practice-15" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to provide a short key function for sorting. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>names.sort(key=lambda name: len(name))</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">iterator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">lambda</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">pathlib</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">zip()</li>
+  </ul>
+  <p class="question-explanation">Use lambda: it creates a small anonymous function expression. Example: names.sort(key=lambda name: len(name))</p>
+</article>
+
+<article class="question-item" data-id="python-practice-16" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to process a large sequence without building it all at once. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">generator</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">itertools</li>
+  </ul>
+  <p class="question-explanation">Use generator: it produces values one at a time and can pause between them. Example: def count():
+    yield 1
+    yield 2</p>
+</article>
+
+<article class="question-item" data-id="python-practice-17" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to add timing or logging around a function. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">dataclass</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">decorator</li>
+  </ul>
+  <p class="question-explanation">Use decorator: it wraps a function or class to add or change behavior. Example: @timer
+def work():
+    pass</p>
+</article>
+
+<article class="question-item" data-id="python-practice-18" data-level="Practice" data-topic="Resource Management">
+  <h3 class="question-text">You need to ensure a resource is released after a block finishes. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">type hint</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">context manager</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">str</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">descriptor</li>
+  </ul>
+  <p class="question-explanation">Use context manager: it sets up and cleans up a resource around a with block. Example: with open(path) as file:
+    data = file.read()</p>
+</article>
+
+<article class="question-item" data-id="python-practice-19" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to read items from an object using next(). Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">multiprocessing</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">iterator</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">property</li>
+  </ul>
+  <p class="question-explanation">Use iterator: it provides values one at a time through the iterator protocol. Example: item = next(iter(values))</p>
+</article>
+
+<article class="question-item" data-id="python-practice-20" data-level="Practice" data-topic="Asynchronous Python">
+  <h3 class="question-text">You need to perform asynchronous network work without blocking the event loop. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>async def load():
+    return await fetch()</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">zip()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">async / await</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">print()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">pathlib</li>
+  </ul>
+  <p class="question-explanation">Use async / await: it defines and waits for asynchronous coroutine operations. Example: async def load():
+    return await fetch()</p>
+</article>
+
+<article class="question-item" data-id="python-practice-21" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to define a small data record with less repeated code. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">dataclass</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">itertools</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">input()</li>
+  </ul>
+  <p class="question-explanation">Use dataclass: it generates common methods for classes mainly used to store data. Example: @dataclass
+class Point:
+    x: int
+    y: int</p>
+</article>
+
+<article class="question-item" data-id="python-practice-22" data-level="Practice" data-topic="Type Hints">
+  <h3 class="question-text">You need to make a function’s expected input and return types clearer. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">tuple</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">type hint</li>
+  </ul>
+  <p class="question-explanation">Use type hint: it documents expected types for variables, parameters, and results. Example: def total(values: list[int]) -&gt; int:</p>
+</article>
+
+<article class="question-item" data-id="python-practice-23" data-level="Practice" data-topic="Classes">
+  <h3 class="question-text">You need to validate a value when it is read or updated. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">property</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">str</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">dictionary</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">descriptor</li>
+  </ul>
+  <p class="question-explanation">Use property: it exposes a method through attribute-style access. Example: @property
+def age(self):
+    return self._age</p>
+</article>
+
+<article class="question-item" data-id="python-practice-24" data-level="Practice" data-topic="File Handling">
+  <h3 class="question-text">You need to join path parts and read a file using a Path object. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">pathlib</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">set</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">multiprocessing</li>
+  </ul>
+  <p class="question-explanation">Use pathlib: it provides object-oriented tools for filesystem paths. Example: path = Path(&quot;data&quot;) / &quot;notes.txt&quot;</p>
+</article>
+
+<article class="question-item" data-id="python-practice-25" data-level="Practice" data-topic="Standard Library">
+  <h3 class="question-text">You need to create combinations or grouped iteration without manual nested loops. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>pairs = itertools.combinations(items, 2)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">zip()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">itertools</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list comprehension</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">print()</li>
+  </ul>
+  <p class="question-explanation">Use itertools: it provides efficient tools for working with iterators. Example: pairs = itertools.combinations(items, 2)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-26" data-level="Practice" data-topic="Functions">
+  <h3 class="question-text">You need to create a function that remembers a starting value. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="true">closure</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">def</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">enumerate()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">input()</li>
+  </ul>
+  <p class="question-explanation">Use closure: it lets an inner function retain access to variables from an outer function. Example: def make_adder(x):
+    return lambda y: x + y</p>
+</article>
+
+<article class="question-item" data-id="python-practice-27" data-level="Practice" data-topic="Advanced Classes">
+  <h3 class="question-text">You need to create reusable validation for class attributes. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">keyword arguments</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">int</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">tuple</li>
+    <li class="answer-item" data-answer-id="d" data-correct="true">descriptor</li>
+  </ul>
+  <p class="question-explanation">Use descriptor: it customizes attribute access through methods such as __get__ and __set__. Example: class Positive:
+    def __set__(self, obj, value): ...</p>
+</article>
+
+<article class="question-item" data-id="python-practice-28" data-level="Practice" data-topic="Concurrency">
+  <h3 class="question-text">You need to split CPU-heavy tasks across processes. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">import</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">multiprocessing</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">str</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">dictionary</li>
+  </ul>
+  <p class="question-explanation">Use multiprocessing: it runs work in separate processes to use multiple CPU cores. Example: with multiprocessing.Pool() as pool:
+    pool.map(work, items)</p>
+</article>
+
+<article class="question-item" data-id="python-practice-29" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to pair names with matching scores. Which Python syntax or feature should you choose?</h3>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">try / except</li>
+    <li class="answer-item" data-answer-id="b" data-correct="false">list</li>
+    <li class="answer-item" data-answer-id="c" data-correct="true">zip()</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">set</li>
+  </ul>
+  <p class="question-explanation">Use zip(): it combines items from iterables position by position. Example: pairs = list(zip(names, scores))</p>
+</article>
+
+<article class="question-item" data-id="python-practice-30" data-level="Practice" data-topic="Iteration">
+  <h3 class="question-text">You need to loop through a list while keeping its position. Which Python syntax or feature should you choose?</h3>
+  <pre class="question-code"><code>for index, name in enumerate(names):
+    print(index, name)</code></pre>
+  <ul class="answer-list">
+    <li class="answer-item" data-answer-id="a" data-correct="false">print()</li>
+    <li class="answer-item" data-answer-id="b" data-correct="true">enumerate()</li>
+    <li class="answer-item" data-answer-id="c" data-correct="false">list comprehension</li>
+    <li class="answer-item" data-answer-id="d" data-correct="false">with statement</li>
+  </ul>
+  <p class="question-explanation">Use enumerate(): it provides each item together with its index. Example: for index, name in enumerate(names):
+    print(index, name)</p>
+</article>
