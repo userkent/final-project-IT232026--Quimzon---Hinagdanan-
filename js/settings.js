@@ -36,15 +36,11 @@ const initSettings = () => {
     applySettings();
   });
 
-  // Quit returns to the username entry screen without deleting saved learning records.
+  // Quit returns to index.html. Learning history and preferences remain saved.
   document.getElementById("quitBtn").addEventListener("click", () => {
     appData.username = "";
     saveData();
-    history.replaceState(null, "", "#home");
-    document.getElementById("siteShell").hidden = true;
-    document.getElementById("welcomeScreen").hidden = false;
-    document.getElementById("welcomeName").value = "";
-    document.getElementById("welcomeName").focus();
+    window.location.href = "index.html";
   });
 
   document

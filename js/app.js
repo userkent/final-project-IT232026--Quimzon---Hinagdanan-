@@ -1,5 +1,6 @@
-// FILE PURPOSE: Main application controller: handles the username screen, page navigation, and startup.
-// Start CDKNOW, manage the first-visit username screen, and switch page sections.
+// FILE PURPOSE: Main application controller.
+// This file runs only on app.html, which contains the main CDKNOW interface.
+
 const pageTitles = {
   home: "Home",
   library: "Coding Library",
@@ -10,7 +11,6 @@ const pageTitles = {
 
 // Shows one application page and updates the active navigation link.
 const showPage = (pageName) => {
-  // An active examination owns the screen until it is submitted or interrupted.
   if (typeof isQuizExamActive === "function" && isQuizExamActive())
     return false;
 
@@ -56,52 +56,8 @@ const renderHomeStats = () => {
   document.getElementById("statAverage").textContent = `${average}%`;
 };
 
-// Hides the username screen and opens the main CDKNOW application.
-const openWebsite = () => {
-  document.getElementById("welcomeScreen").hidden = true;
-  document.getElementById("siteShell").hidden = false;
-  updateUsernameText();
-  const requestedPage = location.hash.replace("#", "") || "home";
-  showPage(requestedPage);
-};
-
-// Connects the page buttons and forms, then starts the application modules.
+// Start all main application modules. No username-entry UI exists in this file.
 const initApp = () => {
-  const welcomeScreen = document.getElementById("welcomeScreen");
-  const siteShell = document.getElementById("siteShell");
-  const welcomeForm = document.getElementById("welcomeForm");
-
-  if (welcomeForm) {
-    welcomeForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const username = document.getElementById("welcomeName").value.trim();
-      const status = document.getElementById("welcomeStatus");
-      if (!username) {
-        if (status) status.textContent = "Enter a username to continue.";
-        document.getElementById("welcomeName").focus();
-        return;
-      }
-
-      appData.username = username.slice(0, 24);
-      saveData();
-
-      // app.html is the standalone welcome entry; the main app lives in index.html.
-      if (!document.getElementById("homePage")) {
-        window.location.href = "index.html#home";
-        return;
-      }
-      openWebsite();
-    });
-  }
-
-  // app.html contains only the username screen, so it needs no app modules.
-  if (!document.getElementById("homePage")) {
-    if (welcomeScreen) welcomeScreen.hidden = false;
-    if (siteShell) siteShell.hidden = true;
-    document.getElementById("welcomeName")?.focus();
-    return;
-  }
-
   document.addEventListener("click", (event) => {
     const link = event.target.closest("[data-page-link]");
     if (!link) return;
@@ -128,13 +84,8 @@ const initApp = () => {
   initHistory();
   initSettings();
 
-  if (appData.username) {
-    openWebsite();
-  } else {
-    welcomeScreen.hidden = false;
-    siteShell.hidden = true;
-    document.getElementById("welcomeName").focus();
-  }
+  const requestedPage = location.hash.slice(1) || "home";
+  showPage(requestedPage);
 };
 
 document.addEventListener("DOMContentLoaded", initApp, { once: true });
