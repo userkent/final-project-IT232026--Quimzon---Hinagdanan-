@@ -83,11 +83,27 @@
 }
 /* Footer shown below the main application. */
 .site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
   border-top: 1px solid var(--border);
-  padding: 1.2rem 1rem;
+  padding: 1.1rem 1rem;
   color: var(--muted);
   text-align: center;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
+}
+.site-footer-brand {
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.site-footer-brand strong {
+  color: var(--accent);
+}
+.site-footer-copy {
+  color: var(--muted);
 }
 /* Layout for the Home page introduction and links. */
 .home-content {

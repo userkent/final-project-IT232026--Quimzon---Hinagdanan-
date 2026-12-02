@@ -52,3 +52,10 @@
     margin-bottom: 1rem;
   }
 }
+
+@media (max-width: 480px) {
+  .site-footer {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+}
