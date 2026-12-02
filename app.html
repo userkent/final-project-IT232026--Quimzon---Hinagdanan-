@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+       <!-- First-visit screen: show only the CDKNOW logo and the username form. -->
+  <section class="welcome-screen" id="welcomeScreen" aria-label="CDKNOW username entry" hidden>
+    <main class="welcome-simple-content">
+      <!-- The existing project logo identifies the application. -->
+      <div class="welcome-simple-brand">
+        <img src="assets/cdknow-logo.png" alt="CDKNOW logo" class="welcome-simple-logo">
+        <span>CDKNOW</span>
+      </div>
+
+      <!-- The user enters a name before opening the main application. -->
+      <form class="welcome-simple-form" id="welcomeForm">
+        <label for="welcomeName">Enter your username</label>
+        <div class="welcome-simple-input-row">
+          <input
+            id="welcomeName"
+            name="username"
+            type="text"
+            maxlength="24"
+            autocomplete="nickname"
+            required
+            placeholder="Username"
+            aria-describedby="welcomeStatus"
+          >
+          <button class="welcome-simple-submit" type="submit">Enter</button>
+        </div>
+        <!-- JavaScript writes a validation message here if the name is empty. -->
+        <p class="welcome-simple-status" id="welcomeStatus" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </section>
+
+</body>
+</html>
