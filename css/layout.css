@@ -197,8 +197,8 @@
 }
 
 .brand-text span {
-  color: var(--accent);
-  font-weight: 500;
+  color: green;
+
 }
 
 /* Optional welcome screen logo sizing */

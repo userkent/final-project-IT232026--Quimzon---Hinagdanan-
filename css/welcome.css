@@ -1,175 +1,275 @@
-/*
-  WELCOME SCREEN
-  Styles the simple username-entry page.
-  Keeps the logo and username form aligned to the left.
-*/
+/* ==========================================
+   CDKNOW WELCOME SCREEN
+   Large background logo + username form
+========================================== */
 
-/* Hide the welcome screen when the main application is open. */
-.welcome-screen[hidden] {
-  display: none !important;
+/* Main page */
+* {
+    box-sizing: border-box;
 }
 
-/* Main welcome page background and layout. */
+body.welcome-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #07140d;
+    color: #effaf2;
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* Main welcome layout */
 .welcome-screen {
-  display: block;
-  min-height: 100vh;
-  min-height: 100svh;
-  padding: 32px clamp(24px, 8vw, 120px);
-  background: #07140f;
-  color: #effaf2;
-  font-family: Inter, system-ui, sans-serif;
-  color-scheme: dark;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 50px 9%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(22, 163, 74, 0.13),
+            transparent 42%
+        ),
+        linear-gradient(120deg, #07140d, #0b1c12);
 }
 
-/* Container for the logo and username form. */
+/* Large logo behind the username form */
+.welcome-bg-logo {
+    position: absolute;
+    z-index: -1;
+
+    width: min(65vw, 760px);
+    aspect-ratio: 1 / 1;
+
+    right: -5%;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    background-image: url("../assets/cdknow-logo.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    opacity: 0.12;
+    pointer-events: none;
+}
+
+/* Optional background lighting */
+.welcome-screen::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 400px;
+    height: 400px;
+
+    right: 10%;
+    top: 25%;
+
+    background: rgba(34, 197, 94, 0.08);
+    filter: blur(110px);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+/* Username content */
 .welcome-simple-content {
-  width: min(100%, 470px);
-  margin-top: clamp(64px, 17vh, 170px);
+    position: relative;
+    z-index: 1;
+
+    width: min(100%, 460px);
+    margin: 0;
 }
 
-/* Logo and CDKNOW name arrangement. */
-.welcome-simple-brand {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 38px;
-  color: #ecf8ef;
-  font-size: 1.35rem;
-  font-weight: 750;
-  letter-spacing: 0.04em;
-}
-
-/* Logo dimensions and appearance. */
-.welcome-simple-logo {
-  display: block;
-  width: 112px;
-  height: 82px;
-  padding: 7px;
-  border-radius: 12px;
-  background: #eaf5ed;
-  object-fit: contain;
-}
-
-/* Username form layout. */
-.welcome-simple-form {
-  display: grid;
-  gap: 12px;
-  width: 100%;
-}
-
-/* Username label. */
-.welcome-simple-form label {
-  color: #e5f4e9;
-  font-size: 0.95rem;
-  font-weight: 650;
-}
-
-/* Places the input and Enter button beside each other. */
-.welcome-simple-input-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 9px;
-}
-
-/* Username input field. */
-.welcome-simple-input-row input {
-  width: 100%;
-  min-width: 0;
-  min-height: 48px;
-  padding: 0 14px;
-  border: 1px solid #315a40;
-  border-radius: 8px;
-  background: #10241a;
-  color: #f0faf3;
-  font: inherit;
-}
-
-/* Placeholder text inside the input. */
-.welcome-simple-input-row input::placeholder {
-  color: #88a391;
-}
-
-/* Input appearance when selected. */
-.welcome-simple-input-row input:focus-visible {
-  border-color: #5bd58a;
-  outline: 2px solid rgba(91, 213, 138, 0.25);
-  outline-offset: 2px;
-}
-
-/* Enter button styling. */
-.welcome-simple-submit {
-  min-width: 92px;
-  min-height: 48px;
-  padding: 0 20px;
-  border: 1px solid #51ce80;
-  border-radius: 8px;
-  background: #36bd70;
-  color: #07140f;
-  font: inherit;
-  font-weight: 750;
-  cursor: pointer;
-  transition: background 150ms ease, transform 150ms ease;
-}
-
-/* Button hover effect. */
-.welcome-simple-submit:hover {
-  background: #58d98c;
-  transform: translateY(-1px);
-}
-
-/* Button click effect. */
-.welcome-simple-submit:active {
-  transform: translateY(0);
-}
-
-/* Keyboard focus indicator for the button. */
-.welcome-simple-submit:focus-visible {
-  outline: 3px solid rgba(129, 230, 160, 0.55);
-  outline-offset: 3px;
-}
-
-/* Username validation message. */
-.welcome-simple-status {
-  min-height: 1.2em;
-  margin: 0;
-  color: #f0a49d;
-  font-size: 0.82rem;
-}
-
-/* Responsive layout for mobile screens. */
-@media (max-width: 480px) {
-  .welcome-screen {
-    padding: 24px 20px;
-  }
-
-  .welcome-simple-content {
-    margin-top: 12vh;
-  }
-
-  .welcome-simple-brand {
-    gap: 12px;
+/* Brand name */
+.welcome-brand-name {
     margin-bottom: 30px;
-    font-size: 1.15rem;
-  }
 
-  .welcome-simple-logo {
-    width: 96px;
-    height: 72px;
-  }
-
-  /* Stack input and button vertically on mobile. */
-  .welcome-simple-input-row {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .welcome-simple-submit {
-    width: 100%;
-  }
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 4px;
 }
 
-/* Disable button animations for users who prefer reduced motion. */
+/* Main heading */
+.welcome-simple-content h1 {
+    margin: 0 0 12px;
+
+    color: #f0fff4;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+/* Description */
+.welcome-description {
+    margin-bottom: 38px;
+
+    color: #9db8a5;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Username form */
+.welcome-simple-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Username label */
+.welcome-simple-form label {
+    color: #d8eadc;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* Input and button arrangement */
+.welcome-simple-input-row {
+    display: flex;
+    gap: 10px;
+}
+
+/* Username input */
+.welcome-simple-input-row input {
+    flex: 1;
+    min-width: 0;
+    height: 52px;
+
+    padding: 0 16px;
+
+    border: 1px solid #294b35;
+    border-radius: 9px;
+
+    background: rgba(14, 33, 22, 0.95);
+    color: #ffffff;
+
+    font-size: 14px;
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+/* Input placeholder */
+.welcome-simple-input-row input::placeholder {
+    color: #728c79;
+}
+
+/* Input focus */
+.welcome-simple-input-row input:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+/* Enter button */
+.welcome-simple-submit {
+    height: 52px;
+    padding: 0 24px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #16a34a;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Button hover */
+.welcome-simple-submit:hover {
+    background: #22c55e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.2);
+}
+
+/* Button click */
+.welcome-simple-submit:active {
+    transform: translateY(0);
+}
+
+/* Disabled button */
+.welcome-simple-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Validation message */
+.welcome-simple-status {
+    min-height: 18px;
+    margin: 2px 0 0;
+
+    color: #fca5a5;
+    font-size: 12px;
+}
+
+/* Keyboard focus */
+.welcome-simple-submit:focus-visible {
+    outline: 3px solid #86efac;
+    outline-offset: 3px;
+}
+
+/* Tablet layout */
+@media (max-width: 768px) {
+
+    .welcome-screen {
+        padding: 40px 7%;
+    }
+
+    .welcome-bg-logo {
+        width: 75vw;
+        right: -22%;
+        opacity: 0.09;
+    }
+
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+
+    .welcome-screen {
+        padding: 30px 22px;
+    }
+
+    .welcome-simple-content {
+        width: 100%;
+    }
+
+    .welcome-simple-content h1 {
+        font-size: 40px;
+    }
+
+    .welcome-bg-logo {
+        width: 100vw;
+        right: -35%;
+        opacity: 0.07;
+    }
+
+    .welcome-simple-input-row {
+        flex-direction: column;
+    }
+
+    .welcome-simple-submit {
+        width: 100%;
+    }
+
+}
+
+/* Reduced animation preference */
 @media (prefers-reduced-motion: reduce) {
-  .welcome-simple-submit {
-    transition: none;
-  }
+
+    .welcome-simple-submit,
+    .welcome-simple-input-row input {
+        transition: none;
+    }
+
 }
