@@ -1,6 +1,6 @@
-## Acceptance Criteria
+# Acceptance Criteria
 
-# Feature 1: Timed Quiz Examination
+## Feature 1: Timed Quiz Examination
 
 User Story 1: As a user, I want to take a quiz with a time limit based on my difficulty level, so that I can test my programming knowledge within a specific period.
 
@@ -8,7 +8,7 @@ User Story 1: As a user, I want to take a quiz with a time limit based on my dif
 
 - AC1.2: When the timer reaches zero, the system automatically submits the quiz, calculates the score, and counts unanswered questions as incorrect.
 
-# Feature 2: Quiz Examination Lockdown
+## Feature 2: Quiz Examination Lockdown
 
 User Story 2: As a user, I want the quiz to restrict access to other application features while I am taking an examination, so that I can focus on answering the questions.
 
@@ -16,7 +16,7 @@ User Story 2: As a user, I want the quiz to restrict access to other application
 
 - AC2.2: When the system detects that the user switches tabs, leaves the examination, or exits fullscreen, the attempt is interrupted and recorded as an interrupted examination.
 
-# Feature 3: Filtered Quizzes
+## Feature 3: Filtered Quizzes
 
 User Story 3: As a user, I want to take quizzes filtered by programming language and difficulty level, so that I can test my knowledge of specific programming topics.
 
@@ -24,7 +24,7 @@ User Story 3: As a user, I want to take quizzes filtered by programming language
 
 - AC3.2: Submitting a completed quiz displays the total score and correct/incorrect answers, while the result is saved in the user's History.
 
-# Feature 4: Interactive Code Syntax Explanations
+## Feature 4: Interactive Code Syntax Explanations
 
 User Story 4: As a user, I want to click on any part of a code example to see a detailed explanation, so that I can understand the purpose and function of each code element.
 
@@ -33,7 +33,7 @@ User Story 4: As a user, I want to click on any part of a code example to see a 
 - AC4.2: Clicking another code element inside the pop-up updates the explanation to the selected element, while providing Back and Close controls 
 for explanation navigation.
 
-# Feature 5: Improved Welcome Screen and Code Documentation
+## Feature 5: Improved Welcome Screen and Code Documentation
 
 User Story 5: As a user, I want a simple username entry screen and understandable code comments, so that I can easily enter the application and understand how its source code works.
 
