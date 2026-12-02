@@ -1,0 +1,105 @@
+/* History records and basic settings. */
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.filter-tab {
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 0.45rem 0.9rem;
+  background: var(--surface);
+  color: var(--muted);
+}
+.filter-tab.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+/* Vertical list of saved activity records. */
+.history-list {
+  display: grid;
+  gap: 0.75rem;
+}
+/* One expandable record in the History list. */
+.history-entry {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  padding: 1rem;
+}
+.history-entry summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.history-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+/* Extra details shown when a History record is expanded. */
+.history-details {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+}
+.history-details li {
+  margin: 0.6rem 0;
+}
+/* Container for the Settings controls. */
+.settings-card {
+  max-width: 720px;
+}
+/* One setting with its label and control. */
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.setting-row:last-of-type {
+  border-bottom: 0;
+}
+.setting-row span,
+.setting-row label {
+  display: grid;
+  gap: 0.15rem;
+}
+.setting-row small {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+/* Layout for the form that saves a new username. */
+.username-setting {
+  align-items: flex-start;
+}
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Settings Quit action, separated from preference controls. */
+.settings-quit {
+  margin-top: 1.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+}
+.settings-quit h2 {
+  font-size: 1.1rem;
+}
+.settings-quit p {
+  color: var(--muted);
+}
