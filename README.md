@@ -41,4 +41,5 @@ Interactive Coding Library: Provides 270 topic cards across nine programming lan
 
 ## Live Link
 
-- URL: [Add the deployed project URL]
+- VERCEL URL: cdknow.vercel.app
+- GITHUB ACTION URL:  https://userkent.github.io/final-project-IT232026--Quimzon---Hinagdanan-/
