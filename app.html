@@ -104,6 +104,62 @@
         <div class="reference-grid" id="libraryContent"></div>
       </section>
 
+      <!-- Combined Practice & Quiz section: users choose a learning mode here. -->
+      <section class="page-section" id="questionsPage" data-page="questions" hidden>
+        <div class="section-heading"><p class="eyebrow">LEARN BY DOING</p><h1>Practice &amp; Quiz</h1><p>Choose Practice for immediate feedback or Quiz for a scored assessment.</p></div>
+        <label class="field mode-select"><span>Activity</span><select id="questionMode"><option value="practice">Practice</option><option value="quiz">Quiz</option></select></label>
+        <!-- Practice mode gives feedback after each selected answer. -->
+        <div id="practiceMode">
+        <div class="section-heading">
+          <p class="eyebrow">LEARN BY DOING</p>
+          <h1>Practice</h1>
+          <p>Answer short questions and read the explanation after each answer.</p>
+        </div>
+        <div class="setup-card" id="practiceSetup">
+          <label class="field"><span>Programming language</span>
+            <select id="practiceLanguage">
+              <option>JavaScript</option><option>Python</option><option>HTML</option><option>CSS</option>
+              <option>C</option><option>C++</option><option>Java</option><option>SQL</option><option>PHP</option>
+            </select>
+          </label>
+          <label class="field"><span>Topic</span><select id="practiceTopic"><option value="All">All topics</option></select></label>
+          <p class="help-text">Each session uses up to 10 questions. Questions you have already answered are skipped until the available set is used.</p>
+          <button class="btn primary" id="startPracticeBtn" type="button">Start practice</button>
+        </div>
+        <div class="question-area" id="practiceArea" hidden>
+          <div class="question-topline"><span id="practiceProgress">Question 1</span><span id="practiceLanguageLabel"></span></div>
+          <div class="progress-track"><div id="practiceProgressBar"></div></div>
+          <article class="question-card" id="practiceQuestion"></article>
+        </div>
+        <p class="status-message" id="practiceStatus" role="status"></p>
+        </div><!-- close practice mode -->
+
+      <!-- Quiz mode uses a timed examination and submits a complete attempt. -->
+      <div id="quizMode" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+          <h1>Quiz</h1>
+          <p>Choose a language and difficulty. The timed examination requires fullscreen and must be submitted before time expires.</p>
+        </div>
+        <div class="setup-card" id="quizSetup">
+          <label class="field"><span>Programming language</span>
+            <select id="quizLanguage">
+              <option>JavaScript</option><option>Python</option><option>HTML</option><option>CSS</option>
+              <option>C</option><option>C++</option><option>Java</option><option>SQL</option><option>PHP</option>
+            </select>
+          </label>
+          <label class="field"><span>Difficulty</span>
+            <select id="quizDifficulty"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+          </label>
+          <div class="exam-preflight-note"><strong>Timed fullscreen examination</strong><span>Beginner · 10 minutes &nbsp;|&nbsp; Intermediate · 20 minutes &nbsp;|&nbsp; Advanced · 30 minutes</span><small>Leaving fullscreen, switching away, or navigating away may terminate the attempt. The browser cannot block every operating-system shortcut.</small></div>
+          <button class="btn primary" id="startQuizBtn" type="button">Start examination</button>
+        </div>
+        <div id="quizArea" hidden></div>
+        <p class="status-message" id="quizStatus" role="status"></p>
+        </div><!-- close quiz mode -->
+      </section><!-- close combined Practice & Quiz page -->
+
+
 
 </body>
 </html>
