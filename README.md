@@ -5,7 +5,8 @@ CDKNOW is a web-based coding learning application that helps users study program
 ## Problem
 
 Learning programming can be challenging for beginners because code contains different keywords, symbols, variables, and syntax rules. Users may have difficulty understanding what each part of a code example does and may need separate resources for lessons, practice questions, and quizzes.
-Target Users
+
+## Target Users
 
 - Students: Students who are learning programming concepts and need a reference for common syntax and code examples.
 
