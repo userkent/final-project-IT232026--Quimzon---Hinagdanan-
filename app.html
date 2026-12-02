@@ -159,6 +159,21 @@
         </div><!-- close quiz mode -->
       </section><!-- close combined Practice & Quiz page -->
 
+   <!-- HISTORY: filters show all activity, practice only, or quizzes only. -->
+      <section class="page-section" id="historyPage" data-page="history" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">YOUR ACTIVITY</p>
+          <h1>History</h1>
+          <p>Review your completed practice sessions and quizzes.</p>
+        </div>
+        <!-- These buttons filter the saved History list. -->
+        <div class="filter-tabs" role="group" aria-label="Filter history">
+          <button class="filter-tab active" type="button" data-history-filter="All">All History</button>
+          <button class="filter-tab" type="button" data-history-filter="Practice">Practices</button>
+          <button class="filter-tab" type="button" data-history-filter="Quiz">Quizzes</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
 
 
 </body>
