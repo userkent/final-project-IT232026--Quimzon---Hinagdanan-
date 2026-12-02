@@ -175,6 +175,42 @@
         <div id="historyList" class="history-list"></div>
       </section>
 
+        <!-- SETTINGS: only basic preferences. -->
+      <section class="page-section" id="settingsPage" data-page="settings" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">PREFERENCES</p>
+          <h1>Settings</h1>
+          <p>Change how CDKNOW looks and update your username.</p>
+        </div>
+        <!-- Theme, text size, username, and Quit controls. -->
+        <div class="settings-card">
+          <label class="setting-row" for="themeSelect"><span><strong>Theme</strong><small>Choose light, dark, or follow your device.</small></span>
+            <select id="themeSelect"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+          </label>
+          <label class="setting-row" for="textSizeSelect"><span><strong>Text size</strong><small>Adjust the size of website text.</small></span>
+            <select id="textSizeSelect"><option value="14">Small</option><option value="16">Medium</option><option value="18">Large</option></select>
+          </label>
+          <form class="setting-row username-setting" id="usernameForm">
+            <label for="settingsUsername"><strong>Username</strong><small>Change the name shown on the website.</small></label>
+            <div class="inline-form"><input id="settingsUsername" type="text" maxlength="24" required><button class="btn" type="submit">Save username</button></div>
+          </form>
+          <p class="status-message" id="settingsStatus" role="status"></p>
+          <div class="settings-quit"><h2>Quit CDKNOW</h2><p>Return to the username screen. Your saved history and preferences stay in this browser.</p><button class="btn" id="quitBtn" type="button">Quit</button></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">CDKNOW · Coding Library for All · Your saved progress stays in this browser.</footer>
+  </div>
+
+  <!-- The library topic cards open this popup with the full reference content. -->
+  <dialog class="library-dialog" id="libraryDialog"><div class="dialog-heading"><h2 id="libraryDialogTitle">Topic reference</h2><button class="dialog-close" id="closeLibraryDialog" type="button" aria-label="Close topic">×</button></div><div id="libraryDialogContent"></div></dialog>
+
+  <!-- One accessible explanation panel supports nested code-token exploration. -->
+  <dialog class="syntax-dialog" id="syntaxDialog" aria-label="Syntax explanation">
+    <div id="syntaxDialogContent"></div>
+  </dialog>
+
 
 </body>
 </html>
