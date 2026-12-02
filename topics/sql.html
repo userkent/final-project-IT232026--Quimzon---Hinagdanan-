@@ -1,0 +1,391 @@
+<!-- SQL coding references. Content only: no JavaScript functions. -->
+<!-- TOPIC CARD: Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Queries">
+  <p class="topic-label">Queries</p>
+  <h3>SELECT</h3>
+  <p>SELECT chooses which columns or expressions to return. You can use it to show the name and score columns.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="SELECT" data-explain="SELECT chooses which columns or expressions to return. It is commonly used to show the name and score columns." data-explain-kind="Queries" data-language="SQL" data-topic="SELECT" data-explain-purpose="In this SQL example, SELECT is used to show the name and score columns.">SELECT</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT name, score</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show the name and score columns.</p>
+</article>
+<!-- TOPIC CARD: Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Queries">
+  <p class="topic-label">Queries</p>
+  <h3>FROM</h3>
+  <p>FROM identifies the table or source to read. You can use it to read records from the Students table.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="FROM" data-explain="FROM identifies the table or source to read. It is commonly used to read records from the Students table." data-explain-kind="Queries" data-language="SQL" data-topic="FROM" data-explain-purpose="In this SQL example, FROM is used to read records from the students table.">FROM</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>FROM Students</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Read records from the students table.</p>
+</article>
+<!-- TOPIC CARD: Filtering. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Filtering">
+  <p class="topic-label">Filtering</p>
+  <h3>WHERE</h3>
+  <p>WHERE filters rows using a condition. You can use it to show only students with a score above 75.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="WHERE" data-explain="WHERE filters rows using a condition. It is commonly used to show only students with a score above 75." data-explain-kind="Filtering" data-language="SQL" data-topic="WHERE" data-explain-purpose="In this SQL example, WHERE is used to show only students with a score above 75.">WHERE</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>WHERE score &gt; 75</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show only students with a score above 75.</p>
+</article>
+<!-- TOPIC CARD: Sorting. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Sorting">
+  <p class="topic-label">Sorting</p>
+  <h3>ORDER BY</h3>
+  <p>ORDER BY sorts returned rows by one or more expressions. You can use it to list students from highest score to lowest.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="ORDER BY" data-explain="ORDER BY sorts returned rows by one or more expressions. It is commonly used to list students from highest score to lowest." data-explain-kind="Sorting" data-language="SQL" data-topic="ORDER BY" data-explain-purpose="In this SQL example, ORDER BY is used to list students from highest score to lowest.">ORDER BY</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>ORDER BY score DESC</code></pre>
+  <p class="example-note"><strong>Try this:</strong> List students from highest score to lowest.</p>
+</article>
+<!-- TOPIC CARD: Data Changes. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Data Changes">
+  <p class="topic-label">Data Changes</p>
+  <h3>INSERT</h3>
+  <p>INSERT adds new rows to a table. You can use it to add a new student record.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="INSERT" data-explain="INSERT adds new rows to a table. It is commonly used to add a new student record." data-explain-kind="Data Changes" data-language="SQL" data-topic="INSERT" data-explain-purpose="In this SQL example, INSERT is used to add a new student record.">INSERT</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>INSERT INTO Students (name) VALUES (&#x27;Mia&#x27;);</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Add a new student record.</p>
+</article>
+<!-- TOPIC CARD: Data Changes. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Data Changes">
+  <p class="topic-label">Data Changes</p>
+  <h3>UPDATE</h3>
+  <p>UPDATE changes values in existing rows. You can use it to change one student’s score.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="UPDATE" data-explain="UPDATE changes values in existing rows. It is commonly used to change one student’s score." data-explain-kind="Data Changes" data-language="SQL" data-topic="UPDATE" data-explain-purpose="In this SQL example, UPDATE is used to change one student’s score.">UPDATE</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>UPDATE Students SET score = 90 WHERE id = 1;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Change one student’s score.</p>
+</article>
+<!-- TOPIC CARD: Data Changes. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Data Changes">
+  <p class="topic-label">Data Changes</p>
+  <h3>DELETE</h3>
+  <p>DELETE removes rows that match a condition. You can use it to remove one old record by its ID.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="DELETE" data-explain="DELETE removes rows that match a condition. It is commonly used to remove one old record by its ID." data-explain-kind="Data Changes" data-language="SQL" data-topic="DELETE" data-explain-purpose="In this SQL example, DELETE is used to remove one old record by its id.">DELETE</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>DELETE FROM Students WHERE id = 1;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Remove one old record by its id.</p>
+</article>
+<!-- TOPIC CARD: Joins. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Joins">
+  <p class="topic-label">Joins</p>
+  <h3>JOIN</h3>
+  <p>JOIN combines related rows from two tables. You can use it to show each student together with their course name.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="JOIN" data-explain="JOIN combines related rows from two tables. It is commonly used to show each student together with their course name." data-explain-kind="Joins" data-language="SQL" data-topic="JOIN" data-explain-purpose="In this SQL example, JOIN is used to show each student together with their course name.">JOIN</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT * FROM Students JOIN Courses ON Students.course_id = Courses.id;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show each student together with their course name.</p>
+</article>
+<!-- TOPIC CARD: Aggregation. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Aggregation">
+  <p class="topic-label">Aggregation</p>
+  <h3>GROUP BY</h3>
+  <p>GROUP BY groups rows that share values so aggregate functions can be calculated. You can use it to count students in each course.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="GROUP BY" data-explain="GROUP BY groups rows that share values so aggregate functions can be calculated. It is commonly used to count students in each course." data-explain-kind="Aggregation" data-language="SQL" data-topic="GROUP BY" data-explain-purpose="In this SQL example, GROUP BY is used to count students in each course.">GROUP BY</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT course_id, COUNT(*) FROM Students GROUP BY course_id;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Count students in each course.</p>
+</article>
+<!-- TOPIC CARD: Aggregation. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Aggregation">
+  <p class="topic-label">Aggregation</p>
+  <h3>HAVING</h3>
+  <p>HAVING filters grouped results after aggregation. You can use it to show only courses with more than ten students.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="HAVING" data-explain="HAVING filters grouped results after aggregation. It is commonly used to show only courses with more than ten students." data-explain-kind="Aggregation" data-language="SQL" data-topic="HAVING" data-explain-purpose="In this SQL example, HAVING is used to show only courses with more than ten students.">HAVING</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>GROUP BY course_id HAVING COUNT(*) &gt; 10</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show only courses with more than ten students.</p>
+</article>
+<!-- TOPIC CARD: Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Queries">
+  <p class="topic-label">Queries</p>
+  <h3>DISTINCT</h3>
+  <p>DISTINCT removes duplicate result rows. You can use it to list each course ID only once.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="DISTINCT" data-explain="DISTINCT removes duplicate result rows. It is commonly used to list each course ID only once." data-explain-kind="Queries" data-language="SQL" data-topic="DISTINCT" data-explain-purpose="In this SQL example, DISTINCT is used to list each course id only once.">DISTINCT</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT DISTINCT course_id FROM Students;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> List each course id only once.</p>
+</article>
+<!-- TOPIC CARD: Aggregation. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Aggregation">
+  <p class="topic-label">Aggregation</p>
+  <h3>COUNT()</h3>
+  <p>COUNT() counts rows or non-null values. You can use it to count how many students are in a table.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="COUNT()" data-explain="COUNT() counts rows or non-null values. It is commonly used to count how many students are in a table." data-explain-kind="Aggregation" data-language="SQL" data-topic="COUNT()" data-explain-purpose="In this SQL example, COUNT() is used to count how many students are in a table.">COUNT()</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT COUNT(*) FROM Students;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Count how many students are in a table.</p>
+</article>
+<!-- TOPIC CARD: Filtering. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Filtering">
+  <p class="topic-label">Filtering</p>
+  <h3>LIKE</h3>
+  <p>LIKE matches text against a pattern. You can use it to find names that begin with the letter A.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="LIKE" data-explain="LIKE matches text against a pattern. It is commonly used to find names that begin with the letter A." data-explain-kind="Filtering" data-language="SQL" data-topic="LIKE" data-explain-purpose="In this SQL example, LIKE is used to find names that begin with the letter a.">LIKE</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>WHERE name LIKE &#x27;A%&#x27;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Find names that begin with the letter a.</p>
+</article>
+<!-- TOPIC CARD: Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Queries">
+  <p class="topic-label">Queries</p>
+  <h3>LIMIT</h3>
+  <p>LIMIT restricts the number of rows returned in databases that support it. You can use it to show only the first five results.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="LIMIT" data-explain="LIMIT restricts the number of rows returned in databases that support it. It is commonly used to show only the first five results." data-explain-kind="Queries" data-language="SQL" data-topic="LIMIT" data-explain-purpose="In this SQL example, LIMIT is used to show only the first five results.">LIMIT</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT * FROM Students LIMIT 5;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show only the first five results.</p>
+</article>
+<!-- TOPIC CARD: Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Queries">
+  <p class="topic-label">Queries</p>
+  <h3>AS alias</h3>
+  <p>AS alias gives a column or table a temporary query name. You can use it to return a calculated column under a readable label.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="AS alias" data-explain="AS alias gives a column or table a temporary query name. It is commonly used to return a calculated column under a readable label." data-explain-kind="Queries" data-language="SQL" data-topic="AS alias" data-explain-purpose="In this SQL example, AS alias is used to return a calculated column under a readable label.">AS alias</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT score * 2 AS doubled_score FROM Students;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Return a calculated column under a readable label.</p>
+</article>
+<!-- TOPIC CARD: Constraints. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Constraints">
+  <p class="topic-label">Constraints</p>
+  <h3>primary key</h3>
+  <p>primary key uniquely identifies each row in a table. You can use it to ensure each student record has a unique ID.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="primary key" data-explain="primary key uniquely identifies each row in a table. It is commonly used to ensure each student record has a unique ID." data-explain-kind="Constraints" data-language="SQL" data-topic="primary key" data-explain-purpose="In this SQL example, primary key is used to ensure each student record has a unique id.">primary key</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>id INTEGER PRIMARY KEY</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Ensure each student record has a unique id.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>common table expression (CTE)</h3>
+  <p>common table expression (CTE) names a temporary query result that can be referenced by the statement. You can use it to break a long query into a readable named step.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="common table expression (CTE)" data-explain="common table expression (CTE) names a temporary query result that can be referenced by the statement. It is commonly used to break a long query into a readable named step." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="common table expression (CTE)" data-explain-purpose="In this SQL example, common table expression (CTE) is used to break a long query into a readable named step.">common table expression (CTE)</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>WITH Passing AS (SELECT * FROM Students WHERE score &gt;= 75) SELECT * FROM Passing;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Break a long query into a readable named step.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>window function</h3>
+  <p>window function calculates a result across related rows without collapsing them into one group row. You can use it to rank students while keeping each student row visible.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="window function" data-explain="window function calculates a result across related rows without collapsing them into one group row. It is commonly used to rank students while keeping each student row visible." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="window function" data-explain-purpose="In this SQL example, window function is used to rank students while keeping each student row visible.">window function</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT name, RANK() OVER (ORDER BY score DESC) FROM Students;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Rank students while keeping each student row visible.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>OVER()</h3>
+  <p>OVER() defines the window used by a window function. You can use it to apply a ranking function across a selected set of rows.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="OVER()" data-explain="OVER() defines the window used by a window function. It is commonly used to apply a ranking function across a selected set of rows." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="OVER()" data-explain-purpose="In this SQL example, OVER() is used to apply a ranking function across a selected set of rows.">OVER()</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>RANK() OVER (ORDER BY score DESC)</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Apply a ranking function across a selected set of rows.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>PARTITION BY</h3>
+  <p>PARTITION BY divides rows into groups for a window function. You can use it to rank students separately inside each course.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="PARTITION BY" data-explain="PARTITION BY divides rows into groups for a window function. It is commonly used to rank students separately inside each course." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="PARTITION BY" data-explain-purpose="In this SQL example, PARTITION BY is used to rank students separately inside each course.">PARTITION BY</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>RANK() OVER (PARTITION BY course_id ORDER BY score DESC)</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Rank students separately inside each course.</p>
+</article>
+<!-- TOPIC CARD: Performance. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Performance">
+  <p class="topic-label">Performance</p>
+  <h3>index</h3>
+  <p>index helps a database find rows more efficiently for suitable queries. You can use it to speed up frequent lookups by student ID.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="index" data-explain="index helps a database find rows more efficiently for suitable queries. It is commonly used to speed up frequent lookups by student ID." data-explain-kind="Performance" data-language="SQL" data-topic="index" data-explain-purpose="In this SQL example, index is used to speed up frequent lookups by student id.">index</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>CREATE INDEX idx_student_id ON Students(id);</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Speed up frequent lookups by student id.</p>
+</article>
+<!-- TOPIC CARD: Transactions. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Transactions">
+  <p class="topic-label">Transactions</p>
+  <h3>transaction</h3>
+  <p>transaction groups database operations into one unit of work. You can use it to update related records as one logical operation.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="transaction" data-explain="transaction groups database operations into one unit of work. It is commonly used to update related records as one logical operation." data-explain-kind="Transactions" data-language="SQL" data-topic="transaction" data-explain-purpose="In this SQL example, transaction is used to update related records as one logical operation.">transaction</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>BEGIN; UPDATE Accounts SET balance = balance - 10;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Update related records as one logical operation.</p>
+</article>
+<!-- TOPIC CARD: Transactions. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Transactions">
+  <p class="topic-label">Transactions</p>
+  <h3>COMMIT</h3>
+  <p>COMMIT makes the changes in the current transaction permanent. You can use it to save a successful set of database changes.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="COMMIT" data-explain="COMMIT makes the changes in the current transaction permanent. It is commonly used to save a successful set of database changes." data-explain-kind="Transactions" data-language="SQL" data-topic="COMMIT" data-explain-purpose="In this SQL example, COMMIT is used to save a successful set of database changes.">COMMIT</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>COMMIT;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Save a successful set of database changes.</p>
+</article>
+<!-- TOPIC CARD: Transactions. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Transactions">
+  <p class="topic-label">Transactions</p>
+  <h3>ROLLBACK</h3>
+  <p>ROLLBACK undoes uncommitted changes in the current transaction. You can use it to cancel a transaction after an error.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="ROLLBACK" data-explain="ROLLBACK undoes uncommitted changes in the current transaction. It is commonly used to cancel a transaction after an error." data-explain-kind="Transactions" data-language="SQL" data-topic="ROLLBACK" data-explain-purpose="In this SQL example, ROLLBACK is used to cancel a transaction after an error.">ROLLBACK</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>ROLLBACK;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Cancel a transaction after an error.</p>
+</article>
+<!-- TOPIC CARD: Joins. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Joins">
+  <p class="topic-label">Joins</p>
+  <h3>LEFT JOIN</h3>
+  <p>LEFT JOIN keeps every row from the left table and matching rows from the right table. You can use it to show all students even when no course is assigned.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="LEFT JOIN" data-explain="LEFT JOIN keeps every row from the left table and matching rows from the right table. It is commonly used to show all students even when no course is assigned." data-explain-kind="Joins" data-language="SQL" data-topic="LEFT JOIN" data-explain-purpose="In this SQL example, LEFT JOIN is used to show all students even when no course is assigned.">LEFT JOIN</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT * FROM Students LEFT JOIN Courses ON Students.course_id = Courses.id;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Show all students even when no course is assigned.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>subquery</h3>
+  <p>subquery uses one query inside another query. You can use it to compare each score with the average score.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="subquery" data-explain="subquery uses one query inside another query. It is commonly used to compare each score with the average score." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="subquery" data-explain-purpose="In this SQL example, subquery is used to compare each score with the average score.">subquery</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT name FROM Students WHERE score &gt; (SELECT AVG(score) FROM Students);</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Compare each score with the average score.</p>
+</article>
+<!-- TOPIC CARD: Advanced Queries. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Advanced Queries">
+  <p class="topic-label">Advanced Queries</p>
+  <h3>EXISTS</h3>
+  <p>EXISTS tests whether a subquery returns at least one row. You can use it to find students who have at least one submitted quiz.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="EXISTS" data-explain="EXISTS tests whether a subquery returns at least one row. It is commonly used to find students who have at least one submitted quiz." data-explain-kind="Advanced Queries" data-language="SQL" data-topic="EXISTS" data-explain-purpose="In this SQL example, EXISTS is used to find students who have at least one submitted quiz.">EXISTS</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>WHERE EXISTS (SELECT 1 FROM Quizzes WHERE Quizzes.student_id = Students.id)</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Find students who have at least one submitted quiz.</p>
+</article>
+<!-- TOPIC CARD: Set Operations. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Set Operations">
+  <p class="topic-label">Set Operations</p>
+  <h3>UNION ALL</h3>
+  <p>UNION ALL combines result sets and keeps duplicate rows. You can use it to append current and archived records without removing duplicates.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="UNION ALL" data-explain="UNION ALL combines result sets and keeps duplicate rows. It is commonly used to append current and archived records without removing duplicates." data-explain-kind="Set Operations" data-language="SQL" data-topic="UNION ALL" data-explain-purpose="In this SQL example, UNION ALL is used to append current and archived records without removing duplicates.">UNION ALL</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>SELECT name FROM CurrentStudents UNION ALL SELECT name FROM Alumni;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Append current and archived records without removing duplicates.</p>
+</article>
+<!-- TOPIC CARD: Constraints. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Constraints">
+  <p class="topic-label">Constraints</p>
+  <h3>foreign key</h3>
+  <p>foreign key links a column to a key in another table and enforces a relationship. You can use it to ensure a course ID in Students refers to an existing course.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="foreign key" data-explain="foreign key links a column to a key in another table and enforces a relationship. It is commonly used to ensure a course ID in Students refers to an existing course." data-explain-kind="Constraints" data-language="SQL" data-topic="foreign key" data-explain-purpose="In this SQL example, foreign key is used to ensure a course id in students refers to an existing course.">foreign key</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>course_id INTEGER REFERENCES Courses(id)</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Ensure a course id in students refers to an existing course.</p>
+</article>
+<!-- TOPIC CARD: Database Objects. This block contains the short explanation, clickable syntax, and code example. -->
+<article class="topic-card" data-language="SQL" data-topic="Database Objects">
+  <p class="topic-label">Database Objects</p>
+  <h3>trigger</h3>
+  <p>trigger runs a defined database action automatically when a specified event occurs. You can use it to record an audit entry after an update.</p>
+  <div class="syntax-help">
+    <button type="button" class="syntax-token" data-explain-title="trigger" data-explain="trigger runs a defined database action automatically when a specified event occurs. It is commonly used to record an audit entry after an update." data-explain-kind="Database Objects" data-language="SQL" data-topic="trigger" data-explain-purpose="In this SQL example, trigger is used to record an audit entry after an update.">trigger</button>
+    <span>Click the syntax name for an explanation.</span>
+  </div>
+  <h4>Example</h4>
+<pre class="code-block"><code>CREATE TRIGGER log_update AFTER UPDATE ON Students ...;</code></pre>
+  <p class="example-note"><strong>Try this:</strong> Record an audit entry after an update.</p>
+</article>
