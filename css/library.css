@@ -1,0 +1,366 @@
+/* Programming reference cards and clickable syntax tokens. */
+.reference-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+/* Appearance of one topic card. */
+.topic-card {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  padding: 1rem;
+}
+.topic-card h3 {
+  margin: 0.15rem 0 0.6rem;
+}
+.topic-card p {
+  font-size: 0.92rem;
+}
+.topic-label {
+  color: var(--accent);
+  font-size: 0.72rem !important;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.topic-card h4 {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+}
+/* Appearance of code examples and question code. */
+.code-block,
+.question-code {
+  overflow-x: auto;
+  margin-top: 0.5rem;
+  border-radius: 7px;
+  padding: 0.85rem;
+  background: var(--code-bg);
+  color: var(--code-text);
+  font:
+    0.82rem/1.55 "JetBrains Mono",
+    monospace;
+  white-space: pre;
+}
+/* Row containing the clickable syntax help buttons. */
+.syntax-help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+.syntax-help span {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.syntax-token {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 0.15rem 0.4rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font:
+    500 0.82rem "JetBrains Mono",
+    monospace;
+  cursor: pointer;
+}
+.syntax-token:hover {
+  border-color: var(--accent);
+}
+.example-note {
+  margin-top: 0.6rem;
+  font-size: 0.82rem !important;
+}
+/* Popup used to explain a selected syntax item. */
+.syntax-dialog {
+  width: min(480px, calc(100% - 2rem));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.syntax-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+}
+.dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.dialog-close {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+/* Clickable words inside code examples. */
+.code-token {
+  border: 0;
+  border-radius: 2px;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.code-token:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Clickable topic summaries and their expanded dialog. */
+.topic-card {
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.topic-card:hover,
+.topic-card:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+.library-dialog {
+  width: min(760px, calc(100% - 2rem));
+  max-height: 85vh;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.library-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.48);
+}
+.library-dialog .topic-card {
+  border: 0;
+  padding: 0;
+  cursor: auto;
+}
+.library-dialog .topic-card:hover {
+  border-color: transparent;
+}
+
+/* Expanded topic view and the nested, context-aware token explanation panel. */
+.library-dialog {
+  max-height: min(88vh, 900px);
+  overscroll-behavior: contain;
+}
+.topic-expanded {
+  display: grid;
+  gap: 0.9rem;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: auto;
+}
+.topic-expanded:hover {
+  border-color: transparent;
+}
+.topic-expanded h3 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+.topic-expanded .topic-label {
+  margin: 0;
+}
+.topic-explanation-block {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+.topic-explanation-block h4 {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.85rem;
+}
+.topic-explanation-block p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.topic-example-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.topic-example-heading span {
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.topic-expanded .code-block {
+  margin: 0;
+}
+.topic-expanded .syntax-hint {
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+.topic-main-explanation {
+  justify-self: start;
+  padding: 0.5rem 0.75rem;
+}
+/* Popup used to explain a selected syntax item. */
+.syntax-dialog {
+  width: min(680px, calc(100% - 1.5rem));
+  max-height: min(88vh, 880px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+}
+.syntax-dialog::backdrop {
+  background: rgba(2, 10, 6, 0.68);
+  backdrop-filter: blur(5px);
+}
+#syntaxDialogContent {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+.syntax-dialog-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 0;
+}
+.syntax-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 0 0 auto;
+  padding: 0.38rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+.syntax-back-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.syntax-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+.syntax-crumb {
+  overflow: hidden;
+  max-width: 125px;
+  text-overflow: ellipsis;
+}
+.syntax-crumb.is-current {
+  color: var(--accent);
+  font-weight: 700;
+}
+.syntax-crumb-separator {
+  color: var(--muted);
+}
+.syntax-dialog-toolbar .dialog-close {
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+.syntax-detail-heading {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.35rem 0 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.syntax-kind {
+  justify-self: start;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+.syntax-detail-heading h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  overflow-wrap: anywhere;
+}
+.syntax-context {
+  margin: 0;
+  font-size: 0.75rem;
+}
+.syntax-detail-section {
+  display: grid;
+  gap: 0.42rem;
+}
+.syntax-detail-section h3 {
+  margin: 0;
+  font-size: 0.88rem;
+}
+.syntax-detail-section p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.syntax-detail-section .code-block {
+  margin: 0;
+  max-height: 260px;
+}
+.syntax-hint {
+  color: var(--muted);
+  font-size: 0.74rem !important;
+}
+.syntax-dialog .code-token {
+  padding: 0 1px;
+  border-radius: 3px;
+}
+.syntax-dialog .code-token:hover,
+.syntax-dialog .code-token:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.syntax-token.topic-main-explanation {
+  white-space: normal;
+  font-family: Inter, sans-serif;
+  font-size: 0.82rem;
+}
+/* Make the explanation popup fit a phone screen. */
+@media (max-width: 520px) {
+  .syntax-dialog {
+    width: calc(100% - 1rem);
+    max-height: 92vh;
+  }
+  #syntaxDialogContent {
+    padding: 0.9rem;
+  }
+  .syntax-breadcrumb {
+    max-width: 44vw;
+  }
+  .syntax-crumb {
+    max-width: 75px;
+  }
+  .topic-example-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
