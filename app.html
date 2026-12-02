@@ -78,5 +78,32 @@
           </div>
         </div>
       </section>
+
+      
+      <!-- LIBRARY: reference content is loaded from separate language HTML files. -->
+      <section class="page-section" id="libraryPage" data-page="library" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">LEARN</p>
+          <h1>Coding Library</h1>
+          <p>Browse simple explanations and examples for each programming language.</p>
+        </div>
+        <!-- Search and language dropdown used to filter the topic cards. -->
+        <div class="filter-row">
+          <label class="field"><span>Language</span>
+            <select id="libraryLanguage">
+              <option value="All">All languages</option>
+              <option>C</option><option>C++</option><option>Java</option><option>JavaScript</option>
+              <option>Python</option><option>HTML</option><option>CSS</option><option>SQL</option><option>PHP</option>
+            </select>
+          </label>
+          <label class="field search-field"><span>Search topic</span>
+            <input id="librarySearch" type="search" placeholder="Search variables, loops, forms...">
+          </label>
+        </div>
+        <p class="status-message" id="libraryStatus" role="status">Loading coding references...</p>
+        <div class="reference-grid" id="libraryContent"></div>
+      </section>
+
+
 </body>
 </html>
