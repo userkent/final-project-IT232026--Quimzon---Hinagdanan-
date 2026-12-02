@@ -2,8 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CDKNOW is a simple coding library with practice questions and quizzes.">
+  <title>CDKNOW – Coding Library for All</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/library.css">
+  <link rel="stylesheet" href="css/practice-quiz.css">
+  <link rel="stylesheet" href="css/history-settings.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <link rel="icon" type="image/png" href="assets/cdknow-logo.png">
 </head>
 <body>
   
@@ -211,6 +226,14 @@
     <div id="syntaxDialogContent"></div>
   </dialog>
 
-
+  <!-- Scripts load shared helpers first, then each feature module, then app startup. -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/syntax.js" defer></script>
+  <script src="js/library.js" defer></script>
+  <script src="js/practice.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+  <script src="js/history.js" defer></script>
+  <script src="js/settings.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
