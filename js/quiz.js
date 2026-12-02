@@ -70,13 +70,17 @@ const saveActiveQuizAttempt = () => {
 const buildQuizDetails = (quiz, answers = {}) =>
   quiz.questions.map((question) => {
     const selectedId = answers[question.id] || "";
-    const selected = question.answers.find((answer) => answer.id === selectedId);
+    const selected = question.answers.find(
+      (answer) => answer.id === selectedId,
+    );
     const correctAnswer = question.answers.find((answer) => answer.correct);
     return {
       question: question.question,
       selected: selected?.text || "Not answered",
       correctAnswer: correctAnswer?.text || "Unavailable",
-      explanation: question.explanation || "No explanation was provided for this question.",
+      explanation:
+        question.explanation ||
+        "No explanation was provided for this question.",
       correct: Boolean(selected?.correct),
       answered: Boolean(selected),
     };
@@ -121,7 +125,8 @@ const recoverInterruptedQuiz = () => {
     console.warn("CDKNOW could not check a previous quiz attempt.", error);
   }
 
-  if (!saved || !Array.isArray(saved.questions) || !saved.questions.length) return;
+  if (!saved || !Array.isArray(saved.questions) || !saved.questions.length)
+    return;
   const recoveredQuiz = {
     language: saved.language || "Unknown",
     level: saved.level || "Unknown",
@@ -134,7 +139,7 @@ const recoverInterruptedQuiz = () => {
     "Interrupted",
     "The page was reloaded or closed while the examination was active.",
   );
-}
+};
 
 // Locks or unlocks the rest of the website while an exam is active.
 const setExamLock = (locked) => {
@@ -180,7 +185,8 @@ const setExamLock = (locked) => {
 };
 
 // Returns true while a quiz is starting or an attempt is still active.
-const isQuizExamActive = () => Boolean((quizStarting || currentQuiz) && !quizFinishing);
+const isQuizExamActive = () =>
+  Boolean((quizStarting || currentQuiz) && !quizFinishing);
 
 // Global navigation and action guard. Scrolling and controls inside quizArea
 // remain available; every other in-app click is ignored during an exam.
@@ -205,7 +211,10 @@ const preventExamShortcuts = (event) => {
   if (!blocked) return;
   event.preventDefault();
   event.stopImmediatePropagation();
-  finishQuiz("Interrupted", "A browser navigation or reload shortcut was attempted.");
+  finishQuiz(
+    "Interrupted",
+    "A browser navigation or reload shortcut was attempted.",
+  );
 };
 
 // Starts listening for tab hiding, focus loss, and fullscreen exit.
@@ -214,7 +223,10 @@ const attachQuizViolationDetection = () => {
 
   const onVisibilityChange = () => {
     if (isQuizExamActive() && document.hidden) {
-      finishQuiz("Interrupted", "The examination page became hidden or the user switched tabs/apps.");
+      finishQuiz(
+        "Interrupted",
+        "The examination page became hidden or the user switched tabs/apps.",
+      );
     }
   };
   const onFullscreenChange = () => {
@@ -224,7 +236,10 @@ const attachQuizViolationDetection = () => {
   };
   const onWindowBlur = () => {
     if (isQuizExamActive() && document.fullscreenElement) {
-      finishQuiz("Interrupted", "The examination window lost focus. This can occur when switching to another application.");
+      finishQuiz(
+        "Interrupted",
+        "The examination window lost focus. This can occur when switching to another application.",
+      );
     }
   };
   const onBeforeUnload = (event) => {
@@ -234,13 +249,20 @@ const attachQuizViolationDetection = () => {
   };
   const onPageHide = () => {
     if (isQuizExamActive()) {
-      finishQuiz("Interrupted", "The examination page was closed or navigated away from.", { render: false, exitFullscreen: false });
+      finishQuiz(
+        "Interrupted",
+        "The examination page was closed or navigated away from.",
+        { render: false, exitFullscreen: false },
+      );
     }
   };
   const onPopState = () => {
     if (!isQuizExamActive()) return;
     history.pushState({ cdknowExam: true }, "", location.href);
-    finishQuiz("Interrupted", "Browser Back navigation was attempted during the examination.");
+    finishQuiz(
+      "Interrupted",
+      "Browser Back navigation was attempted during the examination.",
+    );
   };
   examFocusHandler = (event) => {
     if (!isQuizExamActive() || event.target.closest?.("#quizArea")) return;
@@ -280,7 +302,8 @@ const detachQuizViolationDetection = () => {
   window.removeEventListener("popstate", h.onPopState);
   document.removeEventListener("keydown", preventExamShortcuts, true);
   document.removeEventListener("click", guardExamInteractions, true);
-  if (examFocusHandler) document.removeEventListener("focusin", examFocusHandler, true);
+  if (examFocusHandler)
+    document.removeEventListener("focusin", examFocusHandler, true);
   examFocusHandler = null;
   quizViolationHandlers = null;
 };
@@ -303,7 +326,8 @@ const updateQuizProgress = () => {
   }
   const validation = document.getElementById("quizValidation");
   if (validation && answered === total) {
-    validation.textContent = "All questions answered. You may submit your examination.";
+    validation.textContent =
+      "All questions answered. You may submit your examination.";
     validation.classList.remove("error");
   } else if (validation) {
     validation.textContent = `${total - answered} question(s) still need an answer.`;
@@ -318,7 +342,10 @@ const updateQuizTimer = () => {
   const timer = document.getElementById("quizTimer");
   if (timer) {
     timer.textContent = formatCountdown(remaining);
-    timer.classList.toggle("timer-warning", remaining <= 60_000 && remaining > 0);
+    timer.classList.toggle(
+      "timer-warning",
+      remaining <= 60_000 && remaining > 0,
+    );
     timer.classList.toggle("timer-expired", remaining <= 0);
   }
   if (remaining <= 0) {
@@ -363,7 +390,10 @@ const startQuiz = async () => {
     try {
       if (navigator.keyboard?.lock) await navigator.keyboard.lock(["Escape"]);
     } catch (keyboardError) {
-      console.info("Optional keyboard lock is unavailable in this browser.", keyboardError);
+      console.info(
+        "Optional keyboard lock is unavailable in this browser.",
+        keyboardError,
+      );
     }
 
     // Activate the exam guard during question loading too, so the user cannot
@@ -385,13 +415,18 @@ const startQuiz = async () => {
 
     // If only the tail of a previous cycle remains, begin a fresh cycle so
     // every exam still contains the full required 10/20/30 questions.
-    if (questions.length < requestedCount && filtered.length >= requestedCount) {
+    if (
+      questions.length < requestedCount &&
+      filtered.length >= requestedCount
+    ) {
       appData.usedQuestions[poolKey] = [];
       saveData();
       questions = getUnusedQuestions(filtered, poolKey, requestedCount);
     }
     if (questions.length !== requestedCount) {
-      throw new Error(`The question bank needs at least ${requestedCount} questions for ${level}.`);
+      throw new Error(
+        `The question bank needs at least ${requestedCount} questions for ${level}.`,
+      );
     }
 
     markQuestionsUsed(questions, poolKey);
@@ -414,12 +449,25 @@ const startQuiz = async () => {
     quizStartCancelled = false;
     detachQuizViolationDetection();
     setExamLock(false);
-    try { navigator.keyboard?.unlock?.(); } catch (keyboardError) { /* optional browser feature */ }
-    status.textContent = error.message || "The examination could not start. Try again.";
+    try {
+      navigator.keyboard?.unlock?.();
+    } catch (keyboardError) {
+      /* optional browser feature */
+    }
+    status.textContent =
+      error.message || "The examination could not start. Try again.";
     status.classList.add("error");
     console.error(error);
-    if ((enteredFullscreenHere || document.fullscreenElement) && document.fullscreenElement && document.exitFullscreen) {
-      try { await document.exitFullscreen(); } catch (exitError) { console.warn(exitError); }
+    if (
+      (enteredFullscreenHere || document.fullscreenElement) &&
+      document.fullscreenElement &&
+      document.exitFullscreen
+    ) {
+      try {
+        await document.exitFullscreen();
+      } catch (exitError) {
+        console.warn(exitError);
+      }
     }
   } finally {
     startButton.disabled = false;
@@ -436,12 +484,14 @@ const renderQuiz = () => {
         ? `<pre class="question-code"><code>${escapeHTML(question.code)}</code></pre>`
         : "";
       const options = choices
-        .map((choice) => `
+        .map(
+          (choice) => `
           <label class="quiz-option">
             <input type="radio" name="${escapeHTML(question.id)}" value="${escapeHTML(choice.id)}">
             <span>${escapeHTML(choice.text)}</span>
           </label>
-        `)
+        `,
+        )
         .join("");
 
       return `
@@ -459,7 +509,10 @@ const renderQuiz = () => {
   const area = document.getElementById("quizArea");
   area.hidden = false;
   area.tabIndex = -1;
-  area.setAttribute("aria-label", "Active examination. Use Tab to move between answer choices and Submit.");
+  area.setAttribute(
+    "aria-label",
+    "Active examination. Use Tab to move between answer choices and Submit.",
+  );
   area.innerHTML = `
     <section class="exam-shell" aria-label="Active examination">
       <header class="exam-header">
@@ -507,8 +560,11 @@ const submitQuiz = (event) => {
       validation.textContent = `Please answer all questions. ${unanswered} question(s) still need an answer.`;
       validation.classList.add("error");
     }
-    const firstMissing = currentQuiz.questions.find((question) => !answers[question.id]);
-    document.querySelector(`[data-question-id="${CSS.escape(firstMissing.id)}"]`)
+    const firstMissing = currentQuiz.questions.find(
+      (question) => !answers[question.id],
+    );
+    document
+      .querySelector(`[data-question-id="${CSS.escape(firstMissing.id)}"]`)
       ?.scrollIntoView({ behavior: "smooth", block: "center" });
     return;
   }
@@ -524,14 +580,26 @@ const finishQuiz = (status, reason = "", options = {}) => {
     quizStartCancelled = true;
     detachQuizViolationDetection();
     setExamLock(false);
-    try { navigator.keyboard?.unlock?.(); } catch (keyboardError) { /* optional browser feature */ }
+    try {
+      navigator.keyboard?.unlock?.();
+    } catch (keyboardError) {
+      /* optional browser feature */
+    }
     const statusElement = document.getElementById("quizStatus");
     if (statusElement) {
       statusElement.textContent = `Examination start cancelled: ${reason}`;
       statusElement.classList.add("error");
     }
-    if (document.fullscreenElement && document.exitFullscreen && options.exitFullscreen !== false) {
-      document.exitFullscreen().catch((error) => console.warn("Could not exit fullscreen after cancellation.", error));
+    if (
+      document.fullscreenElement &&
+      document.exitFullscreen &&
+      options.exitFullscreen !== false
+    ) {
+      document
+        .exitFullscreen()
+        .catch((error) =>
+          console.warn("Could not exit fullscreen after cancellation.", error),
+        );
     }
     return;
   }
@@ -542,9 +610,17 @@ const finishQuiz = (status, reason = "", options = {}) => {
   if (quizTimerId) window.clearInterval(quizTimerId);
   quizTimerId = null;
   detachQuizViolationDetection();
-  try { navigator.keyboard?.unlock?.(); } catch (keyboardError) { /* optional browser feature */ }
+  try {
+    navigator.keyboard?.unlock?.();
+  } catch (keyboardError) {
+    /* optional browser feature */
+  }
   setExamLock(false);
-  try { sessionStorage.removeItem(ACTIVE_QUIZ_KEY); } catch (error) { /* ignore blocked storage */ }
+  try {
+    sessionStorage.removeItem(ACTIVE_QUIZ_KEY);
+  } catch (error) {
+    /* ignore blocked storage */
+  }
 
   const result = recordQuizAttempt(quiz, answers, status, reason);
   currentQuiz = null;
@@ -553,15 +629,24 @@ const finishQuiz = (status, reason = "", options = {}) => {
   quizStartCancelled = false;
 
   if (options.render !== false) renderQuizResult(result, status, reason);
-  if (options.exitFullscreen !== false && document.fullscreenElement && document.exitFullscreen) {
-    document.exitFullscreen().catch((error) => console.warn("Could not exit fullscreen after the quiz.", error));
+  if (
+    options.exitFullscreen !== false &&
+    document.fullscreenElement &&
+    document.exitFullscreen
+  ) {
+    document
+      .exitFullscreen()
+      .catch((error) =>
+        console.warn("Could not exit fullscreen after the quiz.", error),
+      );
   }
 };
 
 // Displays the score, result status, and answer review.
 const renderQuizResult = (result, status, reason) => {
   const rows = result.details
-    .map((item, index) => `
+    .map(
+      (item, index) => `
       <li class="result-row">
         <strong>${index + 1}. ${escapeHTML(item.question)}</strong>
         <p class="${item.correct ? "result-correct" : "result-incorrect"}">${item.correct ? "Correct" : "Incorrect"}</p>
@@ -569,19 +654,22 @@ const renderQuizResult = (result, status, reason) => {
         <p>Correct answer: ${escapeHTML(item.correctAnswer)}</p>
         <p>${escapeHTML(item.explanation)}</p>
       </li>
-    `)
+    `,
+    )
     .join("");
 
-  const title = status === "Completed"
-    ? "QUIZ COMPLETED"
-    : status === "Timed Out"
-      ? "TIME EXPIRED · AUTOMATIC SUBMISSION"
-      : "EXAMINATION INTERRUPTED";
-  const statusText = status === "Completed"
-    ? "Your completed quiz has been saved in History."
-    : status === "Timed Out"
-      ? "Time ran out. Your selected answers were submitted automatically."
-      : "This attempt was terminated and recorded as interrupted.";
+  const title =
+    status === "Completed"
+      ? "QUIZ COMPLETED"
+      : status === "Timed Out"
+        ? "TIME EXPIRED · AUTOMATIC SUBMISSION"
+        : "EXAMINATION INTERRUPTED";
+  const statusText =
+    status === "Completed"
+      ? "Your completed quiz has been saved in History."
+      : status === "Timed Out"
+        ? "Time ran out. Your selected answers were submitted automatically."
+        : "This attempt was terminated and recorded as interrupted.";
   const reasonMarkup = reason
     ? `<p class="exam-result-reason">${escapeHTML(reason)}</p>`
     : "";
@@ -613,7 +701,8 @@ const resetQuiz = () => {
   quizDeadline = null;
   document.getElementById("quizArea").hidden = true;
   document.getElementById("quizSetup").hidden = false;
-  document.getElementById("quizStatus").textContent = "Choose a language and difficulty to begin.";
+  document.getElementById("quizStatus").textContent =
+    "Choose a language and difficulty to begin.";
 };
 
 // Connects the Quiz buttons and checks for an unfinished saved attempt.
