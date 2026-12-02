@@ -1,162 +1,140 @@
-/* ==========================================================
-   APP: router, button actions, quiz logic, start-up
-   ========================================================== */
-
-/* ---------- Home page typing animation ---------- */
-let typingTimer;
-function startTyping() {
-  const el = $('#type');
-  if (!el) return;
-  const text = '// Welcome to CDKNOW\nconst goal = "learn to code";\n\nfunction study(topic) {\n  return `Practice ${topic}`;\n}\n\nconsole.log(study(goal));';
-
-  if (matchMedia('(prefers-reduced-motion:reduce)').matches) { el.textContent = text; return; }
-
-  let i = 0;
-  clearInterval(typingTimer);
-  typingTimer = setInterval(() => {
-    if (!document.body.contains(el)) { clearInterval(typingTimer); return; }
-    el.innerHTML = esc(text.slice(0, ++i)) + '<span class="cur"></span>';
-    if (i >= text.length) clearInterval(typingTimer);
-  }, 45);
-}
-
-/* ---------- Router (uses the #hash in the URL) ---------- */
-const currentPage = () => {
-  const name = (location.hash || '#home').slice(1);
-  return views[name] ? name : 'home';
+// FILE PURPOSE: Main application controller: handles the username screen, page navigation, and startup.
+// Start CDKNOW, manage the first-visit username screen, and switch page sections.
+const pageTitles = {
+  home: "Home",
+  library: "Coding Library",
+  questions: "Practice & Quiz",
+  history: "History",
+  settings: "Settings",
 };
 
-// Full page change: render + update nav + scroll to top
-function route() {
-  const page = currentPage();
-  const app = $('#app');
-  app.className = 'view';
-  app.innerHTML = views[page]();
-  void app.offsetWidth; // restart the fade-in animation
+// Shows one application page and updates the active navigation link.
+const showPage = (pageName) => {
+  // An active examination owns the screen until it is submitted or interrupted.
+  if (typeof isQuizExamActive === "function" && isQuizExamActive())
+    return false;
 
-  document.querySelectorAll('#nav a').forEach(a => {
-    const active = a.getAttribute('href') === '#' + page;
-    a.classList.toggle('on', active);
-    active ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  const page = pageTitles[pageName] ? pageName : "home";
+  document.querySelectorAll("[data-page]").forEach((section) => {
+    section.hidden = section.dataset.page !== page;
+  });
+  document.querySelectorAll("[data-page-link]").forEach((link) => {
+    const active = link.dataset.pageLink === page;
+    link.classList.toggle("active", active);
+    if (link.closest("nav")) {
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    }
+  });
+  document.title = `CDKNOW – ${pageTitles[page]}`;
+  history.replaceState(null, "", `#${page}`);
+
+  if (page === "history") renderHistory();
+  if (page === "home") renderHomeStats();
+  if (page === "library" && !libraryLoaded) loadLibrary();
+  window.scrollTo(0, 0);
+  return true;
+};
+
+// Calculate simple Home statistics from saved activity history.
+const renderHomeStats = () => {
+  const records = appData.history || [];
+  const practices = records.filter((item) => item.type === "Practice");
+  const quizzes = records.filter((item) => item.type === "Quiz");
+  const scoredRecords = records.filter((item) => item.status !== "Interrupted");
+  const average = scoredRecords.length
+    ? Math.round(
+        scoredRecords.reduce(
+          (sum, item) => sum + (Number(item.percent) || 0),
+          0,
+        ) / scoredRecords.length,
+      )
+    : 0;
+  document.getElementById("statActivities").textContent = records.length;
+  document.getElementById("statPractices").textContent = practices.length;
+  document.getElementById("statQuizzes").textContent = quizzes.length;
+  document.getElementById("statAverage").textContent = `${average}%`;
+};
+
+// Hides the username screen and opens the main CDKNOW application.
+const openWebsite = () => {
+  document.getElementById("welcomeScreen").hidden = true;
+  document.getElementById("siteShell").hidden = false;
+  updateUsernameText();
+  const requestedPage = location.hash.replace("#", "") || "home";
+  showPage(requestedPage);
+};
+
+// Connects the page buttons and forms, then starts the application modules.
+const initApp = () => {
+  const welcomeScreen = document.getElementById("welcomeScreen");
+  const siteShell = document.getElementById("siteShell");
+  const welcomeForm = document.getElementById("welcomeForm");
+
+  if (welcomeForm) {
+    welcomeForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const username = document.getElementById("welcomeName").value.trim();
+      const status = document.getElementById("welcomeStatus");
+      if (!username) {
+        if (status) status.textContent = "Enter a username to continue.";
+        document.getElementById("welcomeName").focus();
+        return;
+      }
+
+      appData.username = username.slice(0, 24);
+      saveData();
+
+      // app.html is the standalone welcome entry; the main app lives in index.html.
+      if (!document.getElementById("homePage")) {
+        window.location.href = "index.html#home";
+        return;
+      }
+      openWebsite();
+    });
+  }
+
+  // app.html contains only the username screen, so it needs no app modules.
+  if (!document.getElementById("homePage")) {
+    if (welcomeScreen) welcomeScreen.hidden = false;
+    if (siteShell) siteShell.hidden = true;
+    document.getElementById("welcomeName")?.focus();
+    return;
+  }
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("[data-page-link]");
+    if (!link) return;
+    event.preventDefault();
+    if (typeof isQuizExamActive === "function" && isQuizExamActive()) return;
+    showPage(link.dataset.pageLink);
   });
 
-  if (page === 'home') startTyping();
-  scrollTo(0, 0);
-}
+  initLibrary();
+  initPractice();
+  initQuiz();
 
-// Re-render the current page without scrolling or animation
-function redraw() {
-  $('#app').innerHTML = views[currentPage()]();
-}
+  const modeSelect = document.getElementById("questionMode");
+  modeSelect.addEventListener("change", () => {
+    if (typeof isQuizExamActive === "function" && isQuizExamActive()) {
+      modeSelect.value = "quiz";
+      return;
+    }
+    document.getElementById("practiceMode").hidden =
+      modeSelect.value !== "practice";
+    document.getElementById("quizMode").hidden = modeSelect.value !== "quiz";
+  });
 
-/* ---------- Quiz logic ---------- */
-function startQuiz() {
-  const lang = quiz ? quiz.lang : quizSetup.lang;
-  const level = quiz ? quiz.level : quizSetup.level;
-  const list = QUIZ_BANK.filter(q => q.lang === lang && q.level === level).sort(() => Math.random() - 0.5);
-  quiz = { lang, level, list, i: 0, score: 0 };
-  redraw();
-}
+  initHistory();
+  initSettings();
 
-function answerQuestion(choice) {
-  const q = quiz.list[quiz.i];
-  const buttons = [...document.querySelectorAll('.opt')];
-  const feedback = $('#qf');
-
-  buttons.forEach((b, j) => { b.disabled = true; if (j === q.answer) b.classList.add('ok'); });
-
-  if (choice === q.answer) {
-    quiz.score++;
-    feedback.className = 'fb ok';
-    feedback.textContent = 'Correct!';
+  if (appData.username) {
+    openWebsite();
   } else {
-    buttons[choice].classList.add('bad');
-    feedback.className = 'fb bad';
-    feedback.textContent = 'Not quite. The right answer is highlighted.';
-  }
-
-  const last = quiz.i + 1 >= quiz.list.length;
-  feedback.insertAdjacentHTML('afterend',
-    `<button class="btn p s" id="nx" data-act="next" style="margin-top:.8rem">${last ? 'See result' : 'Next question'}</button>`);
-  $('#nx').focus();
-}
-
-function nextQuestion() {
-  quiz.i++;
-  if (quiz.i >= quiz.list.length) {
-    const pct = Math.round(quiz.score / quiz.list.length * 100);
-    addHistory('Quiz', `${quiz.lang} (${quiz.level}): ${quiz.score}/${quiz.list.length}`, pct);
-  }
-  redraw();
-}
-
-/* ---------- Button actions (data-act="...") ---------- */
-const actions = {
-  // Library
-  lib(v) { libraryFilter.lang = v; redraw(); },
-
-  // Coding area
-  plang(v) { keepDraft(); state.lang = v; saveState(); redraw(); },
-  pick(v) { keepDraft(); currentChallengeId = v; redraw(); },
-  rst() { codeDrafts[currentChallengeId] = findChallenge().starter; redraw(); },
-  sol() { $('#ed').value = findChallenge().solution; keepDraft(); showOutput('Solution loaded. Read it and try to explain each line.'); },
-  run: runCode,
-  check: checkCode,
-
-  // Quiz
-  ql(v) { quizSetup.lang = v; redraw(); },
-  qv(v) { quizSetup.level = v; redraw(); },
-  qstart: startQuiz,
-  qnew() { quiz = null; redraw(); },
-  ans(v) { answerQuestion(+v); },
-  next: nextQuestion,
-
-  // Profile + settings
-  name(v, button) { state.name = $('#nm').value.trim() || 'Learner'; saveState(); button.textContent = 'Saved ✓'; },
-  theme(v) { state.theme = v; saveState(); applySettings(); redraw(); },
-  size(v) { state.size = +v; saveState(); applySettings(); redraw(); },
-  reset() {
-    if (!confirm('Reset all progress and settings?')) return;
-    resetState();
-    libraryFilter.lang = 'All';
-    applySettings();
-    redraw();
+    welcomeScreen.hidden = false;
+    siteShell.hidden = true;
+    document.getElementById("welcomeName").focus();
   }
 };
 
-/* ---------- Event listeners ---------- */
-document.addEventListener('click', e => {
-  const button = e.target.closest('[data-act]');
-  if (button && actions[button.dataset.act]) actions[button.dataset.act](button.dataset.v, button);
-});
-
-// Live library search
-document.addEventListener('input', e => {
-  if (e.target.id === 'q') {
-    libraryFilter.query = e.target.value;
-    $('#libres').innerHTML = libraryCards(filteredLibrary());
-  }
-});
-
-// Dropdowns
-document.addEventListener('change', e => {
-  if (e.target.id === 'lv') { libraryFilter.level = e.target.value; redraw(); }
-  if (e.target.id === 'fl') { state.lang = e.target.value; libraryFilter.lang = state.lang; saveState(); }
-});
-
-// Code editor: Tab inserts spaces, Esc lets Tab leave the editor
-document.addEventListener('keydown', e => {
-  if (e.target.id !== 'ed') return;
-  const editor = e.target;
-  if (e.key === 'Escape') editor.dataset.free = '1';
-  else if (e.key === 'Tab' && !e.shiftKey && !editor.dataset.free) {
-    e.preventDefault();
-    editor.setRangeText('  ', editor.selectionStart, editor.selectionEnd, 'end');
-  }
-});
-document.addEventListener('focusout', e => { if (e.target.id === 'ed') delete e.target.dataset.free; });
-
-/* ---------- Start ---------- */
-addEventListener('hashchange', route);
-applySettings();
-route();
+document.addEventListener("DOMContentLoaded", initApp, { once: true });
