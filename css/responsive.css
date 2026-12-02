@@ -1,0 +1,54 @@
+/* Small-screen layout adjustments. */
+@media (max-width: 760px) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .main-nav {
+    width: 100%;
+    padding-bottom: 0.2rem;
+  }
+  .page-container {
+    padding-top: 1.5rem;
+  }
+  .home-links {
+    grid-template-columns: 1fr;
+  }
+  .setting-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .setting-row select {
+    width: 100%;
+  }
+  .inline-form {
+    width: 100%;
+  }
+  .inline-form input {
+    flex: 1 1 180px;
+  }
+}
+/* Turn off animations for users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Make Home statistics and Library dialogs fit smaller phones. */
+@media (max-width: 650px) {
+  .home-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .library-dialog {
+    padding: 1rem;
+  }
+  .mode-select {
+    margin-bottom: 1rem;
+  }
+}

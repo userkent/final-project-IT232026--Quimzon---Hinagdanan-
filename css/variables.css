@@ -1,0 +1,50 @@
+/* Shared colors and sizes for both themes. */
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --soft: #f6f7f6;
+  --text: #171a18;
+  --muted: #66706a;
+  --border: #e2e7e3;
+  --accent: #1d6b43;
+  --accent-soft: #eaf4ed;
+  --success: #187346;
+  --danger: #b3261e;
+  --code-bg: #f5f6f5;
+  --code-text: #172019;
+  --shadow: 0 12px 30px rgba(15, 30, 20, 0.08);
+}
+/* Use dark colors automatically when the device prefers dark mode. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #101512;
+    --surface: #171f1a;
+    --soft: #202a23;
+    --text: #edf4ef;
+    --muted: #a5b2a9;
+    --border: #344239;
+    --accent: #83c79b;
+    --accent-soft: #23392b;
+    --success: #83d6a0;
+    --danger: #ff8f86;
+    --code-bg: #111a14;
+    --code-text: #e5f1e8;
+    --shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  }
+}
+/* Colors used when the user chooses dark mode in Settings. */
+:root[data-theme="dark"] {
+  --bg: #101512;
+  --surface: #171f1a;
+  --soft: #202a23;
+  --text: #edf4ef;
+  --muted: #a5b2a9;
+  --border: #344239;
+  --accent: #83c79b;
+  --accent-soft: #23392b;
+  --success: #83d6a0;
+  --danger: #ff8f86;
+  --code-bg: #111a14;
+  --code-text: #e5f1e8;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
