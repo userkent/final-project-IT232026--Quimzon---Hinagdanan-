@@ -16,39 +16,67 @@
   <link rel="icon" type="image/png" href="assets/cdknow-logo.png">
 </head>
 <body class="welcome-page">
-  <!-- First page: logo, username field, and Enter button only. -->
-  <section class="welcome-screen" id="welcomeScreen" aria-label="CDKNOW username entry">
-    <main class="welcome-simple-content">
-      <!-- The existing logo is displayed above the username form. -->
-      <div class="welcome-simple-brand">
-        <img src="assets/cdknow-logo.png" alt="CDKNOW logo" class="welcome-simple-logo">
-        <span>CDKNOW</span>
-      </div>
+  
+   <main class="welcome-screen">
 
-      <!-- Entering a username saves it and opens index.html. -->
-      <form class="welcome-simple-form" id="welcomeForm">
-        <label for="welcomeName">Enter your username</label>
-        <div class="welcome-simple-input-row">
-          <input
-            id="welcomeName"
-            name="username"
-            type="text"
-            maxlength="24"
-            autocomplete="nickname"
-            required
-            placeholder="Username"
-            aria-describedby="welcomeStatus"
-          >
-          <button class="welcome-simple-submit" type="submit">Enter</button>
-        </div>
-        <!-- The app displays a short error here if the field is empty. -->
-        <p class="welcome-simple-status" id="welcomeStatus" role="status" aria-live="polite"></p>
-      </form>
+        <!-- Large background logo watermark -->
+        <div class="welcome-bg-logo" aria-hidden="true"></div>
+
+        <!-- Username entry form -->
+        <section class="welcome-simple-content">
+
+            <p class="welcome-brand-name"><strong>CD</strong>KNOW</p>
+
+            <h1>Welcome</h1>
+            <p class="welcome-description">
+                Enter your username to continue.
+            </p>
+
+            <form id="welcomeForm" class="welcome-simple-form">
+
+                <label for="welcomeName">Enter your username</label>
+
+                <div class="welcome-simple-input-row">
+
+                    <input
+                        type="text"
+                        id="welcomeName"
+                        name="username"
+                        placeholder="Your username..."
+                        maxlength="24"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <button
+                        type="submit"
+                        class="welcome-simple-submit"
+                    >
+                        Enter →
+                    </button>
+
+                </div>
+
+                <p
+                    id="welcomeStatus"
+                    class="welcome-simple-status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </section>
+
     </main>
-  </section>
 
-  <!-- Shared helpers load saved data; app.js handles the form submission. -->
+  <!-- Scripts load shared helpers first, then each feature module, then app startup. -->
   <script src="js/utils.js" defer></script>
+  <script src="js/syntax.js" defer></script>
+  <script src="js/library.js" defer></script>
+  <script src="js/practice.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+  <script src="js/history.js" defer></script>
+  <script src="js/settings.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>

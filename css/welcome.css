@@ -1,0 +1,175 @@
+/*
+  WELCOME SCREEN
+  Styles the simple username-entry page.
+  Keeps the logo and username form aligned to the left.
+*/
+
+/* Hide the welcome screen when the main application is open. */
+.welcome-screen[hidden] {
+  display: none !important;
+}
+
+/* Main welcome page background and layout. */
+.welcome-screen {
+  display: block;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 32px clamp(24px, 8vw, 120px);
+  background: #07140f;
+  color: #effaf2;
+  font-family: Inter, system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+/* Container for the logo and username form. */
+.welcome-simple-content {
+  width: min(100%, 470px);
+  margin-top: clamp(64px, 17vh, 170px);
+}
+
+/* Logo and CDKNOW name arrangement. */
+.welcome-simple-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 38px;
+  color: #ecf8ef;
+  font-size: 1.35rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+
+/* Logo dimensions and appearance. */
+.welcome-simple-logo {
+  display: block;
+  width: 112px;
+  height: 82px;
+  padding: 7px;
+  border-radius: 12px;
+  background: #eaf5ed;
+  object-fit: contain;
+}
+
+/* Username form layout. */
+.welcome-simple-form {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Username label. */
+.welcome-simple-form label {
+  color: #e5f4e9;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+/* Places the input and Enter button beside each other. */
+.welcome-simple-input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 9px;
+}
+
+/* Username input field. */
+.welcome-simple-input-row input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #315a40;
+  border-radius: 8px;
+  background: #10241a;
+  color: #f0faf3;
+  font: inherit;
+}
+
+/* Placeholder text inside the input. */
+.welcome-simple-input-row input::placeholder {
+  color: #88a391;
+}
+
+/* Input appearance when selected. */
+.welcome-simple-input-row input:focus-visible {
+  border-color: #5bd58a;
+  outline: 2px solid rgba(91, 213, 138, 0.25);
+  outline-offset: 2px;
+}
+
+/* Enter button styling. */
+.welcome-simple-submit {
+  min-width: 92px;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid #51ce80;
+  border-radius: 8px;
+  background: #36bd70;
+  color: #07140f;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+/* Button hover effect. */
+.welcome-simple-submit:hover {
+  background: #58d98c;
+  transform: translateY(-1px);
+}
+
+/* Button click effect. */
+.welcome-simple-submit:active {
+  transform: translateY(0);
+}
+
+/* Keyboard focus indicator for the button. */
+.welcome-simple-submit:focus-visible {
+  outline: 3px solid rgba(129, 230, 160, 0.55);
+  outline-offset: 3px;
+}
+
+/* Username validation message. */
+.welcome-simple-status {
+  min-height: 1.2em;
+  margin: 0;
+  color: #f0a49d;
+  font-size: 0.82rem;
+}
+
+/* Responsive layout for mobile screens. */
+@media (max-width: 480px) {
+  .welcome-screen {
+    padding: 24px 20px;
+  }
+
+  .welcome-simple-content {
+    margin-top: 12vh;
+  }
+
+  .welcome-simple-brand {
+    gap: 12px;
+    margin-bottom: 30px;
+    font-size: 1.15rem;
+  }
+
+  .welcome-simple-logo {
+    width: 96px;
+    height: 72px;
+  }
+
+  /* Stack input and button vertically on mobile. */
+  .welcome-simple-input-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .welcome-simple-submit {
+    width: 100%;
+  }
+}
+
+/* Disable button animations for users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .welcome-simple-submit {
+    transition: none;
+  }
+}
