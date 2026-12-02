@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07140f">
+  <meta name="description" content="Enter your username to open CDKNOW, the Coding Library for All.">
+  <title>Welcome to CDKNOW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <link rel="icon" type="image/png" href="assets/cdknow-logo.png">
+</head>
+<body class="welcome-page">
+  <!-- First page: logo, username field, and Enter button only. -->
+  <section class="welcome-screen" id="welcomeScreen" aria-label="CDKNOW username entry">
+    <main class="welcome-simple-content">
+      <!-- The existing logo is displayed above the username form. -->
+      <div class="welcome-simple-brand">
+        <img src="assets/cdknow-logo.png" alt="CDKNOW logo" class="welcome-simple-logo">
+        <span>CDKNOW</span>
+      </div>
+
+      <!-- Entering a username saves it and opens index.html. -->
+      <form class="welcome-simple-form" id="welcomeForm">
+        <label for="welcomeName">Enter your username</label>
+        <div class="welcome-simple-input-row">
+          <input
+            id="welcomeName"
+            name="username"
+            type="text"
+            maxlength="24"
+            autocomplete="nickname"
+            required
+            placeholder="Username"
+            aria-describedby="welcomeStatus"
+          >
+          <button class="welcome-simple-submit" type="submit">Enter</button>
+        </div>
+        <!-- The app displays a short error here if the field is empty. -->
+        <p class="welcome-simple-status" id="welcomeStatus" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </section>
+
+  <!-- Shared helpers load saved data; app.js handles the form submission. -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
