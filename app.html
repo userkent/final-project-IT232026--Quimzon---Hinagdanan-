@@ -57,6 +57,26 @@
       </div>
     </header>
 
-
+  <main class="page-container">
+      <!-- HOME: intentionally simple. -->
+      <section class="page-section" id="homePage" data-page="home">
+        <div class="home-content">
+          <p class="eyebrow">CODING LIBRARY FOR ALL</p>
+          <h1>Welcome, <span id="homeUsername">Learner</span>.</h1>
+          <p class="home-intro">Learn programming, practice what you know, and check your understanding.</p>
+          <div class="home-links">
+            <a class="home-link" href="#library" data-page-link="library"><strong>Coding Library</strong><span>Read programming references and examples.</span></a>
+            <a class="home-link" href="#questions" data-page-link="questions"><strong>Practice &amp; Quiz</strong><span>Choose how you want to answer questions.</span></a>
+            <a class="home-link" href="#history" data-page-link="history"><strong>History</strong><span>Review your completed activities.</span></a>
+          </div>
+          <!-- These values are filled in from saved activity in app.js. -->
+          <div class="home-stats" aria-label="Your learning stats">
+            <div class="stat-card"><strong id="statActivities">0</strong><span>Completed activities</span></div>
+            <div class="stat-card"><strong id="statPractices">0</strong><span>Practices</span></div>
+            <div class="stat-card"><strong id="statQuizzes">0</strong><span>Quizzes</span></div>
+            <div class="stat-card"><strong id="statAverage">0%</strong><span>Average score</span></div>
+          </div>
+        </div>
+      </section>
 </body>
 </html>
